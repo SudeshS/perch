@@ -1,0 +1,155 @@
+[
+ {
+  "code": "DL",
+  "name": "Delta Air Lines",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "AF",
+  "name": "Air France",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "KL",
+  "name": "KLM",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "KE",
+  "name": "Korean Air",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "VS",
+  "name": "Virgin Atlantic",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "CI",
+  "name": "China Airlines",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "AM",
+  "name": "Aeromexico",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "SK",
+  "name": "SAS",
+  "alliance": "skyteam"
+ },
+ {
+  "code": "UA",
+  "name": "United Airlines",
+  "alliance": "star"
+ },
+ {
+  "code": "AC",
+  "name": "Air Canada",
+  "alliance": "star"
+ },
+ {
+  "code": "LH",
+  "name": "Lufthansa",
+  "alliance": "star"
+ },
+ {
+  "code": "NH",
+  "name": "ANA",
+  "alliance": "star"
+ },
+ {
+  "code": "LX",
+  "name": "SWISS",
+  "alliance": "star"
+ },
+ {
+  "code": "TK",
+  "name": "Turkish Airlines",
+  "alliance": "star"
+ },
+ {
+  "code": "AI",
+  "name": "Air India",
+  "alliance": "star"
+ },
+ {
+  "code": "LO",
+  "name": "LOT Polish",
+  "alliance": "star"
+ },
+ {
+  "code": "SQ",
+  "name": "Singapore Airlines",
+  "alliance": "star"
+ },
+ {
+  "code": "AA",
+  "name": "American Airlines",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "BA",
+  "name": "British Airways",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "AS",
+  "name": "Alaska Airlines",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "CX",
+  "name": "Cathay Pacific",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "JL",
+  "name": "Japan Airlines",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "QR",
+  "name": "Qatar Airways",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "IB",
+  "name": "Iberia",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "QF",
+  "name": "Qantas",
+  "alliance": "oneworld"
+ },
+ {
+  "code": "B6",
+  "name": "JetBlue"
+ },
+ {
+  "code": "WN",
+  "name": "Southwest"
+ },
+ {
+  "code": "F9",
+  "name": "Frontier"
+ },
+ {
+  "code": "NK",
+  "name": "Spirit"
+ },
+ {
+  "code": "EK",
+  "name": "Emirates"
+ },
+ {
+  "code": "EI",
+  "name": "Aer Lingus"
+ },
+ {
+  "code": "HA",
+  "name": "Hawaiian Airlines"
+ }
+]

@@ -1,0 +1,2335 @@
+[
+ {
+  "code": "SFO",
+  "name": "San Francisco International",
+  "timeZone": "America/Los_Angeles",
+  "nodes": [
+   {
+    "id": "sfo_chk_t1",
+    "name": "Harvey Milk Terminal 1 security",
+    "kind": "checkpoint",
+    "terminal": "1"
+   },
+   {
+    "id": "sfo_b_low",
+    "name": "Gates B1–B9",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 1,
+      "to": 9
+     }
+    ]
+   },
+   {
+    "id": "sfo_b_high",
+    "name": "Gates B10–B27",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 10,
+      "to": 27
+     }
+    ]
+   },
+   {
+    "id": "sfo_c",
+    "name": "Gates C1–C11",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 1,
+      "to": 11
+     }
+    ]
+   },
+   {
+    "id": "sfo_chk_t2",
+    "name": "Terminal 2 security",
+    "kind": "checkpoint",
+    "terminal": "2"
+   },
+   {
+    "id": "sfo_d_low",
+    "name": "Gates D1–D9",
+    "kind": "gates",
+    "terminal": "2",
+    "gates": [
+     {
+      "prefix": "D",
+      "from": 1,
+      "to": 9
+     }
+    ]
+   },
+   {
+    "id": "sfo_d_high",
+    "name": "Gates D10–D20",
+    "kind": "gates",
+    "terminal": "2",
+    "gates": [
+     {
+      "prefix": "D",
+      "from": 10,
+      "to": 20
+     }
+    ]
+   },
+   {
+    "id": "sfo_chk_t3e",
+    "name": "Terminal 3 security (Boarding Area E)",
+    "kind": "checkpoint",
+    "terminal": "3"
+   },
+   {
+    "id": "sfo_e",
+    "name": "Gates E1–E13",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "E",
+      "from": 1,
+      "to": 13
+     }
+    ]
+   },
+   {
+    "id": "sfo_chk_t3f",
+    "name": "Terminal 3 security (Boarding Area F)",
+    "kind": "checkpoint",
+    "terminal": "3"
+   },
+   {
+    "id": "sfo_f_low",
+    "name": "Gates F1–F10",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "F",
+      "from": 1,
+      "to": 10
+     }
+    ]
+   },
+   {
+    "id": "sfo_f_high",
+    "name": "Gates F11–F22",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "F",
+      "from": 11,
+      "to": 22
+     }
+    ]
+   },
+   {
+    "id": "sfo_chk_a",
+    "name": "International Terminal security (A)",
+    "kind": "checkpoint",
+    "terminal": "I"
+   },
+   {
+    "id": "sfo_a",
+    "name": "Gates A1–A15",
+    "kind": "gates",
+    "terminal": "I",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 1,
+      "to": 15
+     }
+    ]
+   },
+   {
+    "id": "sfo_chk_g",
+    "name": "International Terminal security (G)",
+    "kind": "checkpoint",
+    "terminal": "I"
+   },
+   {
+    "id": "sfo_g",
+    "name": "Gates G1–G14",
+    "kind": "gates",
+    "terminal": "I",
+    "gates": [
+     {
+      "prefix": "G",
+      "from": 1,
+      "to": 14
+     }
+    ]
+   },
+   {
+    "id": "sfo_l_centurion",
+    "name": "Centurion Lounge (temporary)",
+    "kind": "lounge",
+    "terminal": "2"
+   },
+   {
+    "id": "sfo_l_clubsfo",
+    "name": "The Club SFO",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "sfo_l_skyclub",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "sfo_l_admirals",
+    "name": "Admirals Club",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "sfo_l_ggl",
+    "name": "Golden Gate Lounge",
+    "kind": "lounge",
+    "terminal": "I"
+   },
+   {
+    "id": "sfo_l_virgin",
+    "name": "Virgin Atlantic Clubhouse",
+    "kind": "lounge",
+    "terminal": "I"
+   },
+   {
+    "id": "sfo_l_china",
+    "name": "China Airlines Lounge",
+    "kind": "lounge",
+    "terminal": "I"
+   },
+   {
+    "id": "sfo_l_uc_e",
+    "name": "United Club (E)",
+    "kind": "lounge",
+    "terminal": "3"
+   },
+   {
+    "id": "sfo_l_uc_f",
+    "name": "United Club (F)",
+    "kind": "lounge",
+    "terminal": "3"
+   },
+   {
+    "id": "sfo_l_uc_g",
+    "name": "United Club (G)",
+    "kind": "lounge",
+    "terminal": "I"
+   }
+  ],
+  "edges": [
+   {
+    "from": "sfo_chk_t1",
+    "to": "sfo_b_low",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_b_low",
+    "to": "sfo_b_high",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_chk_t1",
+    "to": "sfo_c",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_c",
+    "to": "sfo_d_low",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Use the airside connector between Terminal 1 and Terminal 2"
+   },
+   {
+    "from": "sfo_chk_t2",
+    "to": "sfo_d_low",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_chk_t2",
+    "to": "sfo_d_high",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_d_low",
+    "to": "sfo_d_high",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_d_low",
+    "to": "sfo_e",
+    "minutes": 8,
+    "kind": "walk",
+    "note": "Use the airside connector between Terminal 2 and Terminal 3"
+   },
+   {
+    "from": "sfo_chk_t3e",
+    "to": "sfo_e",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_e",
+    "to": "sfo_f_low",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_chk_t3f",
+    "to": "sfo_f_low",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_f_low",
+    "to": "sfo_f_high",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_f_high",
+    "to": "sfo_g",
+    "minutes": 8,
+    "kind": "walk",
+    "note": "Use the airside connector between Terminal 3 and International G"
+   },
+   {
+    "from": "sfo_chk_g",
+    "to": "sfo_g",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_chk_a",
+    "to": "sfo_a",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "sfo_b_high",
+    "to": "sfo_a",
+    "minutes": 8,
+    "kind": "walk",
+    "note": "Use the airside connector between Terminal 1 and International A"
+   },
+   {
+    "from": "sfo_l_centurion",
+    "to": "sfo_d_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate D12"
+   },
+   {
+    "from": "sfo_l_clubsfo",
+    "to": "sfo_b_low",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Just before gate B4"
+   },
+   {
+    "from": "sfo_l_skyclub",
+    "to": "sfo_c",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate C3, level 2"
+   },
+   {
+    "from": "sfo_l_admirals",
+    "to": "sfo_b_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate B13"
+   },
+   {
+    "from": "sfo_l_ggl",
+    "to": "sfo_a",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Level 4, first left after security"
+   },
+   {
+    "from": "sfo_l_virgin",
+    "to": "sfo_a",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Level 5, left after security, take the elevator"
+   },
+   {
+    "from": "sfo_l_china",
+    "to": "sfo_a",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 4 near gate A1"
+   },
+   {
+    "from": "sfo_l_uc_e",
+    "to": "sfo_e",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Mezzanine near gate E4"
+   },
+   {
+    "from": "sfo_l_uc_f",
+    "to": "sfo_f_high",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Near gate F11"
+   },
+   {
+    "from": "sfo_l_uc_g",
+    "to": "sfo_g",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Between gates G6 and G9"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "JFK",
+  "name": "New York John F. Kennedy",
+  "timeZone": "America/New_York",
+  "nodes": [
+   {
+    "id": "jfk_chk_t4",
+    "name": "Terminal 4 security",
+    "kind": "checkpoint",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_t4_hall",
+    "name": "Terminal 4 retail hall",
+    "kind": "hall",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_t4_a",
+    "name": "Gates A2–A12",
+    "kind": "gates",
+    "terminal": "4",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 2,
+      "to": 12
+     }
+    ]
+   },
+   {
+    "id": "jfk_t4_b_low",
+    "name": "Gates B20–B39",
+    "kind": "gates",
+    "terminal": "4",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 20,
+      "to": 39
+     }
+    ]
+   },
+   {
+    "id": "jfk_t4_b_high",
+    "name": "Gates B40–B55",
+    "kind": "gates",
+    "terminal": "4",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 40,
+      "to": 55
+     }
+    ]
+   },
+   {
+    "id": "jfk_chk_t1",
+    "name": "Terminal 1 security",
+    "kind": "checkpoint",
+    "terminal": "1"
+   },
+   {
+    "id": "jfk_t1_gates",
+    "name": "Terminal 1 gates 1–11",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 1,
+      "to": 11
+     }
+    ]
+   },
+   {
+    "id": "jfk_chk_t8",
+    "name": "Terminal 8 security",
+    "kind": "checkpoint",
+    "terminal": "8"
+   },
+   {
+    "id": "jfk_t8_b",
+    "name": "Terminal 8 gates 1–16",
+    "kind": "gates",
+    "terminal": "8",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 1,
+      "to": 16
+     }
+    ]
+   },
+   {
+    "id": "jfk_t8_c",
+    "name": "Terminal 8 gates 31–47",
+    "kind": "gates",
+    "terminal": "8",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 31,
+      "to": 47
+     }
+    ]
+   },
+   {
+    "id": "jfk_chk_t5",
+    "name": "Terminal 5 security",
+    "kind": "checkpoint",
+    "terminal": "5"
+   },
+   {
+    "id": "jfk_t5_gates",
+    "name": "Terminal 5 gates 1–30",
+    "kind": "gates",
+    "terminal": "5",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 1,
+      "to": 30
+     }
+    ]
+   },
+   {
+    "id": "jfk_l_centurion",
+    "name": "Centurion Lounge",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_sapphire",
+    "name": "Chase Sapphire Lounge",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_c1",
+    "name": "Capital One Lounge",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_hellosky",
+    "name": "HelloSky",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_virgin",
+    "name": "Virgin Atlantic Clubhouse",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_sky_a",
+    "name": "Delta Sky Club (A)",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_sky_b",
+    "name": "Delta Sky Club (B)",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "jfk_l_airfrance",
+    "name": "Air France Lounge",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "jfk_l_primeclass",
+    "name": "Primeclass Lounge",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "jfk_l_admirals",
+    "name": "Admirals Club",
+    "kind": "lounge",
+    "terminal": "8"
+   }
+  ],
+  "edges": [
+   {
+    "from": "jfk_chk_t4",
+    "to": "jfk_t4_hall",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_t4_hall",
+    "to": "jfk_t4_a",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_t4_hall",
+    "to": "jfk_t4_b_low",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_t4_b_low",
+    "to": "jfk_t4_b_high",
+    "minutes": 7,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_chk_t1",
+    "to": "jfk_t1_gates",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_chk_t8",
+    "to": "jfk_t8_b",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_chk_t8",
+    "to": "jfk_t8_c",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_chk_t5",
+    "to": "jfk_t5_gates",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "jfk_chk_t4",
+    "to": "jfk_chk_t1",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take AirTrain to Terminal 1 and clear security again"
+   },
+   {
+    "from": "jfk_chk_t4",
+    "to": "jfk_chk_t8",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take AirTrain to Terminal 8 and clear security again"
+   },
+   {
+    "from": "jfk_chk_t4",
+    "to": "jfk_chk_t5",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take AirTrain to Terminal 5 and clear security again"
+   },
+   {
+    "from": "jfk_l_centurion",
+    "to": "jfk_t4_hall",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 4, just past the TSA checkpoints"
+   },
+   {
+    "from": "jfk_l_sapphire",
+    "to": "jfk_t4_hall",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Upper level, just after security"
+   },
+   {
+    "from": "jfk_l_c1",
+    "to": "jfk_t4_hall",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "In the retail hall"
+   },
+   {
+    "from": "jfk_l_hellosky",
+    "to": "jfk_t4_a",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Next to gate A2"
+   },
+   {
+    "from": "jfk_l_virgin",
+    "to": "jfk_t4_a",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Above gates A4–A5"
+   },
+   {
+    "from": "jfk_l_sky_a",
+    "to": "jfk_t4_a",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate A8"
+   },
+   {
+    "from": "jfk_l_sky_b",
+    "to": "jfk_t4_b_low",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate B31"
+   },
+   {
+    "from": "jfk_l_airfrance",
+    "to": "jfk_t1_gates",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 3 near gate 1"
+   },
+   {
+    "from": "jfk_l_primeclass",
+    "to": "jfk_t1_gates",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gates 8 and 9"
+   },
+   {
+    "from": "jfk_l_admirals",
+    "to": "jfk_t8_c",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Concourse C, level 3, across from gate 42"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "LGA",
+  "name": "New York LaGuardia",
+  "timeZone": "America/New_York",
+  "nodes": [
+   {
+    "id": "lga_chk_b",
+    "name": "Terminal B security",
+    "kind": "checkpoint",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_b_hall",
+    "name": "Terminal B headhouse (after security)",
+    "kind": "hall",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_b_west",
+    "name": "Terminal B gates 1–39 (western concourse)",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 1,
+      "to": 39
+     }
+    ]
+   },
+   {
+    "id": "lga_b_east",
+    "name": "Terminal B gates 40–59 (eastern concourse)",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 40,
+      "to": 59
+     }
+    ]
+   },
+   {
+    "id": "lga_chk_c",
+    "name": "Terminal C security",
+    "kind": "checkpoint",
+    "terminal": "C"
+   },
+   {
+    "id": "lga_c_gates",
+    "name": "Terminal C gates",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 1,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "lga_l_centurion",
+    "name": "Centurion Lounge",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_l_sapphire",
+    "name": "Chase Sapphire Lounge",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_l_c1",
+    "name": "Capital One Landing",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_l_admirals",
+    "name": "Admirals Club",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_l_uc",
+    "name": "United Club",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lga_l_sky",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "C"
+   }
+  ],
+  "edges": [
+   {
+    "from": "lga_chk_b",
+    "to": "lga_b_hall",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lga_b_hall",
+    "to": "lga_b_west",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Cross the bridge to the western concourse"
+   },
+   {
+    "from": "lga_b_hall",
+    "to": "lga_b_east",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Cross the bridge to the eastern concourse"
+   },
+   {
+    "from": "lga_chk_c",
+    "to": "lga_c_gates",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "lga_chk_b",
+    "to": "lga_chk_c",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Terminals B and C are not connected airside. Exit, take the terminal bus and clear security again"
+   },
+   {
+    "from": "lga_l_centurion",
+    "to": "lga_b_hall",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Follow signs for the Centurion Lounge"
+   },
+   {
+    "from": "lga_l_sapphire",
+    "to": "lga_b_hall",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Ground floor"
+   },
+   {
+    "from": "lga_l_c1",
+    "to": "lga_b_west",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "On the bridge to the western gates"
+   },
+   {
+    "from": "lga_l_admirals",
+    "to": "lga_b_west",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gates 30–31"
+   },
+   {
+    "from": "lga_l_uc",
+    "to": "lga_b_east",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Eastern concourse"
+   },
+   {
+    "from": "lga_l_sky",
+    "to": "lga_c_gates",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Entrance on level 3, lounge on level 4"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "EWR",
+  "name": "Newark Liberty",
+  "timeZone": "America/New_York",
+  "nodes": [
+   {
+    "id": "ewr_chk_a",
+    "name": "Terminal A security",
+    "kind": "checkpoint",
+    "terminal": "A"
+   },
+   {
+    "id": "ewr_a_low",
+    "name": "Gates A1–A19",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 1,
+      "to": 19
+     }
+    ]
+   },
+   {
+    "id": "ewr_a_high",
+    "name": "Gates A20–A39",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 20,
+      "to": 39
+     }
+    ]
+   },
+   {
+    "id": "ewr_chk_b",
+    "name": "Terminal B security",
+    "kind": "checkpoint",
+    "terminal": "B"
+   },
+   {
+    "id": "ewr_b",
+    "name": "Gates B40–B68",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 40,
+      "to": 68
+     }
+    ]
+   },
+   {
+    "id": "ewr_chk_c",
+    "name": "Terminal C security",
+    "kind": "checkpoint",
+    "terminal": "C"
+   },
+   {
+    "id": "ewr_c1",
+    "name": "Gates C70–C99",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 70,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "ewr_c2",
+    "name": "Gates C100–C115",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 100,
+      "to": 115
+     }
+    ]
+   },
+   {
+    "id": "ewr_c3",
+    "name": "Gates C120–C139",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 120,
+      "to": 139
+     }
+    ]
+   },
+   {
+    "id": "ewr_l_sky",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "ewr_l_uc_a",
+    "name": "United Club (A)",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "ewr_l_lh",
+    "name": "Lufthansa Business Lounge",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "ewr_l_minute",
+    "name": "Minute Suites",
+    "kind": "lounge",
+    "terminal": "C"
+   },
+   {
+    "id": "ewr_l_uc_c1",
+    "name": "United Club (C74)",
+    "kind": "lounge",
+    "terminal": "C"
+   },
+   {
+    "id": "ewr_l_uc_c3",
+    "name": "United Club (C123)",
+    "kind": "lounge",
+    "terminal": "C"
+   }
+  ],
+  "edges": [
+   {
+    "from": "ewr_chk_a",
+    "to": "ewr_a_low",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_a_low",
+    "to": "ewr_a_high",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_chk_b",
+    "to": "ewr_b",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_chk_c",
+    "to": "ewr_c1",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_chk_c",
+    "to": "ewr_c2",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_chk_c",
+    "to": "ewr_c3",
+    "minutes": 7,
+    "kind": "walk"
+   },
+   {
+    "from": "ewr_chk_a",
+    "to": "ewr_chk_c",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take AirTrain to Terminal C and clear security again"
+   },
+   {
+    "from": "ewr_chk_a",
+    "to": "ewr_chk_b",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take AirTrain to Terminal B and clear security again"
+   },
+   {
+    "from": "ewr_chk_b",
+    "to": "ewr_chk_c",
+    "minutes": 25,
+    "kind": "landside",
+    "note": "Exit, take AirTrain and clear security again"
+   },
+   {
+    "from": "ewr_l_sky",
+    "to": "ewr_a_low",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate A8"
+   },
+   {
+    "from": "ewr_l_uc_a",
+    "to": "ewr_a_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Across from gate A27"
+   },
+   {
+    "from": "ewr_l_lh",
+    "to": "ewr_b",
+    "minutes": 4,
+    "kind": "walk",
+    "note": "Concourse B3, next to gate 60"
+   },
+   {
+    "from": "ewr_l_minute",
+    "to": "ewr_c3",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate C125"
+   },
+   {
+    "from": "ewr_l_uc_c1",
+    "to": "ewr_c1",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate C74"
+   },
+   {
+    "from": "ewr_l_uc_c3",
+    "to": "ewr_c3",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate C123"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "ORD",
+  "name": "Chicago O'Hare",
+  "timeZone": "America/Chicago",
+  "nodes": [
+   {
+    "id": "ord_chk_t1",
+    "name": "Terminal 1 security",
+    "kind": "checkpoint",
+    "terminal": "1"
+   },
+   {
+    "id": "ord_b",
+    "name": "Gates B1–B22",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 1,
+      "to": 22
+     }
+    ]
+   },
+   {
+    "id": "ord_c",
+    "name": "Gates C1–C32",
+    "kind": "gates",
+    "terminal": "1",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 1,
+      "to": 32
+     }
+    ]
+   },
+   {
+    "id": "ord_chk_t2",
+    "name": "Terminal 2 security",
+    "kind": "checkpoint",
+    "terminal": "2"
+   },
+   {
+    "id": "ord_e",
+    "name": "Gates E1–E15",
+    "kind": "gates",
+    "terminal": "2",
+    "gates": [
+     {
+      "prefix": "E",
+      "from": 1,
+      "to": 15
+     }
+    ]
+   },
+   {
+    "id": "ord_f",
+    "name": "Gates F1–F14",
+    "kind": "gates",
+    "terminal": "2",
+    "gates": [
+     {
+      "prefix": "F",
+      "from": 1,
+      "to": 14
+     }
+    ]
+   },
+   {
+    "id": "ord_chk_t3",
+    "name": "Terminal 3 security",
+    "kind": "checkpoint",
+    "terminal": "3"
+   },
+   {
+    "id": "ord_g",
+    "name": "Gates G1–G21",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "G",
+      "from": 1,
+      "to": 21
+     }
+    ]
+   },
+   {
+    "id": "ord_hk",
+    "name": "Gates H1–H18 and K1–K21",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "H",
+      "from": 1,
+      "to": 18
+     },
+     {
+      "prefix": "K",
+      "from": 1,
+      "to": 21
+     }
+    ]
+   },
+   {
+    "id": "ord_l",
+    "name": "Gates L1–L10",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "L",
+      "from": 1,
+      "to": 10
+     }
+    ]
+   },
+   {
+    "id": "ord_chk_t5",
+    "name": "Terminal 5 security",
+    "kind": "checkpoint",
+    "terminal": "5"
+   },
+   {
+    "id": "ord_m",
+    "name": "Gates M1–M21",
+    "kind": "gates",
+    "terminal": "5",
+    "gates": [
+     {
+      "prefix": "M",
+      "from": 1,
+      "to": 21
+     }
+    ]
+   },
+   {
+    "id": "ord_l_sky",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "5"
+   },
+   {
+    "id": "ord_l_af",
+    "name": "Air France Lounge",
+    "kind": "lounge",
+    "terminal": "5"
+   },
+   {
+    "id": "ord_l_swissport",
+    "name": "Swissport Lounge",
+    "kind": "lounge",
+    "terminal": "5"
+   },
+   {
+    "id": "ord_l_uc_b6",
+    "name": "United Club (B6)",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "ord_l_uc_b18",
+    "name": "United Club (B18)",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "ord_l_uc_c10",
+    "name": "United Club (C10)",
+    "kind": "lounge",
+    "terminal": "1"
+   },
+   {
+    "id": "ord_l_uc_e7",
+    "name": "United Club (E7)",
+    "kind": "lounge",
+    "terminal": "2"
+   },
+   {
+    "id": "ord_l_uc_f9",
+    "name": "United Club (F9)",
+    "kind": "lounge",
+    "terminal": "2"
+   },
+   {
+    "id": "ord_l_adm_g8",
+    "name": "Admirals Club (G8)",
+    "kind": "lounge",
+    "terminal": "3"
+   },
+   {
+    "id": "ord_l_adm_hk",
+    "name": "Admirals Club (H/K)",
+    "kind": "lounge",
+    "terminal": "3"
+   },
+   {
+    "id": "ord_l_adm_l",
+    "name": "Admirals Club (L)",
+    "kind": "lounge",
+    "terminal": "3"
+   }
+  ],
+  "edges": [
+   {
+    "from": "ord_chk_t1",
+    "to": "ord_b",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_chk_t1",
+    "to": "ord_c",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Take the underground walkway to Concourse C"
+   },
+   {
+    "from": "ord_b",
+    "to": "ord_c",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Underground walkway between B and C"
+   },
+   {
+    "from": "ord_c",
+    "to": "ord_e",
+    "minutes": 8,
+    "kind": "walk",
+    "note": "Airside walkway from Terminal 1 to Terminal 2"
+   },
+   {
+    "from": "ord_chk_t2",
+    "to": "ord_e",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_chk_t2",
+    "to": "ord_f",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_e",
+    "to": "ord_f",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_f",
+    "to": "ord_hk",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Airside walkway from Terminal 2 to Terminal 3"
+   },
+   {
+    "from": "ord_chk_t3",
+    "to": "ord_hk",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_hk",
+    "to": "ord_g",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_hk",
+    "to": "ord_l",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_chk_t5",
+    "to": "ord_m",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "ord_chk_t3",
+    "to": "ord_chk_t5",
+    "minutes": 30,
+    "kind": "landside",
+    "note": "Exit, take the Airport Transit System to Terminal 5 and clear security again"
+   },
+   {
+    "from": "ord_l_sky",
+    "to": "ord_m",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Concourse M, between gates M11 and M14"
+   },
+   {
+    "from": "ord_l_af",
+    "to": "ord_m",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Near gate M17"
+   },
+   {
+    "from": "ord_l_swissport",
+    "to": "ord_m",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Next to gate M13"
+   },
+   {
+    "from": "ord_l_uc_b6",
+    "to": "ord_b",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Near gate B6"
+   },
+   {
+    "from": "ord_l_uc_b18",
+    "to": "ord_b",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Near gate B18"
+   },
+   {
+    "from": "ord_l_uc_c10",
+    "to": "ord_c",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate C10"
+   },
+   {
+    "from": "ord_l_uc_e7",
+    "to": "ord_e",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate E7"
+   },
+   {
+    "from": "ord_l_uc_f9",
+    "to": "ord_f",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate F9"
+   },
+   {
+    "from": "ord_l_adm_g8",
+    "to": "ord_g",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate G8"
+   },
+   {
+    "from": "ord_l_adm_hk",
+    "to": "ord_hk",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "H6/K6 crosswalk"
+   },
+   {
+    "from": "ord_l_adm_l",
+    "to": "ord_l",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Before gate L1"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "DEN",
+  "name": "Denver International",
+  "timeZone": "America/Denver",
+  "nodes": [
+   {
+    "id": "den_chk_main",
+    "name": "Main terminal security (Great Hall)",
+    "kind": "checkpoint",
+    "terminal": "Main"
+   },
+   {
+    "id": "den_chk_abridge",
+    "name": "A Bridge security",
+    "kind": "checkpoint",
+    "terminal": "Main"
+   },
+   {
+    "id": "den_train",
+    "name": "Train platform (main terminal)",
+    "kind": "train",
+    "terminal": "Main"
+   },
+   {
+    "id": "den_a_center",
+    "name": "Concourse A center (train)",
+    "kind": "train",
+    "terminal": "A"
+   },
+   {
+    "id": "den_a_low",
+    "name": "Gates A1–A30",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 1,
+      "to": 30
+     }
+    ]
+   },
+   {
+    "id": "den_a_high",
+    "name": "Gates A31–A99",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 31,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "den_b_center",
+    "name": "Concourse B center (train)",
+    "kind": "train",
+    "terminal": "B"
+   },
+   {
+    "id": "den_b_low",
+    "name": "Gates B1–B39",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 1,
+      "to": 39
+     }
+    ]
+   },
+   {
+    "id": "den_b_high",
+    "name": "Gates B40–B99",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 40,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "den_c_center",
+    "name": "Concourse C center (train)",
+    "kind": "train",
+    "terminal": "C"
+   },
+   {
+    "id": "den_c_low",
+    "name": "Gates C1–C30",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 1,
+      "to": 30
+     }
+    ]
+   },
+   {
+    "id": "den_c_high",
+    "name": "Gates C31–C99",
+    "kind": "gates",
+    "terminal": "C",
+    "gates": [
+     {
+      "prefix": "C",
+      "from": 31,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "den_l_centurion",
+    "name": "Centurion Lounge",
+    "kind": "lounge",
+    "terminal": "C"
+   },
+   {
+    "id": "den_l_c1",
+    "name": "Capital One Lounge",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "den_l_sky",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "den_l_uc_a25",
+    "name": "United Club (A25)",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "den_l_uc_b32",
+    "name": "United Club (B32)",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "den_l_uc_b44",
+    "name": "United Club (B44)",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "den_l_adm",
+    "name": "Admirals Club",
+    "kind": "lounge",
+    "terminal": "C"
+   }
+  ],
+  "edges": [
+   {
+    "from": "den_chk_main",
+    "to": "den_train",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Go down to the train platform"
+   },
+   {
+    "from": "den_chk_abridge",
+    "to": "den_a_center",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Walk across the A Bridge"
+   },
+   {
+    "from": "den_train",
+    "to": "den_a_center",
+    "minutes": 4,
+    "kind": "train",
+    "note": "Take the train one stop to Concourse A"
+   },
+   {
+    "from": "den_a_center",
+    "to": "den_b_center",
+    "minutes": 3,
+    "kind": "train",
+    "note": "Take the train to Concourse B"
+   },
+   {
+    "from": "den_b_center",
+    "to": "den_c_center",
+    "minutes": 3,
+    "kind": "train",
+    "note": "Take the train to Concourse C"
+   },
+   {
+    "from": "den_a_center",
+    "to": "den_a_low",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "den_a_center",
+    "to": "den_a_high",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "den_b_center",
+    "to": "den_b_low",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "den_b_center",
+    "to": "den_b_high",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "den_c_center",
+    "to": "den_c_low",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "den_c_center",
+    "to": "den_c_high",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "den_l_centurion",
+    "to": "den_c_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Mezzanine near gate C46"
+   },
+   {
+    "from": "den_l_c1",
+    "to": "den_a_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Mezzanine near gate A34"
+   },
+   {
+    "from": "den_l_sky",
+    "to": "den_a_center",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 4"
+   },
+   {
+    "from": "den_l_uc_a25",
+    "to": "den_a_low",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate A25"
+   },
+   {
+    "from": "den_l_uc_b32",
+    "to": "den_b_low",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate B32"
+   },
+   {
+    "from": "den_l_uc_b44",
+    "to": "den_b_high",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate B44"
+   },
+   {
+    "from": "den_l_adm",
+    "to": "den_c_high",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "Mezzanine near gate C32"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "SLC",
+  "name": "Salt Lake City International",
+  "timeZone": "America/Denver",
+  "nodes": [
+   {
+    "id": "slc_chk",
+    "name": "Security checkpoint",
+    "kind": "checkpoint",
+    "terminal": "Main"
+   },
+   {
+    "id": "slc_a_center",
+    "name": "Concourse A center",
+    "kind": "hall",
+    "terminal": "A"
+   },
+   {
+    "id": "slc_a_low",
+    "name": "Gates A1–A20",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 1,
+      "to": 20
+     }
+    ]
+   },
+   {
+    "id": "slc_a_high",
+    "name": "Gates A21–A99",
+    "kind": "gates",
+    "terminal": "A",
+    "gates": [
+     {
+      "prefix": "A",
+      "from": 21,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "slc_b_center",
+    "name": "Concourse B (tunnel end), gates B1–B20",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 1,
+      "to": 20
+     }
+    ]
+   },
+   {
+    "id": "slc_b_far",
+    "name": "Gates B21–B99",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "B",
+      "from": 21,
+      "to": 99
+     }
+    ]
+   },
+   {
+    "id": "slc_l_centurion",
+    "name": "Centurion Lounge",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "slc_l_sky_a",
+    "name": "Delta Sky Club (A)",
+    "kind": "lounge",
+    "terminal": "A"
+   },
+   {
+    "id": "slc_l_sky_b",
+    "name": "Delta Sky Club (B)",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "slc_l_minute",
+    "name": "Minute Suites",
+    "kind": "lounge",
+    "terminal": "A"
+   }
+  ],
+  "edges": [
+   {
+    "from": "slc_chk",
+    "to": "slc_a_center",
+    "minutes": 3,
+    "kind": "walk"
+   },
+   {
+    "from": "slc_a_center",
+    "to": "slc_a_low",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "slc_a_center",
+    "to": "slc_a_high",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "slc_chk",
+    "to": "slc_b_center",
+    "minutes": 12,
+    "kind": "walk",
+    "note": "Take the River Tunnel to Concourse B (airport says 7–21 min end to end)"
+   },
+   {
+    "from": "slc_a_center",
+    "to": "slc_b_center",
+    "minutes": 12,
+    "kind": "walk",
+    "note": "River Tunnel between Concourses A and B"
+   },
+   {
+    "from": "slc_b_center",
+    "to": "slc_b_far",
+    "minutes": 6,
+    "kind": "walk"
+   },
+   {
+    "from": "slc_l_centurion",
+    "to": "slc_b_far",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 3, near gate B31"
+   },
+   {
+    "from": "slc_l_sky_a",
+    "to": "slc_a_center",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 2, east of Airport Plaza"
+   },
+   {
+    "from": "slc_l_sky_b",
+    "to": "slc_b_center",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Center of Concourse B"
+   },
+   {
+    "from": "slc_l_minute",
+    "to": "slc_a_high",
+    "minutes": 3,
+    "kind": "walk",
+    "note": "Near gate A33"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ },
+ {
+  "code": "LAX",
+  "name": "Los Angeles International",
+  "timeZone": "America/Los_Angeles",
+  "nodes": [
+   {
+    "id": "lax_chk_t2",
+    "name": "Terminal 2 security",
+    "kind": "checkpoint",
+    "terminal": "2"
+   },
+   {
+    "id": "lax_t2",
+    "name": "Terminal 2 gates 21–29",
+    "kind": "gates",
+    "terminal": "2",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 21,
+      "to": 29
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t3",
+    "name": "Terminal 3 security",
+    "kind": "checkpoint",
+    "terminal": "3"
+   },
+   {
+    "id": "lax_t3",
+    "name": "Terminal 3 gates 30–39",
+    "kind": "gates",
+    "terminal": "3",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 30,
+      "to": 39
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_tbit",
+    "name": "Tom Bradley (TBIT) security",
+    "kind": "checkpoint",
+    "terminal": "B"
+   },
+   {
+    "id": "lax_tbit_hall",
+    "name": "Tom Bradley great hall",
+    "kind": "hall",
+    "terminal": "B"
+   },
+   {
+    "id": "lax_tbit_gates",
+    "name": "Tom Bradley gates 130–159",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 130,
+      "to": 159
+     }
+    ]
+   },
+   {
+    "id": "lax_tbit_west",
+    "name": "West Gates 201–225",
+    "kind": "gates",
+    "terminal": "B",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 201,
+      "to": 225
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t4",
+    "name": "Terminal 4 security",
+    "kind": "checkpoint",
+    "terminal": "4"
+   },
+   {
+    "id": "lax_t4",
+    "name": "Terminal 4 gates 40–49",
+    "kind": "gates",
+    "terminal": "4",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 40,
+      "to": 49
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t5",
+    "name": "Terminal 5 security",
+    "kind": "checkpoint",
+    "terminal": "5"
+   },
+   {
+    "id": "lax_t5",
+    "name": "Terminal 5 gates 50–59",
+    "kind": "gates",
+    "terminal": "5",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 50,
+      "to": 59
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t6",
+    "name": "Terminal 6 security",
+    "kind": "checkpoint",
+    "terminal": "6"
+   },
+   {
+    "id": "lax_t6",
+    "name": "Terminal 6 gates 60–69",
+    "kind": "gates",
+    "terminal": "6",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 60,
+      "to": 69
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t7",
+    "name": "Terminal 7 security",
+    "kind": "checkpoint",
+    "terminal": "7"
+   },
+   {
+    "id": "lax_t7",
+    "name": "Terminal 7 gates 70–79",
+    "kind": "gates",
+    "terminal": "7",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 70,
+      "to": 79
+     }
+    ]
+   },
+   {
+    "id": "lax_chk_t8",
+    "name": "Terminal 8 security",
+    "kind": "checkpoint",
+    "terminal": "8"
+   },
+   {
+    "id": "lax_t8",
+    "name": "Terminal 8 gates 80–89",
+    "kind": "gates",
+    "terminal": "8",
+    "gates": [
+     {
+      "prefix": "",
+      "from": 80,
+      "to": 89
+     }
+    ]
+   },
+   {
+    "id": "lax_l_centurion",
+    "name": "Centurion Lounge",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lax_l_sky",
+    "name": "Delta Sky Club",
+    "kind": "lounge",
+    "terminal": "3"
+   },
+   {
+    "id": "lax_l_adm_t4",
+    "name": "Admirals Club (T4)",
+    "kind": "lounge",
+    "terminal": "4"
+   },
+   {
+    "id": "lax_l_adm_tbit",
+    "name": "Admirals Club (TBIT)",
+    "kind": "lounge",
+    "terminal": "B"
+   },
+   {
+    "id": "lax_l_uc",
+    "name": "United Club",
+    "kind": "lounge",
+    "terminal": "7"
+   }
+  ],
+  "edges": [
+   {
+    "from": "lax_chk_t2",
+    "to": "lax_t2",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t3",
+    "to": "lax_t3",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_tbit",
+    "to": "lax_tbit_hall",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t4",
+    "to": "lax_t4",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t5",
+    "to": "lax_t5",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t6",
+    "to": "lax_t6",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t7",
+    "to": "lax_t7",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_chk_t8",
+    "to": "lax_t8",
+    "minutes": 2,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_t2",
+    "to": "lax_t3",
+    "minutes": 4,
+    "kind": "walk",
+    "note": "Airside connector between Terminals 2 and 3"
+   },
+   {
+    "from": "lax_t3",
+    "to": "lax_tbit_hall",
+    "minutes": 8,
+    "kind": "walk",
+    "note": "Airside connector from Terminal 3 to Tom Bradley"
+   },
+   {
+    "from": "lax_tbit_hall",
+    "to": "lax_tbit_gates",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_tbit_gates",
+    "to": "lax_tbit_west",
+    "minutes": 10,
+    "kind": "walk",
+    "note": "Walkway to the West Gates"
+   },
+   {
+    "from": "lax_tbit_hall",
+    "to": "lax_t4",
+    "minutes": 6,
+    "kind": "walk",
+    "note": "Airside connector from Tom Bradley to Terminal 4"
+   },
+   {
+    "from": "lax_t4",
+    "to": "lax_t5",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_t5",
+    "to": "lax_t6",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_t6",
+    "to": "lax_t7",
+    "minutes": 5,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_t7",
+    "to": "lax_t8",
+    "minutes": 4,
+    "kind": "walk"
+   },
+   {
+    "from": "lax_l_centurion",
+    "to": "lax_tbit_hall",
+    "minutes": 1,
+    "kind": "walk",
+    "note": "On the left after security"
+   },
+   {
+    "from": "lax_l_sky",
+    "to": "lax_t3",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 3 near gate 34"
+   },
+   {
+    "from": "lax_l_adm_t4",
+    "to": "lax_t4",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Near gate 41"
+   },
+   {
+    "from": "lax_l_adm_tbit",
+    "to": "lax_tbit_gates",
+    "minutes": 2,
+    "kind": "walk",
+    "note": "Level 4, between gates 151 and 153"
+   },
+   {
+    "from": "lax_l_uc",
+    "to": "lax_t7",
+    "minutes": 2,
+    "kind": "walk"
+   }
+  ],
+  "walkingConfidence": "low",
+  "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
+ }
+]

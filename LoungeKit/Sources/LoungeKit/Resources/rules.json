@@ -1,0 +1,528 @@
+[
+ {
+  "id": "centurion_platinum",
+  "network": "centurion",
+  "grantedBy": [
+   "amex_platinum",
+   "amex_business_platinum"
+  ],
+  "label": "Amex Platinum",
+  "confidence": "high",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180,
+   "connectionMinutes": 300,
+   "arrivalAllowed": false
+  },
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 0,
+   "adultFeeUSD": 50,
+   "childFeeUSD": 30,
+   "note": "Guests must be on your flight. Personal Platinum gets 2 free guests after $75k annual spend."
+  },
+  "notes": "Same-day confirmed boarding pass, any airline."
+ },
+ {
+  "id": "centurion_card",
+  "network": "centurion",
+  "grantedBy": [
+   "amex_centurion_card"
+  ],
+  "label": "Amex Centurion",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180,
+   "connectionMinutes": 300,
+   "arrivalAllowed": false
+  },
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2
+  }
+ },
+ {
+  "id": "centurion_delta_reserve",
+  "network": "centurion",
+  "grantedBy": [
+   "delta_reserve"
+  ],
+  "label": "Delta Reserve",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180,
+   "connectionMinutes": 300,
+   "arrivalAllowed": false
+  },
+  "flight": {
+   "marketedOrOperatedBy": [
+    "DL"
+   ]
+  },
+  "guests": {
+   "maxGuests": 2,
+   "adultFeeUSD": 50,
+   "childFeeUSD": 30
+  },
+  "notes": "Sources disagree on whether a Delta flight is required; treated as required."
+ },
+ {
+  "id": "pp_amex",
+  "network": "priority_pass",
+  "grantedBy": [
+   "priority_pass_select_amex"
+  ],
+  "label": "Priority Pass (Amex)",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "The Points Guy: Amex Platinum lounge access",
+    "url": "https://thepointsguy.com/guide/american-express-platinum-lounge-access/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2
+  },
+  "notes": "Lounges only. Most lounges cap entry at 3 hours before departure and may refuse entry when full."
+ },
+ {
+  "id": "pp_chase",
+  "network": "priority_pass",
+  "grantedBy": [
+   "priority_pass_select_chase"
+  ],
+  "label": "Priority Pass (Chase)",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2
+  }
+ },
+ {
+  "id": "pp_c1",
+  "network": "priority_pass",
+  "grantedBy": [
+   "priority_pass_select_c1"
+  ],
+  "label": "Priority Pass (Capital One)",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "note": "Guest rules for Capital One Priority Pass changed in 2026; check your account."
+  }
+ },
+ {
+  "id": "pp_paid",
+  "network": "priority_pass",
+  "grantedBy": [
+   "priority_pass_select",
+   "priority_pass_prestige"
+  ],
+  "label": "Priority Pass",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "note": "Guest fees depend on your plan."
+  }
+ },
+ {
+  "id": "skyclub_platinum",
+  "network": "delta_sky_club",
+  "grantedBy": [
+   "amex_platinum",
+   "amex_business_platinum",
+   "amex_centurion_card"
+  ],
+  "label": "Amex Platinum",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "The Points Guy: Amex Platinum lounge access",
+    "url": "https://thepointsguy.com/guide/american-express-platinum-lounge-access/"
+   },
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "flight": {
+   "marketedOrOperatedBy": [
+    "DL"
+   ],
+   "excludeBasicEconomy": true
+  },
+  "visitLimit": {
+   "visits": 10,
+   "period": "per Feb–Jan year (unlimited after $75k spend)"
+  },
+  "guests": {
+   "adultFeeUSD": 50
+  }
+ },
+ {
+  "id": "skyclub_reserve",
+  "network": "delta_sky_club",
+  "grantedBy": [
+   "delta_reserve"
+  ],
+  "label": "Delta Reserve",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "flight": {
+   "marketedOrOperatedBy": [
+    "DL"
+   ],
+   "excludeBasicEconomy": true
+  },
+  "visitLimit": {
+   "visits": 15,
+   "period": "per year"
+  }
+ },
+ {
+  "id": "skyclub_member",
+  "network": "delta_sky_club",
+  "grantedBy": [
+   "delta_sky_club_member"
+  ],
+  "label": "Sky Club membership",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "marketedOrOperatedBy": [
+    "DL"
+   ]
+  }
+ },
+ {
+  "id": "skyclub_elite_plus",
+  "network": "delta_sky_club",
+  "grantedBy": [
+   "skyteam_elite_plus"
+  ],
+  "label": "SkyTeam Elite Plus",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "skyteam"
+   ],
+   "internationalOnly": true
+  }
+ },
+ {
+  "id": "skyclub_premium_cabin",
+  "network": "delta_sky_club",
+  "grantedBy": [],
+  "label": "Delta One / SkyTeam premium cabin",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "skyteam"
+   ],
+   "minimumCabin": "business",
+   "internationalOnly": true
+  },
+  "notes": "Applies to anyone flying in the cabin; no program needed."
+ },
+ {
+  "id": "united_club_member",
+  "network": "united_club",
+  "grantedBy": [
+   "united_club_member"
+  ],
+  "label": "United Club membership",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "star"
+   ]
+  }
+ },
+ {
+  "id": "united_club_star_gold",
+  "network": "united_club",
+  "grantedBy": [
+   "star_alliance_gold"
+  ],
+  "label": "Star Alliance Gold",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "star"
+   ],
+   "internationalOnly": true
+  }
+ },
+ {
+  "id": "united_club_premium_cabin",
+  "network": "united_club",
+  "grantedBy": [],
+  "label": "Star Alliance international premium cabin",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "star"
+   ],
+   "minimumCabin": "business",
+   "internationalOnly": true
+  }
+ },
+ {
+  "id": "admirals_member",
+  "network": "admirals_club",
+  "grantedBy": [
+   "aa_admirals_member"
+  ],
+  "label": "Admirals Club membership",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "oneworld"
+   ]
+  }
+ },
+ {
+  "id": "admirals_oneworld_status",
+  "network": "admirals_club",
+  "grantedBy": [
+   "oneworld_sapphire"
+  ],
+  "label": "oneworld Sapphire/Emerald",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "flight": {
+   "alliances": [
+    "oneworld"
+   ],
+   "internationalOnly": true
+  }
+ },
+ {
+  "id": "chase_sapphire_csr",
+  "network": "chase_sapphire",
+  "grantedBy": [
+   "chase_sapphire_reserve"
+  ],
+  "label": "Chase Sapphire Reserve",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2,
+   "adultFeeUSD": 27
+  },
+  "notes": "Amex Priority Pass no longer works at Chase Sapphire Lounges (Aug 2026, medium confidence)."
+ },
+ {
+  "id": "capital_one_vx",
+  "network": "capital_one",
+  "grantedBy": [
+   "capital_one_venture_x"
+  ],
+  "label": "Capital One Venture X",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "window": {
+   "beforeDepartureMinutes": 180
+  },
+  "guests": {
+   "adultFeeUSD": 45,
+   "childFeeUSD": 25
+  }
+ },
+ {
+  "id": "escape_platinum",
+  "network": "escape",
+  "grantedBy": [
+   "amex_platinum",
+   "amex_business_platinum"
+  ],
+  "label": "Amex Platinum",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "The Points Guy: Amex Platinum lounge access",
+    "url": "https://thepointsguy.com/guide/american-express-platinum-lounge-access/"
+   }
+  ],
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2
+  },
+  "notes": "Name on boarding pass must match; flight booked on a US Amex card."
+ },
+ {
+  "id": "plaza_premium_platinum",
+  "network": "plaza_premium",
+  "grantedBy": [
+   "amex_platinum",
+   "amex_business_platinum"
+  ],
+  "label": "Amex Platinum",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "The Points Guy: Amex Platinum lounge access",
+    "url": "https://thepointsguy.com/guide/american-express-platinum-lounge-access/"
+   }
+  ],
+  "guests": {
+   "maxGuests": 2,
+   "freeGuests": 2
+  },
+  "notes": "Selected locations only."
+ }
+]

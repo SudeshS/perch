@@ -1,0 +1,1782 @@
+[
+ {
+  "id": "sfo_centurion_t2",
+  "airport": "SFO",
+  "name": "The Centurion Lounge (temporary)",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "2",
+  "node": "sfo_l_centurion",
+  "locationText": "Terminal 2, Boarding Area D, near gate D12, after security",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "23:00"
+   }
+  ],
+  "notes": "Temporary while the Terminal 3 Centurion is closed for renovation (through 2027)."
+ },
+ {
+  "id": "sfo_centurion_t3",
+  "airport": "SFO",
+  "name": "The Centurion Lounge (Terminal 3)",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "3",
+  "node": "sfo_l_uc_e",
+  "locationText": "Terminal 3, Boarding Area E",
+  "status": "temporarilyClosed",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "notes": "Closed through 2027 for the Terminal 3 modernization."
+ },
+ {
+  "id": "sfo_club_sfo",
+  "airport": "SFO",
+  "name": "The Club SFO",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "1",
+  "node": "sfo_l_clubsfo",
+  "locationText": "Harvey Milk Terminal 1, airside, just before gate B4",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "23:30"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "sfo_golden_gate",
+  "airport": "SFO",
+  "name": "Golden Gate Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "I",
+  "node": "sfo_l_ggl",
+  "locationText": "International Terminal A, level 4, first left after security",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "07:00",
+    "close": "23:30"
+   }
+  ],
+  "conditions": {
+   "departureGatePrefixes": [
+    "A"
+   ],
+   "maxStayMinutes": 180
+  },
+  "restrictedWindows": [
+   {
+    "network": "priority_pass",
+    "from": "11:00",
+    "to": "13:00",
+    "note": "May be restricted"
+   },
+   {
+    "network": "priority_pass",
+    "from": "17:00",
+    "to": "22:30",
+    "note": "May be restricted"
+   }
+  ],
+  "notes": "Only for passengers departing from Boarding Area A."
+ },
+ {
+  "id": "sfo_virgin_clubhouse",
+  "airport": "SFO",
+  "name": "Virgin Atlantic Clubhouse",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "I",
+  "node": "sfo_l_virgin",
+  "locationText": "International Terminal A, level 5, left after security",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   },
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "09:00",
+    "close": "12:00"
+   },
+   {
+    "open": "21:30",
+    "close": "23:30"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  },
+  "notes": "Priority Pass hours are limited and sources disagree; check before going."
+ },
+ {
+  "id": "sfo_china_airlines",
+  "airport": "SFO",
+  "name": "China Airlines Dynasty Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "I",
+  "node": "sfo_l_china",
+  "locationText": "International Terminal A, level 4 near gate A1",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "09:00",
+    "close": "23:00"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "sfo_sky_club",
+  "airport": "SFO",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "1",
+  "node": "sfo_l_skyclub",
+  "locationText": "Boarding Area C, level 2, near gate C3",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "00:00"
+   }
+  ],
+  "notes": "Upgraded Points lists this under both Terminal 1 and Terminal 2; verify the terminal."
+ },
+ {
+  "id": "sfo_admirals_b",
+  "airport": "SFO",
+  "name": "Admirals Club",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "1",
+  "node": "sfo_l_admirals",
+  "locationText": "Harvey Milk Terminal 1, near gate B13",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "23:30"
+   }
+  ]
+ },
+ {
+  "id": "sfo_united_club_e",
+  "airport": "SFO",
+  "name": "United Club (Concourse E)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "3",
+  "node": "sfo_l_uc_e",
+  "locationText": "Terminal 3, Concourse E mezzanine near gate E4",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ {
+  "id": "sfo_united_club_f",
+  "airport": "SFO",
+  "name": "United Club (Concourse F)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "3",
+  "node": "sfo_l_uc_f",
+  "locationText": "Terminal 3, near gate F11",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "00:00"
+   }
+  ]
+ },
+ {
+  "id": "sfo_united_club_g",
+  "airport": "SFO",
+  "name": "United Club (International G)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "I",
+  "node": "sfo_l_uc_g",
+  "locationText": "International Terminal G, between gates G6 and G9",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SFO lounges",
+    "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "07:00",
+    "close": "01:15"
+   }
+  ]
+ },
+ {
+  "id": "jfk_centurion",
+  "airport": "JFK",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_centurion",
+  "locationText": "Terminal 4, level 4, just beyond the TSA checkpoints",
+  "status": "open",
+  "confidence": "high",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "jfk_sapphire",
+  "airport": "JFK",
+  "name": "Chase Sapphire Lounge by The Club",
+  "networks": [
+   "chase_sapphire"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_sapphire",
+  "locationText": "Terminal 4, upper level, just after security",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ {
+  "id": "jfk_capital_one",
+  "airport": "JFK",
+  "name": "Capital One Lounge",
+  "networks": [
+   "capital_one"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_c1",
+  "locationText": "Terminal 4 retail hall",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "00:00",
+    "close": "23:59"
+   }
+  ]
+ },
+ {
+  "id": "jfk_hellosky",
+  "airport": "JFK",
+  "name": "HelloSky",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_hellosky",
+  "locationText": "Terminal 4, next to gate A2",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "00:00",
+    "close": "23:59"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "jfk_virgin",
+  "airport": "JFK",
+  "name": "Virgin Atlantic Clubhouse",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_virgin",
+  "locationText": "Terminal 4, above gates A4–A5",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "08:00"
+   },
+   {
+    "open": "15:00",
+    "close": "23:30"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  },
+  "notes": "Priority Pass hours are limited and change often."
+ },
+ {
+  "id": "jfk_sky_club_a",
+  "airport": "JFK",
+  "name": "Delta Sky Club (Concourse A)",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_sky_a",
+  "locationText": "Terminal 4, near gate A8",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:30"
+   }
+  ]
+ },
+ {
+  "id": "jfk_sky_club_b",
+  "airport": "JFK",
+  "name": "Delta Sky Club (Concourse B)",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "4",
+  "node": "jfk_l_sky_b",
+  "locationText": "Terminal 4, near gate B31",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:45",
+    "close": "23:30"
+   }
+  ]
+ },
+ {
+  "id": "jfk_air_france",
+  "airport": "JFK",
+  "name": "Air France Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "1",
+  "node": "jfk_l_airfrance",
+  "locationText": "Terminal 1, level 3 near gate 1",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "07:00",
+    "close": "21:00"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "jfk_primeclass",
+  "airport": "JFK",
+  "name": "Primeclass Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "1",
+  "node": "jfk_l_primeclass",
+  "locationText": "Terminal 1, near gates 8 and 9",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   },
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "conditions": {
+   "internationalOnly": true,
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "jfk_admirals_t8",
+  "airport": "JFK",
+  "name": "Admirals Club",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "8",
+  "node": "jfk_l_admirals",
+  "locationText": "Terminal 8, Concourse C, level 3, across from gate 42",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: JFK lounges",
+    "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:15",
+    "close": "22:30"
+   }
+  ]
+ },
+ {
+  "id": "lga_centurion",
+  "airport": "LGA",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "B",
+  "node": "lga_l_centurion",
+  "locationText": "Terminal B, after security",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "open": "05:00",
+    "close": "21:00"
+   },
+   {
+    "days": [
+     7
+    ],
+    "open": "05:00",
+    "close": "20:00"
+   }
+  ],
+  "notes": "Exact position inside Terminal B not yet verified."
+ },
+ {
+  "id": "lga_sapphire",
+  "airport": "LGA",
+  "name": "Chase Sapphire Lounge by The Club",
+  "networks": [
+   "chase_sapphire"
+  ],
+  "terminal": "B",
+  "node": "lga_l_sapphire",
+  "locationText": "Terminal B, ground floor",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "21:30"
+   }
+  ]
+ },
+ {
+  "id": "lga_capital_one",
+  "airport": "LGA",
+  "name": "Capital One Landing",
+  "networks": [
+   "capital_one"
+  ],
+  "terminal": "B",
+  "node": "lga_l_c1",
+  "locationText": "Terminal B, on the bridge to the western gates",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "lga_admirals",
+  "airport": "LGA",
+  "name": "Admirals Club",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "B",
+  "node": "lga_l_admirals",
+  "locationText": "Terminal B western concourse, near gates 30–31",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "21:30"
+   }
+  ]
+ },
+ {
+  "id": "lga_united_club",
+  "airport": "LGA",
+  "name": "United Club",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "B",
+  "node": "lga_l_uc",
+  "locationText": "Terminal B eastern concourse (gates 40–59)",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "20:30"
+   }
+  ]
+ },
+ {
+  "id": "lga_sky_club",
+  "airport": "LGA",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "C",
+  "node": "lga_l_sky",
+  "locationText": "Terminal C, level 4 (entrance on level 3)",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LGA lounges",
+    "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "open": "05:00",
+    "close": "21:30"
+   },
+   {
+    "days": [
+     7
+    ],
+    "open": "05:00",
+    "close": "19:30"
+   }
+  ]
+ },
+ {
+  "id": "ewr_centurion",
+  "airport": "EWR",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "A",
+  "node": "ewr_a_low",
+  "locationText": "Terminal A (opening announced)",
+  "status": "comingSoon",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ]
+ },
+ {
+  "id": "ewr_sky_club",
+  "airport": "EWR",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "A",
+  "node": "ewr_l_sky",
+  "locationText": "Terminal A, near gate A8",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "open": "05:00",
+    "close": "20:15"
+   },
+   {
+    "days": [
+     7
+    ],
+    "open": "05:00",
+    "close": "18:30"
+   }
+  ]
+ },
+ {
+  "id": "ewr_united_club_a",
+  "airport": "EWR",
+  "name": "United Club (Terminal A)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "A",
+  "node": "ewr_l_uc_a",
+  "locationText": "Terminal A, across from gate A27",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "ewr_lufthansa",
+  "airport": "EWR",
+  "name": "Lufthansa Business Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "B",
+  "node": "ewr_l_lh",
+  "locationText": "Terminal B, Concourse B3, next to gate 60",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "14:15",
+    "close": "21:30"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  },
+  "notes": "One source lists Priority Pass here and another does not; check before going."
+ },
+ {
+  "id": "ewr_minute_suites",
+  "airport": "EWR",
+  "name": "Minute Suites",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "C",
+  "node": "ewr_l_minute",
+  "locationText": "Terminal C, near gate C125",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "00:00",
+    "close": "23:59"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 60
+  },
+  "notes": "Private rest suite, one hour with Priority Pass, subject to availability."
+ },
+ {
+  "id": "ewr_united_club_c74",
+  "airport": "EWR",
+  "name": "United Club (C74)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "C",
+  "node": "ewr_l_uc_c1",
+  "locationText": "Terminal C, near gate C74",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "ewr_united_club_c123",
+  "airport": "EWR",
+  "name": "United Club (C123)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "C",
+  "node": "ewr_l_uc_c3",
+  "locationText": "Terminal C, near gate C123",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: EWR lounges",
+    "url": "https://upgradedpoints.com/travel/airports/newark-liberty-ewr-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:30"
+   }
+  ]
+ },
+ {
+  "id": "ord_sky_club",
+  "airport": "ORD",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "5",
+  "node": "ord_l_sky",
+  "locationText": "Terminal 5, Concourse M, between gates M11 and M14",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "open": "04:30",
+    "close": "20:00"
+   },
+   {
+    "days": [
+     7
+    ],
+    "open": "04:30",
+    "close": "18:30"
+   }
+  ]
+ },
+ {
+  "id": "ord_air_france",
+  "airport": "ORD",
+  "name": "Air France Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "5",
+  "node": "ord_l_af",
+  "locationText": "Terminal 5, near gate M17",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:30",
+    "close": "23:30"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  },
+  "restrictedWindows": [
+   {
+    "network": "priority_pass",
+    "from": "12:00",
+    "to": "17:00",
+    "note": "No Priority Pass entry"
+   }
+  ]
+ },
+ {
+  "id": "ord_swissport",
+  "airport": "ORD",
+  "name": "Swissport Lounge",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "5",
+  "node": "ord_l_swissport",
+  "locationText": "Terminal 5, next to gate M13",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   },
+   {
+    "title": "Upgraded Points: Priority Pass US lounge list",
+    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "07:00",
+    "close": "00:00"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 180
+  }
+ },
+ {
+  "id": "ord_uc_b6",
+  "airport": "ORD",
+  "name": "United Club (B6)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "1",
+  "node": "ord_l_uc_b6",
+  "locationText": "Terminal 1, near gate B6",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "23:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_uc_b18",
+  "airport": "ORD",
+  "name": "United Club (B18)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "1",
+  "node": "ord_l_uc_b18",
+  "locationText": "Terminal 1, near gate B18",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_uc_c10",
+  "airport": "ORD",
+  "name": "United Club (C10)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "1",
+  "node": "ord_l_uc_c10",
+  "locationText": "Terminal 1, near gate C10",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_uc_e7",
+  "airport": "ORD",
+  "name": "United Club (E7)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "2",
+  "node": "ord_l_uc_e7",
+  "locationText": "Terminal 2, near gate E7",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "07:30",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_uc_f9",
+  "airport": "ORD",
+  "name": "United Club (F9)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "2",
+  "node": "ord_l_uc_f9",
+  "locationText": "Terminal 2, near gate F9",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_adm_g8",
+  "airport": "ORD",
+  "name": "Admirals Club (G8)",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "3",
+  "node": "ord_l_adm_g8",
+  "locationText": "Terminal 3, near gate G8",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "06:15",
+    "close": "21:45"
+   }
+  ]
+ },
+ {
+  "id": "ord_adm_hk",
+  "airport": "ORD",
+  "name": "Admirals Club (H/K)",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "3",
+  "node": "ord_l_adm_hk",
+  "locationText": "Terminal 3, H6/K6 crosswalk",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "23:00"
+   }
+  ]
+ },
+ {
+  "id": "ord_adm_l",
+  "airport": "ORD",
+  "name": "Admirals Club (L)",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "3",
+  "node": "ord_l_adm_l",
+  "locationText": "Terminal 3, before gate L1",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: ORD lounges",
+    "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "21:45"
+   }
+  ]
+ },
+ {
+  "id": "den_centurion",
+  "airport": "DEN",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "C",
+  "node": "den_l_centurion",
+  "locationText": "Concourse C, mezzanine near gate C46",
+  "status": "open",
+  "confidence": "high",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "den_capital_one",
+  "airport": "DEN",
+  "name": "Capital One Lounge",
+  "networks": [
+   "capital_one"
+  ],
+  "terminal": "A",
+  "node": "den_l_c1",
+  "locationText": "Concourse A, mezzanine near gate A34",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "den_sky_club",
+  "airport": "DEN",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "A",
+  "node": "den_l_sky",
+  "locationText": "Concourse A, level 4",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "days": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "open": "04:30",
+    "close": "00:15"
+   },
+   {
+    "days": [
+     7
+    ],
+    "open": "04:30",
+    "close": "19:00"
+   }
+  ]
+ },
+ {
+  "id": "den_uc_a25",
+  "airport": "DEN",
+  "name": "United Club (A25)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "A",
+  "node": "den_l_uc_a25",
+  "locationText": "Concourse A, near gate A25",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:00",
+    "close": "20:30"
+   }
+  ]
+ },
+ {
+  "id": "den_uc_b32",
+  "airport": "DEN",
+  "name": "United Club (B32)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "B",
+  "node": "den_l_uc_b32",
+  "locationText": "Concourse B, near gate B32",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:30",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "den_uc_b44",
+  "airport": "DEN",
+  "name": "United Club (B44)",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "B",
+  "node": "den_l_uc_b44",
+  "locationText": "Concourse B, near gate B44",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:30",
+    "close": "21:00"
+   }
+  ]
+ },
+ {
+  "id": "den_admirals",
+  "airport": "DEN",
+  "name": "Admirals Club",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "C",
+  "node": "den_l_adm",
+  "locationText": "Concourse C, mezzanine near gate C32",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: DEN lounges",
+    "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "23:30"
+   }
+  ]
+ },
+ {
+  "id": "slc_centurion",
+  "airport": "SLC",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "B",
+  "node": "slc_l_centurion",
+  "locationText": "Concourse B, level 3, near gate B31",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:45",
+    "close": "23:15"
+   }
+  ]
+ },
+ {
+  "id": "slc_sky_club_a",
+  "airport": "SLC",
+  "name": "Delta Sky Club (Concourse A)",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "A",
+  "node": "slc_l_sky_a",
+  "locationText": "Concourse A, level 2, east of Airport Plaza",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:45",
+    "close": "23:15"
+   }
+  ]
+ },
+ {
+  "id": "slc_sky_club_b",
+  "airport": "SLC",
+  "name": "Delta Sky Club (Concourse B)",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "B",
+  "node": "slc_l_sky_b",
+  "locationText": "Center of Concourse B",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "05:45",
+    "close": "22:30"
+   }
+  ]
+ },
+ {
+  "id": "slc_minute_suites",
+  "airport": "SLC",
+  "name": "Minute Suites",
+  "networks": [
+   "priority_pass"
+  ],
+  "terminal": "A",
+  "node": "slc_l_minute",
+  "locationText": "Concourse A, near gate A33",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: SLC lounges",
+    "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "00:00",
+    "close": "23:59"
+   }
+  ],
+  "conditions": {
+   "maxStayMinutes": 60
+  },
+  "notes": "Private rest suite, one hour with Priority Pass, subject to availability."
+ },
+ {
+  "id": "lax_centurion",
+  "airport": "LAX",
+  "name": "The Centurion Lounge",
+  "networks": [
+   "centurion"
+  ],
+  "terminal": "B",
+  "node": "lax_l_centurion",
+  "locationText": "Tom Bradley International Terminal, on the left after security",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Amex: Centurion Lounge network",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network"
+   },
+   {
+    "title": "Upgraded Points: LAX lounges",
+    "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "06:00",
+    "close": "22:00"
+   }
+  ]
+ },
+ {
+  "id": "lax_sky_club",
+  "airport": "LAX",
+  "name": "Delta Sky Club",
+  "networks": [
+   "delta_sky_club"
+  ],
+  "terminal": "3",
+  "node": "lax_l_sky",
+  "locationText": "Terminal 3, level 3, near gate 34",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LAX lounges",
+    "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:15",
+    "close": "00:30"
+   }
+  ]
+ },
+ {
+  "id": "lax_admirals_t4",
+  "airport": "LAX",
+  "name": "Admirals Club (Terminal 4)",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "4",
+  "node": "lax_l_adm_t4",
+  "locationText": "Terminal 4, near gate 41",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LAX lounges",
+    "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "01:00"
+   }
+  ]
+ },
+ {
+  "id": "lax_admirals_tbit",
+  "airport": "LAX",
+  "name": "Admirals Club (Tom Bradley)",
+  "networks": [
+   "admirals_club"
+  ],
+  "terminal": "B",
+  "node": "lax_l_adm_tbit",
+  "locationText": "Tom Bradley, level 4, between gates 151 and 153",
+  "status": "open",
+  "confidence": "medium",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LAX lounges",
+    "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   }
+  ],
+  "hours": [
+   {
+    "open": "04:30",
+    "close": "00:15"
+   }
+  ]
+ },
+ {
+  "id": "lax_united_club",
+  "airport": "LAX",
+  "name": "United Club",
+  "networks": [
+   "united_club"
+  ],
+  "terminal": "7",
+  "node": "lax_l_uc",
+  "locationText": "Terminal 7",
+  "status": "open",
+  "confidence": "low",
+  "lastVerified": "2026-12-16",
+  "sources": [
+   {
+    "title": "Upgraded Points: LAX lounges",
+    "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   }
+  ]
+ }
+]

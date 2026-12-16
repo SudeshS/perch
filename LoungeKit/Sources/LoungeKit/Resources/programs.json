@@ -1,0 +1,243 @@
+[
+ {
+  "id": "amex_platinum",
+  "name": "The Platinum Card",
+  "category": "creditCard",
+  "issuer": "American Express",
+  "includes": [
+   "priority_pass_select_amex"
+  ],
+  "notes": "Centurion, Priority Pass Select (lounges only), Delta Sky Club on Delta flights, Escape, Plaza Premium."
+ },
+ {
+  "id": "amex_business_platinum",
+  "name": "The Business Platinum Card",
+  "category": "creditCard",
+  "issuer": "American Express",
+  "includes": [
+   "priority_pass_select_amex"
+  ]
+ },
+ {
+  "id": "amex_centurion_card",
+  "name": "Centurion Card",
+  "category": "creditCard",
+  "issuer": "American Express",
+  "includes": [
+   "priority_pass_select_amex"
+  ]
+ },
+ {
+  "id": "delta_reserve",
+  "name": "Delta SkyMiles Reserve",
+  "category": "creditCard",
+  "issuer": "American Express"
+ },
+ {
+  "id": "chase_sapphire_reserve",
+  "name": "Chase Sapphire Reserve",
+  "category": "creditCard",
+  "issuer": "Chase",
+  "includes": [
+   "priority_pass_select_chase"
+  ]
+ },
+ {
+  "id": "capital_one_venture_x",
+  "name": "Capital One Venture X",
+  "category": "creditCard",
+  "issuer": "Capital One",
+  "includes": [
+   "priority_pass_select_c1"
+  ]
+ },
+ {
+  "id": "citi_aa_executive",
+  "name": "Citi AAdvantage Executive",
+  "category": "creditCard",
+  "issuer": "Citi",
+  "includes": [
+   "aa_admirals_member"
+  ]
+ },
+ {
+  "id": "united_club_card",
+  "name": "United Club Infinite / Club Card",
+  "category": "creditCard",
+  "issuer": "Chase",
+  "includes": [
+   "united_club_member"
+  ]
+ },
+ {
+  "id": "priority_pass_select",
+  "name": "Priority Pass Select (paid)",
+  "category": "loungeNetwork",
+  "issuer": "Priority Pass"
+ },
+ {
+  "id": "priority_pass_prestige",
+  "name": "Priority Pass Prestige (paid)",
+  "category": "loungeNetwork",
+  "issuer": "Priority Pass"
+ },
+ {
+  "id": "priority_pass_select_amex",
+  "name": "Priority Pass Select via Amex",
+  "category": "loungeNetwork",
+  "issuer": "Priority Pass",
+  "notes": "Lounges only. Restaurants, spas and some experiences are excluded for Amex members."
+ },
+ {
+  "id": "priority_pass_select_chase",
+  "name": "Priority Pass via Chase",
+  "category": "loungeNetwork",
+  "issuer": "Priority Pass"
+ },
+ {
+  "id": "priority_pass_select_c1",
+  "name": "Priority Pass via Capital One",
+  "category": "loungeNetwork",
+  "issuer": "Priority Pass"
+ },
+ {
+  "id": "delta_sky_club_member",
+  "name": "Delta Sky Club membership",
+  "category": "airlineMembership",
+  "airline": "DL"
+ },
+ {
+  "id": "united_club_member",
+  "name": "United Club membership",
+  "category": "airlineMembership",
+  "airline": "UA"
+ },
+ {
+  "id": "aa_admirals_member",
+  "name": "Admirals Club membership",
+  "category": "airlineMembership",
+  "airline": "AA"
+ },
+ {
+  "id": "delta_medallion_silver",
+  "name": "Delta Medallion Silver",
+  "category": "airlineStatus",
+  "airline": "DL"
+ },
+ {
+  "id": "delta_medallion_gold",
+  "name": "Delta Medallion Gold",
+  "category": "airlineStatus",
+  "includes": [
+   "skyteam_elite_plus"
+  ],
+  "airline": "DL"
+ },
+ {
+  "id": "delta_medallion_platinum",
+  "name": "Delta Medallion Platinum",
+  "category": "airlineStatus",
+  "includes": [
+   "skyteam_elite_plus"
+  ],
+  "airline": "DL"
+ },
+ {
+  "id": "delta_medallion_diamond",
+  "name": "Delta Medallion Diamond",
+  "category": "airlineStatus",
+  "includes": [
+   "skyteam_elite_plus"
+  ],
+  "airline": "DL"
+ },
+ {
+  "id": "united_premier_silver",
+  "name": "United Premier Silver",
+  "category": "airlineStatus",
+  "airline": "UA"
+ },
+ {
+  "id": "united_premier_gold",
+  "name": "United Premier Gold",
+  "category": "airlineStatus",
+  "includes": [
+   "star_alliance_gold"
+  ],
+  "airline": "UA"
+ },
+ {
+  "id": "united_premier_platinum",
+  "name": "United Premier Platinum",
+  "category": "airlineStatus",
+  "includes": [
+   "star_alliance_gold"
+  ],
+  "airline": "UA"
+ },
+ {
+  "id": "united_premier_1k",
+  "name": "United Premier 1K",
+  "category": "airlineStatus",
+  "includes": [
+   "star_alliance_gold"
+  ],
+  "airline": "UA"
+ },
+ {
+  "id": "aa_gold",
+  "name": "AAdvantage Gold",
+  "category": "airlineStatus",
+  "airline": "AA"
+ },
+ {
+  "id": "aa_platinum",
+  "name": "AAdvantage Platinum",
+  "category": "airlineStatus",
+  "includes": [
+   "oneworld_sapphire"
+  ],
+  "airline": "AA"
+ },
+ {
+  "id": "aa_platinum_pro",
+  "name": "AAdvantage Platinum Pro",
+  "category": "airlineStatus",
+  "includes": [
+   "oneworld_sapphire"
+  ],
+  "airline": "AA"
+ },
+ {
+  "id": "aa_executive_platinum",
+  "name": "AAdvantage Executive Platinum",
+  "category": "airlineStatus",
+  "includes": [
+   "oneworld_emerald"
+  ],
+  "airline": "AA"
+ },
+ {
+  "id": "skyteam_elite_plus",
+  "name": "SkyTeam Elite Plus",
+  "category": "allianceStatus"
+ },
+ {
+  "id": "star_alliance_gold",
+  "name": "Star Alliance Gold",
+  "category": "allianceStatus"
+ },
+ {
+  "id": "oneworld_sapphire",
+  "name": "oneworld Sapphire",
+  "category": "allianceStatus"
+ },
+ {
+  "id": "oneworld_emerald",
+  "name": "oneworld Emerald",
+  "category": "allianceStatus",
+  "includes": [
+   "oneworld_sapphire"
+  ]
+ }
+]

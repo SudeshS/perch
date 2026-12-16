@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+node_modules/
+.wrangler/
+.dev.vars
+*.env
+.env*
