@@ -148,9 +148,31 @@ public struct Lounge: Codable, Identifiable, Hashable, Sendable {
     /// Extra conditions specific to this lounge, e.g. international departures only.
     public var conditions: LoungeConditions?
     public var notes: String?
+    public var amenities: Amenities?
     public var confidence: Confidence
     public var lastVerified: String       // ISO date the data was last checked
     public var sources: [SourceRef]
+}
+
+/// What a lounge offers, using the labels the Amex lounge finder shows ("Premium Food", "Showers", ...).
+public struct Amenities: Codable, Hashable, Sendable {
+    public enum FoodLevel: String, Codable, Sendable {
+        case premium, meals, snacks, none, unknown
+
+        public var displayName: String {
+            switch self {
+            case .premium: return "Premium food"
+            case .meals: return "Full meals"
+            case .snacks: return "Snacks and light bites"
+            case .none: return "No food"
+            case .unknown: return "Food not listed"
+            }
+        }
+    }
+    public var items: [String]
+    public var food: FoodLevel
+    public var confidence: Confidence
+    public var note: String?
 }
 
 public struct RestrictedWindow: Codable, Hashable, Sendable {
@@ -165,6 +187,8 @@ public struct LoungeConditions: Codable, Hashable, Sendable {
     /// Gate prefixes the departure must be from (e.g. ["A"] for SFO Golden Gate Lounge).
     public var departureGatePrefixes: [String]?
     public var maxStayMinutes: Int?
+    /// Lounge-specific entry limit that is stricter than the program's (The Club SFO: 150).
+    public var maxMinutesBeforeDeparture: Int?
 }
 
 // MARK: - Access rules

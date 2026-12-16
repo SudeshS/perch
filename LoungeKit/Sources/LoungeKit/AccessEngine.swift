@@ -76,8 +76,12 @@ public struct AccessEngine: Sendable {
                 if !cabinBased { reasons.append("\(rule.label): \(why)") }
                 continue
             }
-            options.append(AccessOption(rule: rule, network: rule.network,
-                                        windowOpens: windowOpens(rule.window, flight: flight, context: context)))
+            var opens = windowOpens(rule.window, flight: flight, context: context)
+            if let m = lounge.conditions?.maxMinutesBeforeDeparture {
+                let loungeOpens = flight.scheduledDeparture.addingTimeInterval(-Double(m) * 60)
+                opens = max(opens ?? loungeOpens, loungeOpens)
+            }
+            options.append(AccessOption(rule: rule, network: rule.network, windowOpens: opens))
         }
         if let best = options.min(by: Self.better) { return .eligible(best) }
         if !heldAny && reasons.isEmpty { return .notEligible(reason: "None of your programs get you in") }

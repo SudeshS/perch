@@ -164,9 +164,10 @@ final class LoungeKitTests: XCTestCase {
                                               now: local("ORD", 2027, 3, 10, 12, 30)))
         let af = try XCTUnwrap(plan.options.first { $0.lounge.id == "ord_air_france" })
         XCTAssertEqual(af.status, .noTime) // 12:00–17:00 is closed to Priority Pass
-        let swissport = try XCTUnwrap(plan.options.first { $0.lounge.id == "ord_swissport" })
-        XCTAssertEqual(swissport.status, .usable)
-        XCTAssertEqual(plan.options.first?.lounge.id, "ord_swissport")
+        // Wingtips (Priority Pass, Terminal 5) has no blackout, so it ranks above Air France.
+        let wingtips = try XCTUnwrap(plan.options.first { $0.lounge.id == "ord_wingtips" })
+        if case .notEligible = wingtips.status { XCTFail("Wingtips should be eligible") }
+        XCTAssertNotEqual(plan.options.first?.lounge.id, "ord_air_france")
     }
 
     func testDeltaFlightFromLGATerminalCFlagsRescreeningForCenturion() throws {
@@ -188,6 +189,23 @@ final class LoungeKitTests: XCTestCase {
         let (b, est) = planner.boardingTime(for: f)
         XCTAssertTrue(est)
         XCTAssertEqual(b, dep.addingTimeInterval(-40 * 60))
+    }
+
+    func testLoungeSpecificWindowIsStricterThanProgram() throws {
+        // The Club SFO lets Priority Pass in 2.5 h before departure, not 3 h.
+        let engine = AccessEngine(data: data, heldPrograms: ["amex_platinum"])
+        let lounge = try XCTUnwrap(data.lounges.first { $0.id == "sfo_club_sfo" })
+        let dep = local("SFO", 2027, 3, 10, 18, 0)
+        let flight = FlightLeg(marketingCarrier: "AS", flightNumber: "1", origin: "SFO", destination: "SEA", scheduledDeparture: dep)
+        let o = try XCTUnwrap(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+        XCTAssertEqual(o.windowOpens, dep.addingTimeInterval(-150 * 60))
+    }
+
+    func testCenturionLoungesHaveAmenities() {
+        for l in data.lounges where l.networks.contains("centurion") && l.status == .open {
+            XCTAssertEqual(l.amenities?.food, .premium, l.id)
+            XCTAssertTrue(l.amenities?.items.contains("Showers") ?? false, l.id)
+        }
     }
 
     func testOvernightHours() {

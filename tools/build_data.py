@@ -181,6 +181,59 @@ def lounge(id, airport, name, networks, terminal, node_id, location, hours, conf
 
 def daily(o, c): return [{"open": o, "close": c}]
 
+# Amenity lists use the labels the Amex lounge finder shows. "amex_*" sources were read on the
+# Amex Platinum lounge pages; SKY_CLUB is the set shown on the Sky Club pages we checked.
+S["amex_sfo_cent"] = {"title": "Amex: Centurion Lounge SFO (temporary)", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/The-Centurion-Lounge---Temporary-Location-Terminal-2-Concourse-D-rUJ5NvGkPK/"}
+S["amex_jfk_cent"] = {"title": "Amex: Centurion Lounge JFK", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/The-Centurion-Lounge-Terminal-4-ErTeaB28Ky/"}
+S["amex_lga_cent"] = {"title": "Amex: Centurion Lounge LGA", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LGA/The-Centurion-Lounge-Terminal-B-rALz196t39/"}
+S["amex_den_cent"] = {"title": "Amex: Centurion Lounge DEN", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DEN/The-Centurion-Lounge-Concourse-C-Y0gab269l3/"}
+S["amex_slc_cent"] = {"title": "Amex: Centurion Lounge SLC", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Concourse-B-QwpjoOEs8k/"}
+S["amex_lax_cent"] = {"title": "Amex: Centurion Lounge LAX", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/The-Centurion-Lounge-Tom-Bradley-International-Terminal-TBIT--4ZPl4dXooC/"}
+S["amex_sfo_sky"] = {"title": "Amex: Delta Sky Club SFO", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/Delta-Sky-Club-Terminal-1-Concourse-C-GSQPSOMxwi/"}
+S["amex_jfk_sky_a"] = {"title": "Amex: Delta Sky Club JFK Concourse A", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Delta-Sky-Club-Concourse-A-Terminal-4-rJA1sHidHA/"}
+S["amex_lga_sky"] = {"title": "Amex: Delta Sky Club LGA", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LGA/Delta-Sky-Club-Terminal-C-o34kmKXChU/"}
+S["amex_ord_wingtips"] = {"title": "Amex: Wingtips Lounge ORD", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ORD/Wingtips-Lounge-Terminal-5-Concourse-M-veClq5QxTk/"}
+S["amex_ord_af"] = {"title": "Amex: Air France Lounge ORD", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ORD/Air-France-Lounge-Terminal-5-FCbySjqN0m/"}
+S["amex_sfo_club"] = {"title": "Amex: The Club SFO", "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/The-Club-SFO-Terminal-1-Concourse-B-57pOEVn4m7/"}
+
+CENTURION = ["Premium Food", "Spirits & Liquor", "Beer & Wine", "Showers", "Wi-Fi", "TVs", "Flight Monitors", "Printers & Copiers"]
+SKY_CLUB = ["Premium Food", "Spirits & Liquor (charges apply)", "Beer & Wine", "Wi-Fi", "TVs", "Flight Monitors", "Printers & Copiers"]
+
+def amen(items, food, conf, note=None):
+    d = {"items": items, "food": food, "confidence": conf}
+    if note: d["note"] = note
+    return d
+
+AMENITIES = {
+    "sfo_centurion_t2": amen([x for x in CENTURION if x != "Printers & Copiers"], "premium", "high", "Right after security near Compass Books and Napa Farms Market."),
+    "jfk_centurion": amen(CENTURION + ["Private Rooms"], "premium", "high", "Two bars, a speakeasy and a Blue Roast coffee bar."),
+    "lga_centurion": amen(CENTURION, "premium", "high", "Curated cocktails and locally inspired food."),
+    "den_centurion": amen(CENTURION + ["Children's Rooms"], "premium", "high"),
+    "slc_centurion": amen(CENTURION, "premium", "high", "Blue Roast coffee bar and a year-round terrace."),
+    "lax_centurion": amen(CENTURION + ["Children's Rooms"], "premium", "high", "Family room for kids."),
+    "sfo_sky_club": amen(["Premium Food (charges apply)", "Spirits & Liquor", "Beer & Wine", "Showers", "Wi-Fi", "TVs", "Flight Monitors", "Printers & Copiers"], "premium", "high"),
+    "jfk_sky_club_a": amen(SKY_CLUB, "premium", "high"),
+    "jfk_sky_club_b": amen(SKY_CLUB, "premium", "medium", "Assumed the same as Concourse A; not checked."),
+    "lga_sky_club": amen(SKY_CLUB, "premium", "high"),
+    "ewr_sky_club": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "ord_sky_club": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "den_sky_club": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "slc_sky_club_a": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "slc_sky_club_b": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "lax_sky_club": amen(SKY_CLUB, "premium", "medium", "Assumed from other Sky Clubs; not checked."),
+    "sfo_club_sfo": amen(["Premium Food", "Spirits & Liquor", "Beer & Wine", "Showers (charges apply)", "Children's Rooms", "Wi-Fi", "TVs", "Flight Monitors"], "premium", "high", "Showers are booked and paid at the desk."),
+    "ord_air_france": amen(["Spirits & Liquor", "Beer & Wine", "Showers", "Wi-Fi", "TVs", "Flight Monitors"], "unknown", "high", "Smart casual dress."),
+    "ord_wingtips": amen(["Spirits & Liquor", "Beer & Wine", "Wi-Fi", "TVs"], "unknown", "high"),
+    "ewr_minute_suites": amen(["Private suite", "Daybed", "Wi-Fi"], "snacks", "low"),
+    "slc_minute_suites": amen(["Private suite", "Daybed", "Wi-Fi"], "snacks", "low"),
+}
+EXTRA_SOURCES = {
+    "sfo_centurion_t2": ["amex_sfo_cent"], "jfk_centurion": ["amex_jfk_cent"], "lga_centurion": ["amex_lga_cent"],
+    "den_centurion": ["amex_den_cent"], "slc_centurion": ["amex_slc_cent"], "lax_centurion": ["amex_lax_cent"],
+    "sfo_sky_club": ["amex_sfo_sky"], "jfk_sky_club_a": ["amex_jfk_sky_a"], "lga_sky_club": ["amex_lga_sky"],
+    "sfo_club_sfo": ["amex_sfo_club"], "ord_air_france": ["amex_ord_af"], "ord_wingtips": ["amex_ord_wingtips"],
+}
+
 # ---- SFO
 airport("SFO", "San Francisco International", "America/Los_Angeles", [
     node("sfo_chk_t1", "Harvey Milk Terminal 1 security", "checkpoint", "1"),
@@ -238,7 +291,7 @@ lounge("sfo_centurion_t3", "SFO", "The Centurion Lounge (Terminal 3)", ["centuri
        notes="Closed through 2027 for the Terminal 3 modernization.")
 lounge("sfo_club_sfo", "SFO", "The Club SFO", ["priority_pass"], "1", "sfo_l_clubsfo",
        "Harvey Milk Terminal 1, airside, just before gate B4", daily("04:30", "23:30"), "medium", src("up_sfo", "up_pp"),
-       conditions={"maxStayMinutes": 180})
+       conditions={"maxStayMinutes": 180, "maxMinutesBeforeDeparture": 150})
 lounge("sfo_golden_gate", "SFO", "Golden Gate Lounge", ["priority_pass"], "I", "sfo_l_ggl",
        "International Terminal A, level 4, first left after security", daily("07:00", "23:30"), "medium", src("up_sfo", "up_pp"),
        conditions={"departureGatePrefixes": ["A"], "maxStayMinutes": 180},
@@ -253,8 +306,7 @@ lounge("sfo_china_airlines", "SFO", "China Airlines Dynasty Lounge", ["priority_
        "International Terminal A, level 4 near gate A1", daily("09:00", "23:00"), "low", src("up_pp"),
        conditions={"maxStayMinutes": 180})
 lounge("sfo_sky_club", "SFO", "Delta Sky Club", ["delta_sky_club"], "1", "sfo_l_skyclub",
-       "Boarding Area C, level 2, near gate C3", daily("04:30", "00:00"), "low", src("up_sfo"),
-       notes="Upgraded Points lists this under both Terminal 1 and Terminal 2; verify the terminal.")
+       "Harvey Milk Terminal 1, Concourse C: right after security, on the left near gate C3", daily("04:30", "00:00"), "medium", src("up_sfo"))
 lounge("sfo_admirals_b", "SFO", "Admirals Club", ["admirals_club"], "1", "sfo_l_admirals",
        "Harvey Milk Terminal 1, near gate B13", daily("04:30", "23:30"), "medium", src("up_sfo"))
 lounge("sfo_united_club_e", "SFO", "United Club (Concourse E)", ["united_club"], "3", "sfo_l_uc_e",
@@ -296,7 +348,7 @@ airport("JFK", "New York John F. Kennedy", "America/New_York", [
     edge("jfk_chk_t4", "jfk_chk_t1", 30, "landside", "Exit, take AirTrain to Terminal 1 and clear security again"),
     edge("jfk_chk_t4", "jfk_chk_t8", 30, "landside", "Exit, take AirTrain to Terminal 8 and clear security again"),
     edge("jfk_chk_t4", "jfk_chk_t5", 30, "landside", "Exit, take AirTrain to Terminal 5 and clear security again"),
-    edge("jfk_l_centurion", "jfk_t4_hall", 2, note="Level 4, just past the TSA checkpoints"),
+    edge("jfk_l_centurion", "jfk_t4_hall", 2, note="Turn left after security; the lounge is on level 4"),
     edge("jfk_l_sapphire", "jfk_t4_hall", 2, note="Upper level, just after security"),
     edge("jfk_l_c1", "jfk_t4_hall", 1, note="In the retail hall"),
     edge("jfk_l_hellosky", "jfk_t4_a", 1, note="Next to gate A2"),
@@ -351,16 +403,16 @@ airport("LGA", "New York LaGuardia", "America/New_York", [
     edge("lga_b_hall", "lga_b_east", 6, note="Cross the bridge to the eastern concourse"),
     edge("lga_chk_c", "lga_c_gates", 4),
     edge("lga_chk_b", "lga_chk_c", 30, "landside", "Terminals B and C are not connected airside. Exit, take the terminal bus and clear security again"),
-    edge("lga_l_centurion", "lga_b_hall", 3, note="Follow signs for the Centurion Lounge"),
+    edge("lga_l_centurion", "lga_b_east", 3, note="Level 4, near the entrance to the eastern concourse bridge"),
     edge("lga_l_sapphire", "lga_b_hall", 3, note="Ground floor"),
     edge("lga_l_c1", "lga_b_west", 2, note="On the bridge to the western gates"),
     edge("lga_l_admirals", "lga_b_west", 2, note="Near gates 30–31"),
     edge("lga_l_uc", "lga_b_east", 2, note="Eastern concourse"),
-    edge("lga_l_sky", "lga_c_gates", 3, note="Entrance on level 3, lounge on level 4"),
+    edge("lga_l_sky", "lga_c_gates", 2, note="On the Sky Way, to the left as you leave security"),
 ])
 lounge("lga_centurion", "LGA", "The Centurion Lounge", ["centurion"], "B", "lga_l_centurion",
-       "Terminal B, after security", [{"days": [1, 2, 3, 4, 5, 6], "open": "05:00", "close": "21:00"}, {"days": [7], "open": "05:00", "close": "20:00"}],
-       "medium", src("amex_network", "up_lga"), notes="Exact position inside Terminal B not yet verified.")
+       "Terminal B, level 4, near the entrance to the eastern concourse bridge", [{"days": [1, 2, 3, 4, 5, 6], "open": "05:00", "close": "21:00"}, {"days": [7], "open": "05:00", "close": "20:00"}],
+       "medium", src("amex_network", "up_lga"))
 lounge("lga_sapphire", "LGA", "Chase Sapphire Lounge by The Club", ["chase_sapphire"], "B", "lga_l_sapphire",
        "Terminal B, ground floor", daily("04:30", "21:30"), "medium", src("up_lga"))
 lounge("lga_capital_one", "LGA", "Capital One Landing", ["capital_one"], "B", "lga_l_c1",
@@ -437,7 +489,7 @@ airport("ORD", "Chicago O'Hare", "America/Chicago", [
     node("ord_m", "Gates M1–M21", "gates", "5", gates("M", 1, 21)),
     node("ord_l_sky", "Delta Sky Club", "lounge", "5"),
     node("ord_l_af", "Air France Lounge", "lounge", "5"),
-    node("ord_l_swissport", "Swissport Lounge", "lounge", "5"),
+    node("ord_l_wingtips", "Wingtips Lounge", "lounge", "5"),
     node("ord_l_uc_b6", "United Club (B6)", "lounge", "1"),
     node("ord_l_uc_b18", "United Club (B18)", "lounge", "1"),
     node("ord_l_uc_c10", "United Club (C10)", "lounge", "1"),
@@ -457,7 +509,7 @@ airport("ORD", "Chicago O'Hare", "America/Chicago", [
     edge("ord_chk_t3", "ord_chk_t5", 30, "landside", "Exit, take the Airport Transit System to Terminal 5 and clear security again"),
     edge("ord_l_sky", "ord_m", 2, note="Concourse M, between gates M11 and M14"),
     edge("ord_l_af", "ord_m", 3, note="Near gate M17"),
-    edge("ord_l_swissport", "ord_m", 2, note="Next to gate M13"),
+    edge("ord_l_wingtips", "ord_m", 3, note="After security, near gate M19"),
     edge("ord_l_uc_b6", "ord_b", 1, note="Near gate B6"), edge("ord_l_uc_b18", "ord_b", 3, note="Near gate B18"),
     edge("ord_l_uc_c10", "ord_c", 2, note="Near gate C10"), edge("ord_l_uc_e7", "ord_e", 2, note="Near gate E7"),
     edge("ord_l_uc_f9", "ord_f", 2, note="Near gate F9"), edge("ord_l_adm_g8", "ord_g", 2, note="Near gate G8"),
@@ -468,8 +520,9 @@ lounge("ord_sky_club", "ORD", "Delta Sky Club", ["delta_sky_club"], "5", "ord_l_
 lounge("ord_air_france", "ORD", "Air France Lounge", ["priority_pass"], "5", "ord_l_af", "Terminal 5, near gate M17",
        daily("05:30", "23:30"), "medium", src("up_ord", "up_pp"), conditions={"maxStayMinutes": 180},
        restrictedWindows=[{"network": "priority_pass", "from": "12:00", "to": "17:00", "note": "No Priority Pass entry"}])
-lounge("ord_swissport", "ORD", "Swissport Lounge", ["priority_pass"], "5", "ord_l_swissport", "Terminal 5, next to gate M13",
-       daily("07:00", "00:00"), "medium", src("up_ord", "up_pp"), conditions={"maxStayMinutes": 180})
+lounge("ord_wingtips", "ORD", "Wingtips Lounge", ["priority_pass"], "5", "ord_l_wingtips", "Terminal 5, Concourse M, after security near gate M19",
+       None, "medium", src("up_ord"), conditions={"maxStayMinutes": 180},
+       notes="Amex lists Wingtips here; older guides list a Swissport lounge near M13, which it may have replaced.")
 for lid, n, nm, loc, h in [("ord_uc_b6", "ord_l_uc_b6", "United Club (B6)", "Terminal 1, near gate B6", ("04:30", "23:00")),
                            ("ord_uc_b18", "ord_l_uc_b18", "United Club (B18)", "Terminal 1, near gate B18", ("05:00", "21:00")),
                            ("ord_uc_c10", "ord_l_uc_c10", "United Club (C10)", "Terminal 1, near gate C10", ("05:00", "21:00")),
@@ -589,13 +642,13 @@ airport("LAX", "Los Angeles International", "America/Los_Angeles", [
     edge("lax_tbit_hall", "lax_tbit_gates", 5), edge("lax_tbit_gates", "lax_tbit_west", 10, note="Walkway to the West Gates"),
     edge("lax_tbit_hall", "lax_t4", 6, note="Airside connector from Tom Bradley to Terminal 4"),
     edge("lax_t4", "lax_t5", 5), edge("lax_t5", "lax_t6", 5), edge("lax_t6", "lax_t7", 5), edge("lax_t7", "lax_t8", 4),
-    edge("lax_l_centurion", "lax_tbit_hall", 1, note="On the left after security"),
+    edge("lax_l_centurion", "lax_tbit_hall", 2, note="Take the elevator on the left from level 4 down to level 2"),
     edge("lax_l_sky", "lax_t3", 2, note="Level 3 near gate 34"),
     edge("lax_l_adm_t4", "lax_t4", 2, note="Near gate 41"),
     edge("lax_l_adm_tbit", "lax_tbit_gates", 2, note="Level 4, between gates 151 and 153"),
     edge("lax_l_uc", "lax_t7", 2),
 ])
-lounge("lax_centurion", "LAX", "The Centurion Lounge", ["centurion"], "B", "lax_l_centurion", "Tom Bradley International Terminal, on the left after security",
+lounge("lax_centurion", "LAX", "The Centurion Lounge", ["centurion"], "B", "lax_l_centurion", "Tom Bradley International Terminal: after security walk toward the bridge to the Great Hall, then take the elevator on the left from level 4 to level 2",
        daily("06:00", "22:00"), "medium", src("amex_network", "up_lax"))
 lounge("lax_sky_club", "LAX", "Delta Sky Club", ["delta_sky_club"], "3", "lax_l_sky", "Terminal 3, level 3, near gate 34",
        daily("04:15", "00:30"), "medium", src("up_lax"))
@@ -610,6 +663,11 @@ def write(name, obj):
     with open(os.path.join(OUT, name), "w") as f:
         json.dump(obj, f, indent=1, ensure_ascii=False)
         f.write("\n")
+
+for l in LOUNGES:
+    if l["id"] in AMENITIES: l["amenities"] = AMENITIES[l["id"]]
+    for k in EXTRA_SOURCES.get(l["id"], []): l["sources"].append(S[k])
+assert set(AMENITIES) <= {l["id"] for l in LOUNGES}, set(AMENITIES) - {l["id"] for l in LOUNGES}
 
 os.makedirs(OUT, exist_ok=True)
 write("carriers.json", [{"code": c, "name": n, **({"alliance": a} if a else {})} for c, n, a in CARRIERS])

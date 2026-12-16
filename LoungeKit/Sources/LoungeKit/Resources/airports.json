@@ -668,7 +668,7 @@
     "to": "jfk_t4_hall",
     "minutes": 2,
     "kind": "walk",
-    "note": "Level 4, just past the TSA checkpoints"
+    "note": "Turn left after security; the lounge is on level 4"
    },
    {
     "from": "jfk_l_sapphire",
@@ -872,10 +872,10 @@
    },
    {
     "from": "lga_l_centurion",
-    "to": "lga_b_hall",
+    "to": "lga_b_east",
     "minutes": 3,
     "kind": "walk",
-    "note": "Follow signs for the Centurion Lounge"
+    "note": "Level 4, near the entrance to the eastern concourse bridge"
    },
    {
     "from": "lga_l_sapphire",
@@ -908,9 +908,9 @@
    {
     "from": "lga_l_sky",
     "to": "lga_c_gates",
-    "minutes": 3,
+    "minutes": 2,
     "kind": "walk",
-    "note": "Entrance on level 3, lounge on level 4"
+    "note": "On the Sky Way, to the left as you leave security"
    }
   ],
   "walkingConfidence": "low",
@@ -1309,8 +1309,8 @@
     "terminal": "5"
    },
    {
-    "id": "ord_l_swissport",
-    "name": "Swissport Lounge",
+    "id": "ord_l_wingtips",
+    "name": "Wingtips Lounge",
     "kind": "lounge",
     "terminal": "5"
    },
@@ -1462,11 +1462,11 @@
     "note": "Near gate M17"
    },
    {
-    "from": "ord_l_swissport",
+    "from": "ord_l_wingtips",
     "to": "ord_m",
-    "minutes": 2,
+    "minutes": 3,
     "kind": "walk",
-    "note": "Next to gate M13"
+    "note": "After security, near gate M19"
    },
    {
     "from": "ord_l_uc_b6",
@@ -2297,9 +2297,9 @@
    {
     "from": "lax_l_centurion",
     "to": "lax_tbit_hall",
-    "minutes": 1,
+    "minutes": 2,
     "kind": "walk",
-    "note": "On the left after security"
+    "note": "Take the elevator on the left from level 4 down to level 2"
    },
    {
     "from": "lax_l_sky",

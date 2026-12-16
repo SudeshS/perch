@@ -15,6 +15,15 @@ struct LoungeDetailView: View {
                 Text(plan.lounge.locationText)
                 LabeledContent("Hours", value: Fmt.hours(plan.lounge.hours))
             }
+            if let a = plan.lounge.amenities {
+                Section {
+                    AmenitiesView(amenities: a)
+                } header: {
+                    Text("What's offered")
+                } footer: {
+                    Text([a.note, "Confidence: \(a.confidence.rawValue.capitalized)"].compactMap { $0 }.joined(separator: " "))
+                }
+            }
             Section("Your time") {
                 if let e = plan.enterAt { LabeledContent("Earliest entry", value: Fmt.time(e, tz: tz)) }
                 if let l = plan.leaveBy { LabeledContent("Leave by", value: Fmt.time(l, tz: tz)) }
@@ -98,5 +107,46 @@ struct EditFlightView: View {
 
     func binding(_ kp: ReferenceWritableKeyPath<FlightRecord, String?>) -> Binding<String> {
         Binding(get: { flight[keyPath: kp] ?? "" }, set: { flight[keyPath: kp] = $0.nilIfBlank })
+    }
+}
+
+/// Amex-app style amenity grid: the food level first, then one tile per amenity.
+struct AmenitiesView: View {
+    let amenities: Amenities
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Label(amenities.food.displayName, systemImage: foodIcon)
+                .font(.headline)
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 140), alignment: .leading)], alignment: .leading, spacing: 10) {
+                ForEach(amenities.items.filter { $0 != "Premium Food" }, id: \.self) { item in
+                    Label(item, systemImage: Self.icon(for: item))
+                        .font(.subheadline)
+                }
+            }
+        }
+        .padding(.vertical, 4)
+    }
+
+    private var foodIcon: String {
+        switch amenities.food {
+        case .premium, .meals: return "fork.knife"
+        case .snacks: return "takeoutbag.and.cup.and.straw"
+        case .none, .unknown: return "questionmark.circle"
+        }
+    }
+
+    static func icon(for item: String) -> String {
+        let s = item.lowercased()
+        if s.contains("spirit") || s.contains("liquor") || s.contains("bar") { return "wineglass" }
+        if s.contains("beer") || s.contains("wine") { return "mug" }
+        if s.contains("shower") { return "shower" }
+        if s.contains("wi-fi") || s.contains("wifi") { return "wifi" }
+        if s.contains("tv") { return "tv" }
+        if s.contains("monitor") { return "airplane.departure" }
+        if s.contains("print") { return "printer" }
+        if s.contains("suite") || s.contains("bed") { return "bed.double" }
+        if s.contains("spa") { return "sparkles" }
+        return "checkmark.circle"
     }
 }

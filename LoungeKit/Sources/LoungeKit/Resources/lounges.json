@@ -20,6 +20,10 @@
    {
     "title": "Upgraded Points: SFO lounges",
     "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge SFO (temporary)",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/The-Centurion-Lounge---Temporary-Location-Terminal-2-Concourse-D-rUJ5NvGkPK/"
    }
   ],
   "hours": [
@@ -28,7 +32,21 @@
     "close": "23:00"
    }
   ],
-  "notes": "Temporary while the Terminal 3 Centurion is closed for renovation (through 2027)."
+  "notes": "Temporary while the Terminal 3 Centurion is closed for renovation (through 2027).",
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Right after security near Compass Books and Napa Farms Market."
+  }
  },
  {
   "id": "sfo_centurion_t3",
@@ -72,6 +90,10 @@
    {
     "title": "Upgraded Points: Priority Pass US lounge list",
     "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   },
+   {
+    "title": "Amex: The Club SFO",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/The-Club-SFO-Terminal-1-Concourse-B-57pOEVn4m7/"
    }
   ],
   "hours": [
@@ -81,7 +103,23 @@
    }
   ],
   "conditions": {
-   "maxStayMinutes": 180
+   "maxStayMinutes": 180,
+   "maxMinutesBeforeDeparture": 150
+  },
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers (charges apply)",
+    "Children's Rooms",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Showers are booked and paid at the desk."
   }
  },
  {
@@ -211,14 +249,18 @@
   ],
   "terminal": "1",
   "node": "sfo_l_skyclub",
-  "locationText": "Boarding Area C, level 2, near gate C3",
+  "locationText": "Harvey Milk Terminal 1, Concourse C: right after security, on the left near gate C3",
   "status": "open",
-  "confidence": "low",
+  "confidence": "medium",
   "lastVerified": "2026-12-16",
   "sources": [
    {
     "title": "Upgraded Points: SFO lounges",
     "url": "https://upgradedpoints.com/travel/airports/san-francisco-sfo-airport-lounges/"
+   },
+   {
+    "title": "Amex: Delta Sky Club SFO",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SFO/Delta-Sky-Club-Terminal-1-Concourse-C-GSQPSOMxwi/"
    }
   ],
   "hours": [
@@ -227,7 +269,20 @@
     "close": "00:00"
    }
   ],
-  "notes": "Upgraded Points lists this under both Terminal 1 and Terminal 2; verify the terminal."
+  "amenities": {
+   "items": [
+    "Premium Food (charges apply)",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "high"
+  }
  },
  {
   "id": "sfo_admirals_b",
@@ -354,6 +409,10 @@
    {
     "title": "Upgraded Points: JFK lounges",
     "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge JFK",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/The-Centurion-Lounge-Terminal-4-ErTeaB28Ky/"
    }
   ],
   "hours": [
@@ -361,7 +420,23 @@
     "open": "05:00",
     "close": "22:00"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers",
+    "Private Rooms"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Two bars, a speakeasy and a Blue Roast coffee bar."
+  }
  },
  {
   "id": "jfk_sapphire",
@@ -503,6 +578,10 @@
    {
     "title": "Upgraded Points: JFK lounges",
     "url": "https://upgradedpoints.com/travel/airports/new-york-jfk-airport-lounges/"
+   },
+   {
+    "title": "Amex: Delta Sky Club JFK Concourse A",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/JFK/Delta-Sky-Club-Concourse-A-Terminal-4-rJA1sHidHA/"
    }
   ],
   "hours": [
@@ -510,7 +589,20 @@
     "open": "05:00",
     "close": "22:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "high"
+  }
  },
  {
   "id": "jfk_sky_club_b",
@@ -536,7 +628,21 @@
     "open": "04:45",
     "close": "23:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed the same as Concourse A; not checked."
+  }
  },
  {
   "id": "jfk_air_france",
@@ -630,7 +736,7 @@
   ],
   "terminal": "B",
   "node": "lga_l_centurion",
-  "locationText": "Terminal B, after security",
+  "locationText": "Terminal B, level 4, near the entrance to the eastern concourse bridge",
   "status": "open",
   "confidence": "medium",
   "lastVerified": "2026-12-16",
@@ -642,6 +748,10 @@
    {
     "title": "Upgraded Points: LGA lounges",
     "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge LGA",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LGA/The-Centurion-Lounge-Terminal-B-rALz196t39/"
    }
   ],
   "hours": [
@@ -665,7 +775,21 @@
     "close": "20:00"
    }
   ],
-  "notes": "Exact position inside Terminal B not yet verified."
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Curated cocktails and locally inspired food."
+  }
  },
  {
   "id": "lga_sapphire",
@@ -788,6 +912,10 @@
    {
     "title": "Upgraded Points: LGA lounges",
     "url": "https://upgradedpoints.com/travel/airports/laguardia-lga-airport-lounges/"
+   },
+   {
+    "title": "Amex: Delta Sky Club LGA",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LGA/Delta-Sky-Club-Terminal-C-o34kmKXChU/"
    }
   ],
   "hours": [
@@ -810,7 +938,20 @@
     "open": "05:00",
     "close": "19:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "high"
+  }
  },
  {
   "id": "ewr_centurion",
@@ -875,7 +1016,21 @@
     "open": "05:00",
     "close": "18:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "ewr_united_club_a",
@@ -961,7 +1116,16 @@
   "conditions": {
    "maxStayMinutes": 60
   },
-  "notes": "Private rest suite, one hour with Priority Pass, subject to availability."
+  "notes": "Private rest suite, one hour with Priority Pass, subject to availability.",
+  "amenities": {
+   "items": [
+    "Private suite",
+    "Daybed",
+    "Wi-Fi"
+   ],
+   "food": "snacks",
+   "confidence": "low"
+  }
  },
  {
   "id": "ewr_united_club_c74",
@@ -1054,7 +1218,21 @@
     "open": "04:30",
     "close": "18:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "ord_air_france",
@@ -1077,6 +1255,10 @@
    {
     "title": "Upgraded Points: Priority Pass US lounge list",
     "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
+   },
+   {
+    "title": "Amex: Air France Lounge ORD",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ORD/Air-France-Lounge-Terminal-5-FCbySjqN0m/"
    }
   ],
   "hours": [
@@ -1095,18 +1277,31 @@
     "to": "17:00",
     "note": "No Priority Pass entry"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors"
+   ],
+   "food": "unknown",
+   "confidence": "high",
+   "note": "Smart casual dress."
+  }
  },
  {
-  "id": "ord_swissport",
+  "id": "ord_wingtips",
   "airport": "ORD",
-  "name": "Swissport Lounge",
+  "name": "Wingtips Lounge",
   "networks": [
    "priority_pass"
   ],
   "terminal": "5",
-  "node": "ord_l_swissport",
-  "locationText": "Terminal 5, next to gate M13",
+  "node": "ord_l_wingtips",
+  "locationText": "Terminal 5, Concourse M, after security near gate M19",
   "status": "open",
   "confidence": "medium",
   "lastVerified": "2026-12-16",
@@ -1116,18 +1311,23 @@
     "url": "https://upgradedpoints.com/travel/airports/chicago-ord-airport-lounges/"
    },
    {
-    "title": "Upgraded Points: Priority Pass US lounge list",
-    "url": "https://upgradedpoints.com/travel/airports/priority-pass-guide/"
-   }
-  ],
-  "hours": [
-   {
-    "open": "07:00",
-    "close": "00:00"
+    "title": "Amex: Wingtips Lounge ORD",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/ORD/Wingtips-Lounge-Terminal-5-Concourse-M-veClq5QxTk/"
    }
   ],
   "conditions": {
    "maxStayMinutes": 180
+  },
+  "notes": "Amex lists Wingtips here; older guides list a Swissport lounge near M13, which it may have replaced.",
+  "amenities": {
+   "items": [
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs"
+   ],
+   "food": "unknown",
+   "confidence": "high"
   }
  },
  {
@@ -1359,6 +1559,10 @@
    {
     "title": "Upgraded Points: DEN lounges",
     "url": "https://upgradedpoints.com/travel/airports/denver-den-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge DEN",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/DEN/The-Centurion-Lounge-Concourse-C-Y0gab269l3/"
    }
   ],
   "hours": [
@@ -1366,7 +1570,22 @@
     "open": "05:00",
     "close": "22:00"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers",
+    "Children's Rooms"
+   ],
+   "food": "premium",
+   "confidence": "high"
+  }
  },
  {
   "id": "den_capital_one",
@@ -1433,7 +1652,21 @@
     "open": "04:30",
     "close": "19:00"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "den_uc_a25",
@@ -1560,6 +1793,10 @@
    {
     "title": "Upgraded Points: SLC lounges",
     "url": "https://upgradedpoints.com/travel/airports/salt-lake-slc-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge SLC",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/SLC/The-Centurion-Lounge-Concourse-B-QwpjoOEs8k/"
    }
   ],
   "hours": [
@@ -1567,7 +1804,22 @@
     "open": "04:45",
     "close": "23:15"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Blue Roast coffee bar and a year-round terrace."
+  }
  },
  {
   "id": "slc_sky_club_a",
@@ -1593,7 +1845,21 @@
     "open": "04:45",
     "close": "23:15"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "slc_sky_club_b",
@@ -1619,7 +1885,21 @@
     "open": "05:45",
     "close": "22:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "slc_minute_suites",
@@ -1649,7 +1929,16 @@
   "conditions": {
    "maxStayMinutes": 60
   },
-  "notes": "Private rest suite, one hour with Priority Pass, subject to availability."
+  "notes": "Private rest suite, one hour with Priority Pass, subject to availability.",
+  "amenities": {
+   "items": [
+    "Private suite",
+    "Daybed",
+    "Wi-Fi"
+   ],
+   "food": "snacks",
+   "confidence": "low"
+  }
  },
  {
   "id": "lax_centurion",
@@ -1660,7 +1949,7 @@
   ],
   "terminal": "B",
   "node": "lax_l_centurion",
-  "locationText": "Tom Bradley International Terminal, on the left after security",
+  "locationText": "Tom Bradley International Terminal: after security walk toward the bridge to the Great Hall, then take the elevator on the left from level 4 to level 2",
   "status": "open",
   "confidence": "medium",
   "lastVerified": "2026-12-16",
@@ -1672,6 +1961,10 @@
    {
     "title": "Upgraded Points: LAX lounges",
     "url": "https://upgradedpoints.com/travel/airports/los-angeles-lax-airport-lounges/"
+   },
+   {
+    "title": "Amex: Centurion Lounge LAX",
+    "url": "https://www.americanexpress.com/en-us/travel/lounges/the-platinum-card/LAX/The-Centurion-Lounge-Tom-Bradley-International-Terminal-TBIT--4ZPl4dXooC/"
    }
   ],
   "hours": [
@@ -1679,7 +1972,23 @@
     "open": "06:00",
     "close": "22:00"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor",
+    "Beer & Wine",
+    "Showers",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers",
+    "Children's Rooms"
+   ],
+   "food": "premium",
+   "confidence": "high",
+   "note": "Family room for kids."
+  }
  },
  {
   "id": "lax_sky_club",
@@ -1705,7 +2014,21 @@
     "open": "04:15",
     "close": "00:30"
    }
-  ]
+  ],
+  "amenities": {
+   "items": [
+    "Premium Food",
+    "Spirits & Liquor (charges apply)",
+    "Beer & Wine",
+    "Wi-Fi",
+    "TVs",
+    "Flight Monitors",
+    "Printers & Copiers"
+   ],
+   "food": "premium",
+   "confidence": "medium",
+   "note": "Assumed from other Sky Clubs; not checked."
+  }
  },
  {
   "id": "lax_admirals_t4",
