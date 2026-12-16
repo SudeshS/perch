@@ -71,6 +71,8 @@ public struct Airport: Codable, Identifiable, Hashable, Sendable {
     public var notes: String?
     /// Roughly the middle of the terminals, used to point the map before node pins exist.
     public var center: Coordinate?
+    /// Gates and lounges from OpenStreetMap (ODbL), used to place nodes on the map.
+    public var features: [IndoorFeature]?
 
     public var id: String { code }
 

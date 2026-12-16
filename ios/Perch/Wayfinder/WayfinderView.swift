@@ -74,7 +74,10 @@ struct WayfinderView: View {
                                   highlighted: p.lounge.id == (selected ?? plan.options.first?.lounge.id)))
             }
         }
-        if let g = airport.node(forGate: flight.departureGate, terminal: flight.departureTerminal), let c = g.coordinate {
+        // The exact gate when a map lists it, otherwise the middle of its gate area.
+        if let exact = state.gateFeature(flight.departureGate, airport: airport.code) {
+            out.append(MapPin(id: "gate", title: "Gate \(exact.name)", coordinate: exact.coordinate.cl, kind: .gate))
+        } else if let g = airport.node(forGate: flight.departureGate, terminal: flight.departureTerminal), let c = g.coordinate {
             out.append(MapPin(id: "gate", title: flight.departureGate.map { "Gate \($0)" } ?? g.name, coordinate: c.cl, kind: .gate))
         }
         return out
@@ -87,7 +90,8 @@ struct WayfinderView: View {
         let longPress: ((Coordinate) -> Void)? = placingPins ? { c in placePin(c, airport: airport) } : nil
         ZStack(alignment: .bottom) {
             AirportMapView(center: center, pins: pins(plan, airport: airport), route: focus?.routeThere?.polyline,
-                           snapped: nil, onLongPress: longPress)
+                           snapped: nil, onLongPress: longPress,
+                           onIndoorFeatures: { state.setLiveFeatures($0, airport: airport.code) })
                 .ignoresSafeArea(edges: .bottom)
             if placingPins {
                 PinPlacer(airport: airport, target: $pinTarget)

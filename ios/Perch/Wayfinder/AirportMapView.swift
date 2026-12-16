@@ -29,11 +29,14 @@ struct AirportMapView: View {
     let snapped: Coordinate?
     var follow = false
     var onLongPress: ((Coordinate) -> Void)?
+    /// Called with the gates, lounges and security areas the Mapbox indoor layer shows.
+    var onIndoorFeatures: (([IndoorFeature]) -> Void)?
 
     var body: some View {
         switch MapProvider.current {
         case .mapbox:
-            MapboxAirportMap(center: center, pins: pins, route: route, snapped: snapped, follow: follow, onLongPress: onLongPress)
+            MapboxAirportMap(center: center, pins: pins, route: route, snapped: snapped, follow: follow,
+                             onLongPress: onLongPress, onIndoorFeatures: onIndoorFeatures)
         case .appleFallback:
             AppleAirportMap(center: center, pins: pins, route: route, snapped: snapped, onLongPress: onLongPress)
         }

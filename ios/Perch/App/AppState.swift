@@ -9,6 +9,9 @@ final class AppState {
     private var baseData: LoungeData
     /// What the app uses: `baseData` with map pins applied.
     private(set) var data: LoungeData
+    /// Labels read from Mapbox's indoor layer on screen, per airport. Memory only: Mapbox's terms
+    /// don't allow storing their data, so this is rebuilt each time the map shows.
+    private(set) var liveFeatures: [String: [IndoorFeature]] = [:]
     var pins: PinStore {
         didSet { pins.save(); rebuild() }
     }
@@ -30,8 +33,25 @@ final class AppState {
 
     private func rebuild() {
         var d = baseData
+        for (code, f) in liveFeatures {
+            if let a = d.airports[code] {
+                d.applyPlacements(IndoorMatcher.place(airport: a, lounges: d.lounges, features: f), airport: code)
+            }
+        }
         pins.apply(to: &d)
         data = d
+    }
+
+    func setLiveFeatures(_ f: [IndoorFeature], airport code: String) {
+        guard f != liveFeatures[code] ?? [] else { return }
+        liveFeatures[code] = f
+        rebuild()
+    }
+
+    /// Exact position of a gate: bundled OpenStreetMap first, then the live Mapbox layer.
+    func gateFeature(_ gate: String?, airport code: String) -> IndoorFeature? {
+        IndoorMatcher.gate(gate, in: data.airports[code]?.features ?? [])
+            ?? IndoorMatcher.gate(gate, in: liveFeatures[code] ?? [])
     }
 
     var planner: Planner {

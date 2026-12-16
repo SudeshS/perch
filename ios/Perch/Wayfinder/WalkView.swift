@@ -8,6 +8,7 @@ struct WalkView: View {
     let flight: FlightRecord
     @State private var tracker = WalkTracker()
     @State private var follow = true
+    @Environment(AppState.self) private var state
 
     var route: Route? { plan.routeThere }
 
@@ -15,7 +16,8 @@ struct WalkView: View {
         ZStack(alignment: .top) {
             AirportMapView(center: airport.center ?? Coordinate(lat: 0, lon: 0),
                            pins: pins, route: route?.polyline,
-                           snapped: snappedDot, follow: follow)
+                           snapped: snappedDot, follow: follow,
+                           onIndoorFeatures: { state.setLiveFeatures($0, airport: airport.code) })
                 .ignoresSafeArea()
             banner.padding(.horizontal, 12).padding(.top, 8)
         }

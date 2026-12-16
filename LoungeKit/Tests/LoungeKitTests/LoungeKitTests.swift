@@ -259,3 +259,38 @@ final class RouteTrackerTests: XCTestCase {
         for a in data.airports.values { XCTAssertNotNil(a.center, a.code) }
     }
 }
+
+final class IndoorMatcherTests: XCTestCase {
+    func testPlacesGateAreasLoungesAndCheckpoints() throws {
+        var data = try LoungeData.bundled()
+        let sfo = try XCTUnwrap(data.airports["SFO"])
+        // Made-up positions shaped like real indoor-map labels.
+        var f: [IndoorFeature] = []
+        for n in 1...20 {
+            f.append(IndoorFeature(kind: .gate, name: "D\(n)", coordinate: Coordinate(lat: 37.6160 + Double(n) * 0.0001, lon: -122.3830), level: 2, source: "test"))
+        }
+        f.append(IndoorFeature(kind: .lounge, name: "The Centurion Lounge", coordinate: Coordinate(lat: 37.6158, lon: -122.3840), source: "test"))
+        f.append(IndoorFeature(kind: .lounge, name: "Gaslight Club", coordinate: Coordinate(lat: 37.6100, lon: -122.3900), source: "test"))
+        f.append(IndoorFeature(kind: .security, name: "Security", coordinate: Coordinate(lat: 37.6157, lon: -122.3845), source: "test"))
+        let placed = IndoorMatcher.place(airport: sfo, lounges: data.lounges, features: f)
+
+        let low = try XCTUnwrap(placed["sfo_d_low"])
+        XCTAssertEqual(low.coordinate.lat, 37.6165, accuracy: 0.00001) // middle of D1–D9
+        XCTAssertEqual(low.level, 2)
+        let centurion = try XCTUnwrap(data.lounges.first { $0.id == "sfo_centurion_t2" })
+        XCTAssertEqual(placed[centurion.node]?.coordinate.lat ?? 0, 37.6158, accuracy: 0.00001)
+        XCTAssertNotNil(placed["sfo_chk_t2"], "T2 checkpoint should snap to the nearby security area")
+        XCTAssertNil(placed.values.first { $0.basis.contains("Gaslight") }, "a club that isn't a lounge must not match")
+
+        data.applyPlacements(placed, airport: "SFO")
+        XCTAssertNotNil(data.airports["SFO"]?.nodes.first { $0.id == "sfo_d_low" }?.coordinate)
+        XCTAssertEqual(IndoorMatcher.gate("Gate D12", in: f)?.name, "D12")
+    }
+
+    func testNameScore() {
+        XCTAssertGreaterThanOrEqual(IndoorMatcher.nameScore("Centurion Lounge", "The Centurion Lounge by American Express"), 1)
+        XCTAssertLessThan(IndoorMatcher.nameScore("Delta Sky Club", "United Club"), 0.6)
+        XCTAssertLessThan(IndoorMatcher.nameScore("United Club", "United Polaris Lounge"), 0.6)
+        XCTAssertGreaterThanOrEqual(IndoorMatcher.nameScore("The Centurion Lounge (temporary)", "Centurion Lounge"), 0.6)
+    }
+}

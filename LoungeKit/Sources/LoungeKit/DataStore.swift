@@ -60,7 +60,7 @@ extension LoungeData {
             }
             return try JSONDecoder().decode(T.self, from: Data(contentsOf: url))
         }
-        return LoungeData(
+        var d = LoungeData(
             dataVersion: try load("manifest", as: Manifest.self).dataVersion,
             airports: try load("airports", as: [Airport].self),
             lounges: try load("lounges", as: [Lounge].self),
@@ -68,6 +68,8 @@ extension LoungeData {
             programs: try load("programs", as: [Program].self),
             carriers: try load("carriers", as: [Carrier].self)
         )
+        d.placeFromBundledFeatures()
+        return d
     }
 
     /// A downloaded data pack: one JSON object holding every file's contents.
@@ -82,7 +84,9 @@ extension LoungeData {
 
     public static func from(pack data: Data) throws -> LoungeData {
         let p = try JSONDecoder().decode(Pack.self, from: data)
-        return LoungeData(dataVersion: p.dataVersion, airports: p.airports, lounges: p.lounges,
-                          rules: p.rules, programs: p.programs, carriers: p.carriers)
+        var d = LoungeData(dataVersion: p.dataVersion, airports: p.airports, lounges: p.lounges,
+                           rules: p.rules, programs: p.programs, carriers: p.carriers)
+        d.placeFromBundledFeatures()
+        return d
     }
 }
