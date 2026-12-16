@@ -1,0 +1,201 @@
+import XCTest
+@testable import LoungeKit
+
+final class LoungeKitTests: XCTestCase {
+    var data: LoungeData!
+
+    override func setUpWithError() throws {
+        data = try LoungeData.bundled()
+    }
+
+    /// Builds a Date at a local wall-clock time in an airport's time zone.
+    func local(_ airport: String, _ y: Int, _ mo: Int, _ d: Int, _ h: Int, _ mi: Int) -> Date {
+        var cal = Calendar(identifier: .gregorian)
+        cal.timeZone = data.airports[airport]!.tz
+        return cal.date(from: DateComponents(year: y, month: mo, day: d, hour: h, minute: mi))!
+    }
+
+    // MARK: data integrity
+
+    func testBundledDataLoads() {
+        XCTAssertEqual(Set(data.airports.keys), ["SFO", "JFK", "LGA", "EWR", "ORD", "DEN", "SLC", "LAX"])
+        XCTAssertGreaterThan(data.lounges.count, 50)
+    }
+
+    func testEveryOpenLoungeIsReachableFromACheckpoint() {
+        for lounge in data.lounges where lounge.status == .open {
+            let airport = data.airports[lounge.airport]!
+            let graph = WalkGraph(airport: airport)
+            let reachable = airport.checkpoints.contains { graph.route(from: $0.id, to: lounge.node) != nil }
+            XCTAssertTrue(reachable, "\(lounge.id) is not reachable")
+        }
+    }
+
+    func testPlatinumIncludesPriorityPass() {
+        let held = data.expand(["amex_platinum"])
+        XCTAssertTrue(held.contains("priority_pass_select_amex"))
+        XCTAssertTrue(data.expand(["delta_medallion_gold"]).contains("skyteam_elite_plus"))
+        XCTAssertTrue(data.expand(["aa_executive_platinum"]).contains("oneworld_sapphire"))
+    }
+
+    // MARK: gates and routes
+
+    func testGateParsing() {
+        XCTAssertEqual(ParsedGate("D12"), ParsedGate("d 12"))
+        XCTAssertEqual(ParsedGate("Gate C-74")?.number, 74)
+        XCTAssertEqual(ParsedGate("148")?.prefix, "")
+        XCTAssertEqual(ParsedGate("42A")?.number, 42)
+        XCTAssertNil(ParsedGate("TBD"))
+    }
+
+    func testGateLookupUsesTerminalForBareNumbers() {
+        let jfk = data.airports["JFK"]!
+        XCTAssertEqual(jfk.node(forGate: "5", terminal: "1")?.id, "jfk_t1_gates")
+        XCTAssertEqual(jfk.node(forGate: "5", terminal: "Terminal 8")?.id, "jfk_t8_b")
+        XCTAssertEqual(data.airports["SFO"]!.node(forGate: "D12")?.id, "sfo_d_high")
+    }
+
+    func testSFORouteFromUnitedTerminal3ToTemporaryCenturion() throws {
+        let graph = WalkGraph(airport: data.airports["SFO"]!)
+        let route = try XCTUnwrap(graph.route(from: "sfo_chk_t3f", to: "sfo_l_centurion"))
+        XCTAssertFalse(route.needsRescreening)
+        XCTAssertTrue(route.changesTerminal)
+        XCTAssertGreaterThan(route.minutes, 15)
+        XCTAssertFalse(route.steps.isEmpty)
+    }
+
+    func testLGATerminalCToCenturionNeedsRescreening() throws {
+        let graph = WalkGraph(airport: data.airports["LGA"]!)
+        let route = try XCTUnwrap(graph.route(from: "lga_c_gates", to: "lga_l_centurion"))
+        XCTAssertTrue(route.needsRescreening)
+    }
+
+    // MARK: access rules
+
+    func testCenturionThreeHourWindowAndConnectionWindow() throws {
+        let engine = AccessEngine(data: data, heldPrograms: ["amex_platinum"])
+        let lounge = try XCTUnwrap(data.lounges.first { $0.id == "den_centurion" })
+        let dep = local("DEN", 2027, 3, 10, 18, 0)
+        let flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "DEN", destination: "SFO", scheduledDeparture: dep)
+        let departing = try XCTUnwrap(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+        XCTAssertEqual(departing.windowOpens, dep.addingTimeInterval(-3 * 3600))
+        let connecting = try XCTUnwrap(engine.decide(lounge: lounge, flight: flight, context: .connecting).option)
+        XCTAssertEqual(connecting.windowOpens, dep.addingTimeInterval(-5 * 3600))
+    }
+
+    func testSkyClubNeedsDeltaFlightAndNoBasicEconomy() throws {
+        let engine = AccessEngine(data: data, heldPrograms: ["amex_platinum"])
+        let lounge = try XCTUnwrap(data.lounges.first { $0.id == "jfk_sky_club_a" })
+        let dep = local("JFK", 2027, 3, 10, 18, 0)
+        var flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "JFK", destination: "SFO", scheduledDeparture: dep)
+        XCTAssertNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+        flight.marketingCarrier = "DL"
+        XCTAssertNotNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+        flight.cabin = .basicEconomy
+        XCTAssertNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+    }
+
+    func testNoProgramMeansNotEligible() throws {
+        let engine = AccessEngine(data: data, heldPrograms: [])
+        let lounge = try XCTUnwrap(data.lounges.first { $0.id == "jfk_centurion" })
+        let flight = FlightLeg(marketingCarrier: "DL", flightNumber: "1", origin: "JFK", destination: "SFO",
+                               scheduledDeparture: local("JFK", 2027, 3, 10, 18, 0))
+        XCTAssertNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+    }
+
+    func testStatusHolderGetsUnitedClubOnInternationalStarFlight() throws {
+        let engine = AccessEngine(data: data, heldPrograms: ["united_premier_gold"])
+        let lounge = try XCTUnwrap(data.lounges.first { $0.id == "sfo_united_club_g" })
+        var flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "SFO", destination: "NRT",
+                               scheduledDeparture: local("SFO", 2027, 3, 10, 12, 0), isInternational: true)
+        XCTAssertNotNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+        flight.isInternational = false
+        XCTAssertNil(engine.decide(lounge: lounge, flight: flight, context: .departing).option)
+    }
+
+    // MARK: planner
+
+    func testCenturionRanksFirstAtSFO() throws {
+        let planner = Planner(data: data, heldPrograms: ["amex_platinum"])
+        let dep = local("SFO", 2027, 3, 10, 18, 0)
+        let flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "SFO", destination: "EWR",
+                               scheduledDeparture: dep, boardingTime: dep.addingTimeInterval(-40 * 60),
+                               departureTerminal: "3", departureGate: "F12")
+        let plan = try XCTUnwrap(planner.plan(flight: flight, context: .departing, start: .node("sfo_chk_t3f"),
+                                              now: local("SFO", 2027, 3, 10, 15, 30)))
+        XCTAssertEqual(plan.options.first?.lounge.id, "sfo_centurion_t2")
+        let c = plan.options[0]
+        XCTAssertEqual(c.status, .usable)
+        XCTAssertGreaterThan(c.usableMinutes, 30)
+        XCTAssertTrue(plan.unavailable.contains { $0.lounge.id == "sfo_united_club_f" })
+    }
+
+    func testWindowNotOpenYetShowsOpensLater() throws {
+        let planner = Planner(data: data, heldPrograms: ["amex_platinum"])
+        let dep = local("DEN", 2027, 3, 10, 20, 0)
+        let flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "DEN", destination: "SFO",
+                               scheduledDeparture: dep, departureGate: "B40")
+        let plan = try XCTUnwrap(planner.plan(flight: flight, context: .departing, start: .node("den_chk_main"),
+                                              now: local("DEN", 2027, 3, 10, 15, 0)))
+        let c = try XCTUnwrap(plan.options.first { $0.lounge.id == "den_centurion" })
+        XCTAssertEqual(c.status, .opensLater(dep.addingTimeInterval(-3 * 3600)))
+    }
+
+    func testClosingTimeCapsUsableMinutes() throws {
+        let planner = Planner(data: data, heldPrograms: ["amex_platinum"])
+        // DEN Centurion closes 22:00; a 23:30 departure boards ~22:50.
+        let dep = local("DEN", 2027, 3, 10, 23, 30)
+        let flight = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "DEN", destination: "SFO",
+                               scheduledDeparture: dep, departureGate: "C40")
+        let plan = try XCTUnwrap(planner.plan(flight: flight, context: .departing, start: .node("den_chk_main"),
+                                              now: local("DEN", 2027, 3, 10, 21, 0)))
+        let c = try XCTUnwrap(plan.options.first { $0.lounge.id == "den_centurion" })
+        XCTAssertLessThanOrEqual(c.usableMinutes, 60)
+        XCTAssertGreaterThan(c.usableMinutes, 30)
+    }
+
+    func testPriorityPassBlackoutAtORDAirFrance() throws {
+        let planner = Planner(data: data, heldPrograms: ["amex_platinum"])
+        let dep = local("ORD", 2027, 3, 10, 15, 0)
+        let flight = FlightLeg(marketingCarrier: "AF", flightNumber: "1", origin: "ORD", destination: "CDG",
+                               scheduledDeparture: dep, boardingTime: dep.addingTimeInterval(-50 * 60),
+                               departureTerminal: "5", departureGate: "M15", isInternational: true)
+        let plan = try XCTUnwrap(planner.plan(flight: flight, context: .departing, start: .node("ord_chk_t5"),
+                                              now: local("ORD", 2027, 3, 10, 12, 30)))
+        let af = try XCTUnwrap(plan.options.first { $0.lounge.id == "ord_air_france" })
+        XCTAssertEqual(af.status, .noTime) // 12:00–17:00 is closed to Priority Pass
+        let swissport = try XCTUnwrap(plan.options.first { $0.lounge.id == "ord_swissport" })
+        XCTAssertEqual(swissport.status, .usable)
+        XCTAssertEqual(plan.options.first?.lounge.id, "ord_swissport")
+    }
+
+    func testDeltaFlightFromLGATerminalCFlagsRescreeningForCenturion() throws {
+        let planner = Planner(data: data, heldPrograms: ["amex_platinum"])
+        let dep = local("LGA", 2027, 3, 10, 18, 0)
+        let flight = FlightLeg(marketingCarrier: "DL", flightNumber: "1", origin: "LGA", destination: "SFO",
+                               scheduledDeparture: dep, departureTerminal: "C", departureGate: "C40")
+        let plan = try XCTUnwrap(planner.plan(flight: flight, context: .departing, start: .node("lga_chk_c"),
+                                              now: local("LGA", 2027, 3, 10, 15, 30)))
+        let c = try XCTUnwrap(plan.options.first { $0.lounge.id == "lga_centurion" })
+        XCTAssertTrue(c.warnings.contains { $0.contains("clear it again") })
+        XCTAssertNotNil(plan.options.first { $0.lounge.id == "lga_sky_club" })
+    }
+
+    func testEstimatedBoardingTime() {
+        let planner = Planner(data: data, heldPrograms: [])
+        let dep = local("SFO", 2027, 3, 10, 18, 0)
+        let f = FlightLeg(marketingCarrier: "UA", flightNumber: "1", origin: "SFO", destination: "EWR", scheduledDeparture: dep)
+        let (b, est) = planner.boardingTime(for: f)
+        XCTAssertTrue(est)
+        XCTAssertEqual(b, dep.addingTimeInterval(-40 * 60))
+    }
+
+    func testOvernightHours() {
+        // SFO United Club G: 07:00–01:15 next day.
+        let tz = data.airports["SFO"]!.tz
+        let from = local("SFO", 2027, 3, 10, 23, 30)
+        let iv = HoursMath.intervals(for: [HoursRange(days: nil, open: "07:00", close: "01:15")],
+                                     around: from, until: from.addingTimeInterval(3600), tz: tz)
+        XCTAssertNotNil(HoursMath.firstSlot(in: iv, from: from, to: from.addingTimeInterval(3600)))
+    }
+}
