@@ -165,10 +165,42 @@ CENTERS = {
     "DEN": (39.8493, -104.6738), "LAX": (33.9425, -118.4081),
 }
 
+import csv, os, re
+OSM = {}
+with open(os.path.join(os.path.dirname(__file__), "osm", "gates_lounges.csv")) as fh:
+    for row in csv.DictReader(fh):
+        OSM.setdefault(row["airport"], []).append(row)
+
+def split_gate_names(raw):
+    """'M14/15' -> M14, M15; 'A1;A2' -> A1, A2; 'G11-G12' / 'B22-24' -> each gate; '3 A-B' -> 3A."""
+    raw = raw.strip().replace(" ", "")
+    m = re.fullmatch(r"([A-Za-z]*)(\d+)-([A-Za-z]*)(\d+)", raw)
+    if m and (not m.group(3) or m.group(3).upper() == m.group(1).upper()) and 0 < int(m.group(4)) - int(m.group(2)) <= 6:
+        return [f"{m.group(1).upper()}{n}" for n in range(int(m.group(2)), int(m.group(4)) + 1)]
+    parts = [p for p in re.split(r"[;/,]", raw) if p]
+    prefix = re.match(r"[A-Za-z]*", parts[0]).group(0).upper() if parts else ""
+    out = []
+    for p in parts:
+        p = re.sub(r"-.*$", "", p)          # "3A-B" -> "3A"
+        out.append(p.upper() if re.match(r"[A-Za-z]", p) else (prefix + p if prefix else p))
+    return out
+
+def osm_features(code):
+    feats = []
+    for r in OSM.get(code, []):
+        level = int(r["level"]) if r["level"] else None
+        coord = {"lat": float(r["lat"]), "lon": float(r["lon"])}
+        names = split_gate_names(r["name"]) if r["kind"] == "gate" else [r["name"]]
+        for n in names:
+            f = {"kind": r["kind"], "name": n, "coordinate": coord, "source": "OpenStreetMap"}
+            if level is not None: f["level"] = level
+            feats.append(f)
+    return feats
+
 def airport(code, name, tz, nodes, edges, notes=None):
     lat, lon = CENTERS[code]
     AIRPORTS.append({"code": code, "name": name, "timeZone": tz, "nodes": nodes, "edges": edges,
-                     "center": {"lat": lat, "lon": lon},
+                     "center": {"lat": lat, "lon": lon}, "features": osm_features(code),
                      "walkingConfidence": "low", "notes": notes or
                      "Walking times are hand estimates from public terminal maps; not yet timed on real trips."})
 

@@ -27,6 +27,9 @@ public struct PlacedNode: Hashable, Sendable {
 /// gate-area nodes to the middle of their gates, lounge nodes to a lounge with a matching name,
 /// checkpoints to the security area nearest the gates they lead to.
 public enum IndoorMatcher {
+    /// How far (meters) a matched lounge may be from the gate area it connects to.
+    static let maxLoungeDistance = 250.0
+
     public static func place(airport: Airport, lounges: [Lounge], features: [IndoorFeature]) -> [String: PlacedNode] {
         var out: [String: PlacedNode] = [:]
         let gates: [(ParsedGate, IndoorFeature)] = features.filter { $0.kind == .gate }
@@ -43,19 +46,24 @@ public enum IndoorMatcher {
         }
 
         let loungeFeatures = features.filter { $0.kind == .lounge }
-        for lounge in lounges where lounge.airport == airport.code {
-            guard out[lounge.node] == nil,
-                  let best = loungeFeatures.map({ ($0, nameScore(lounge.name, $0.name)) }).max(by: { $0.1 < $1.1 }),
-                  best.1 >= 0.6 else { continue }
-            // Two lounges with the same brand (several Sky Clubs): prefer the one nearest the lounge's
-            // neighbouring gate area, if that is placed.
+        // Only open lounges: a closed one (SFO's Terminal 3 Centurion) would grab the temporary one's spot.
+        for lounge in lounges where lounge.airport == airport.code && lounge.status == .open {
+            guard out[lounge.node] == nil else { continue }
+            let candidates = loungeFeatures.filter { nameScore(lounge.name, $0.name) >= 0.6 }
+            guard !candidates.isEmpty else { continue }
+            // Brands repeat (several United Clubs) and a name can match a lounge in another
+            // terminal, so a match must sit near the lounge's neighbouring gate area.
             let near = neighbours(of: lounge.node, in: airport).compactMap { out[$0]?.coordinate }
-            var pick = best.0
+            let pick: IndoorFeature?
             if let anchor = centroid(near) {
-                let ties = loungeFeatures.filter { nameScore(lounge.name, $0.name) >= best.1 - 0.001 }
-                pick = ties.min { $0.coordinate.distance(to: anchor) < $1.coordinate.distance(to: anchor) } ?? pick
+                pick = candidates.filter { $0.coordinate.distance(to: anchor) <= maxLoungeDistance }
+                    .min { $0.coordinate.distance(to: anchor) < $1.coordinate.distance(to: anchor) }
+            } else {
+                pick = candidates.count == 1 ? candidates[0] : nil
             }
-            out[lounge.node] = PlacedNode(coordinate: pick.coordinate, level: pick.level, basis: "\(pick.name) (\(pick.source))")
+            if let pick {
+                out[lounge.node] = PlacedNode(coordinate: pick.coordinate, level: pick.level, basis: "\(pick.name) (\(pick.source))")
+            }
         }
 
         let security = features.filter { $0.kind == .security }

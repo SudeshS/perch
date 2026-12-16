@@ -407,6 +407,1183 @@
    "lat": 37.6155,
    "lon": -122.39
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "A7",
+    "coordinate": {
+     "lat": 37.612617,
+     "lon": -122.389172
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A15",
+    "coordinate": {
+     "lat": 37.611674,
+     "lon": -122.390432
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A14",
+    "coordinate": {
+     "lat": 37.611495,
+     "lon": -122.39001
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A8",
+    "coordinate": {
+     "lat": 37.612078,
+     "lon": -122.38953
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A11",
+    "coordinate": {
+     "lat": 37.611508,
+     "lon": -122.389907
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A12",
+    "coordinate": {
+     "lat": 37.611747,
+     "lon": -122.390476
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A9",
+    "coordinate": {
+     "lat": 37.612891,
+     "lon": -122.389718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A10",
+    "coordinate": {
+     "lat": 37.612321,
+     "lon": -122.390096
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A4",
+    "coordinate": {
+     "lat": 37.613335,
+     "lon": -122.389423
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A2",
+    "coordinate": {
+     "lat": 37.613345,
+     "lon": -122.388689
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A1",
+    "coordinate": {
+     "lat": 37.613911,
+     "lon": -122.388314
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A3",
+    "coordinate": {
+     "lat": 37.613897,
+     "lon": -122.389051
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B1",
+    "coordinate": {
+     "lat": 37.61426,
+     "lon": -122.387189
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C4",
+    "coordinate": {
+     "lat": 37.614918,
+     "lon": -122.383162
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C6",
+    "coordinate": {
+     "lat": 37.614742,
+     "lon": -122.382744
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C8",
+    "coordinate": {
+     "lat": 37.614646,
+     "lon": -122.382524
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C10",
+    "coordinate": {
+     "lat": 37.614627,
+     "lon": -122.382261
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C11",
+    "coordinate": {
+     "lat": 37.6148,
+     "lon": -122.382152
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C9",
+    "coordinate": {
+     "lat": 37.614953,
+     "lon": -122.382315
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C5",
+    "coordinate": {
+     "lat": 37.615224,
+     "lon": -122.38296
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C3",
+    "coordinate": {
+     "lat": 37.615426,
+     "lon": -122.383435
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E8",
+    "coordinate": {
+     "lat": 37.61922,
+     "lon": -122.384529
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E6",
+    "coordinate": {
+     "lat": 37.618795,
+     "lon": -122.38489
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E3",
+    "coordinate": {
+     "lat": 37.618592,
+     "lon": -122.385449
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E2",
+    "coordinate": {
+     "lat": 37.618693,
+     "lon": -122.386003
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F12",
+    "coordinate": {
+     "lat": 37.620053,
+     "lon": -122.388277
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F14",
+    "coordinate": {
+     "lat": 37.620291,
+     "lon": -122.388844
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F16",
+    "coordinate": {
+     "lat": 37.620524,
+     "lon": -122.389399
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F18",
+    "coordinate": {
+     "lat": 37.62078,
+     "lon": -122.390011
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F19",
+    "coordinate": {
+     "lat": 37.620942,
+     "lon": -122.390317
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F20",
+    "coordinate": {
+     "lat": 37.621092,
+     "lon": -122.390286
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F21",
+    "coordinate": {
+     "lat": 37.621191,
+     "lon": -122.390176
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F22",
+    "coordinate": {
+     "lat": 37.62115,
+     "lon": -122.389873
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F15",
+    "coordinate": {
+     "lat": 37.620835,
+     "lon": -122.389194
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F13",
+    "coordinate": {
+     "lat": 37.620553,
+     "lon": -122.388519
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F11",
+    "coordinate": {
+     "lat": 37.620259,
+     "lon": -122.387827
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F9",
+    "coordinate": {
+     "lat": 37.620747,
+     "lon": -122.38708
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "F10",
+    "coordinate": {
+     "lat": 37.620819,
+     "lon": -122.386782
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "F7",
+    "coordinate": {
+     "lat": 37.620562,
+     "lon": -122.386954
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "F5",
+    "coordinate": {
+     "lat": 37.620173,
+     "lon": -122.387214
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "F17",
+    "coordinate": {
+     "lat": 37.620762,
+     "lon": -122.389968
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F6",
+    "coordinate": {
+     "lat": 37.620328,
+     "lon": -122.387114
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "G10",
+    "coordinate": {
+     "lat": 37.618772,
+     "lon": -122.392931
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G9",
+    "coordinate": {
+     "lat": 37.618484,
+     "lon": -122.392283
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G6",
+    "coordinate": {
+     "lat": 37.618238,
+     "lon": -122.39166
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G5",
+    "coordinate": {
+     "lat": 37.617937,
+     "lon": -122.390942
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G2",
+    "coordinate": {
+     "lat": 37.617657,
+     "lon": -122.390274
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "G1",
+    "coordinate": {
+     "lat": 37.617376,
+     "lon": -122.389534
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "G3",
+    "coordinate": {
+     "lat": 37.617442,
+     "lon": -122.391121
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "G4",
+    "coordinate": {
+     "lat": 37.617745,
+     "lon": -122.391841
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "G7",
+    "coordinate": {
+     "lat": 37.618023,
+     "lon": -122.392506
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G8",
+    "coordinate": {
+     "lat": 37.618345,
+     "lon": -122.393272
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G11",
+    "coordinate": {
+     "lat": 37.618538,
+     "lon": -122.393475
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G12",
+    "coordinate": {
+     "lat": 37.618538,
+     "lon": -122.393475
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G13",
+    "coordinate": {
+     "lat": 37.618814,
+     "lon": -122.393292
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G14",
+    "coordinate": {
+     "lat": 37.618814,
+     "lon": -122.393292
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D9",
+    "coordinate": {
+     "lat": 37.61757,
+     "lon": -122.381054
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D6",
+    "coordinate": {
+     "lat": 37.616845,
+     "lon": -122.38099
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D4",
+    "coordinate": {
+     "lat": 37.616961,
+     "lon": -122.381383
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D7",
+    "coordinate": {
+     "lat": 37.617061,
+     "lon": -122.380848
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D3",
+    "coordinate": {
+     "lat": 37.617085,
+     "lon": -122.381681
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D8",
+    "coordinate": {
+     "lat": 37.617427,
+     "lon": -122.380924
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D11",
+    "coordinate": {
+     "lat": 37.618162,
+     "lon": -122.381258
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D10",
+    "coordinate": {
+     "lat": 37.617918,
+     "lon": -122.381088
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D12",
+    "coordinate": {
+     "lat": 37.618264,
+     "lon": -122.381495
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D15",
+    "coordinate": {
+     "lat": 37.61793,
+     "lon": -122.381845
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D14",
+    "coordinate": {
+     "lat": 37.618164,
+     "lon": -122.381696
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E4",
+    "coordinate": {
+     "lat": 37.618161,
+     "lon": -122.384747
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E5",
+    "coordinate": {
+     "lat": 37.618485,
+     "lon": -122.384468
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E12",
+    "coordinate": {
+     "lat": 37.619561,
+     "lon": -122.384275
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E11",
+    "coordinate": {
+     "lat": 37.619396,
+     "lon": -122.383884
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E10",
+    "coordinate": {
+     "lat": 37.619466,
+     "lon": -122.384445
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E13",
+    "coordinate": {
+     "lat": 37.619454,
+     "lon": -122.384039
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "E9",
+    "coordinate": {
+     "lat": 37.619122,
+     "lon": -122.383958
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E7",
+    "coordinate": {
+     "lat": 37.618861,
+     "lon": -122.384194
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Admirals Club",
+    "coordinate": {
+     "lat": 37.612141,
+     "lon": -122.385256
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "Delta Sky Club",
+    "coordinate": {
+     "lat": 37.615355,
+     "lon": -122.38356
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "F8",
+    "coordinate": {
+     "lat": 37.620699,
+     "lon": -122.38686
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B9",
+    "coordinate": {
+     "lat": 37.612662,
+     "lon": -122.384436
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B13",
+    "coordinate": {
+     "lat": 37.61197,
+     "lon": -122.384893
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B12",
+    "coordinate": {
+     "lat": 37.612333,
+     "lon": -122.384653
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B6",
+    "coordinate": {
+     "lat": 37.61331,
+     "lon": -122.384284
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B7",
+    "coordinate": {
+     "lat": 37.613219,
+     "lon": -122.384248
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B8",
+    "coordinate": {
+     "lat": 37.613102,
+     "lon": -122.384203
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B14",
+    "coordinate": {
+     "lat": 37.611641,
+     "lon": -122.385114
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B17",
+    "coordinate": {
+     "lat": 37.611299,
+     "lon": -122.385336
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B18",
+    "coordinate": {
+     "lat": 37.61099,
+     "lon": -122.385538
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B21",
+    "coordinate": {
+     "lat": 37.610644,
+     "lon": -122.385766
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A5",
+    "coordinate": {
+     "lat": 37.613297,
+     "lon": -122.389449
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A13",
+    "coordinate": {
+     "lat": 37.611475,
+     "lon": -122.389961
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A6",
+    "coordinate": {
+     "lat": 37.612651,
+     "lon": -122.38915
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C7",
+    "coordinate": {
+     "lat": 37.614985,
+     "lon": -122.382471
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D1",
+    "coordinate": {
+     "lat": 37.616984,
+     "lon": -122.382487
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D5",
+    "coordinate": {
+     "lat": 37.61682,
+     "lon": -122.381041
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "D16",
+    "coordinate": {
+     "lat": 37.617655,
+     "lon": -122.381923
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 37.610464,
+     "lon": -122.385969
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B23",
+    "coordinate": {
+     "lat": 37.610541,
+     "lon": -122.386155
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 37.610562,
+     "lon": -122.386206
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B25",
+    "coordinate": {
+     "lat": 37.61064,
+     "lon": -122.386395
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B26",
+    "coordinate": {
+     "lat": 37.610831,
+     "lon": -122.386353
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B27",
+    "coordinate": {
+     "lat": 37.610866,
+     "lon": -122.38633
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B19",
+    "coordinate": {
+     "lat": 37.611201,
+     "lon": -122.386109
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B20",
+    "coordinate": {
+     "lat": 37.611153,
+     "lon": -122.386141
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B2",
+    "coordinate": {
+     "lat": 37.614115,
+     "lon": -122.386784
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B4",
+    "coordinate": {
+     "lat": 37.613815,
+     "lon": -122.385835
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B16",
+    "coordinate": {
+     "lat": 37.61189,
+     "lon": -122.385769
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B15",
+    "coordinate": {
+     "lat": 37.61193,
+     "lon": -122.385865
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B11",
+    "coordinate": {
+     "lat": 37.612657,
+     "lon": -122.385273
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B10",
+    "coordinate": {
+     "lat": 37.612686,
+     "lon": -122.385343
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B5",
+    "coordinate": {
+     "lat": 37.613754,
+     "lon": -122.385586
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "Emirates Lounge",
+    "coordinate": {
+     "lat": 37.613122,
+     "lon": -122.389034
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "United Polaris Lounge",
+    "coordinate": {
+     "lat": 37.617155,
+     "lon": -122.389165
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C2",
+    "coordinate": {
+     "lat": 37.615114,
+     "lon": -122.383637
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B3",
+    "coordinate": {
+     "lat": 37.613844,
+     "lon": -122.38449
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Maple Leaf Lounge",
+    "coordinate": {
+     "lat": 37.616718,
+     "lon": -122.383178
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "lounge",
+    "name": "Alaska Lounge",
+    "coordinate": {
+     "lat": 37.613214,
+     "lon": -122.384793
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C1",
+    "coordinate": {
+     "lat": 37.614366,
+     "lon": -122.384428
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "The Club at SFO",
+    "coordinate": {
+     "lat": 37.613768,
+     "lon": -122.385174
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club",
+    "coordinate": {
+     "lat": 37.618225,
+     "lon": -122.392006
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "USO",
+    "coordinate": {
+     "lat": 37.61437,
+     "lon": -122.386459
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "American Express Centurion Lounge",
+    "coordinate": {
+     "lat": 37.617399,
+     "lon": -122.382817
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -742,6 +1919,1301 @@
    "lat": 40.6413,
    "lon": -73.7781
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "B27",
+    "coordinate": {
+     "lat": 40.640918,
+     "lon": -73.781744
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "33",
+    "coordinate": {
+     "lat": 40.648982,
+     "lon": -73.795134
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "32",
+    "coordinate": {
+     "lat": 40.649249,
+     "lon": -73.795501
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "31A",
+    "coordinate": {
+     "lat": 40.648919,
+     "lon": -73.795718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B",
+    "coordinate": {
+     "lat": 40.648919,
+     "lon": -73.795718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C",
+    "coordinate": {
+     "lat": 40.648919,
+     "lon": -73.795718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "D",
+    "coordinate": {
+     "lat": 40.648919,
+     "lon": -73.795718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "35",
+    "coordinate": {
+     "lat": 40.649146,
+     "lon": -73.794485
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "12",
+    "coordinate": {
+     "lat": 40.648377,
+     "lon": -73.791402
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B29",
+    "coordinate": {
+     "lat": 40.640386,
+     "lon": -73.78135
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A2",
+    "coordinate": {
+     "lat": 40.643304,
+     "lon": -73.780546
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "2B",
+    "coordinate": {
+     "lat": 40.643847,
+     "lon": -73.791849
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B28",
+    "coordinate": {
+     "lat": 40.640264,
+     "lon": -73.782377
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 40.641425,
+     "lon": -73.783225
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 40.64195,
+     "lon": -73.783613
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B30",
+    "coordinate": {
+     "lat": 40.639643,
+     "lon": -73.781922
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B26",
+    "coordinate": {
+     "lat": 40.640791,
+     "lon": -73.782765
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B20",
+    "coordinate": {
+     "lat": 40.642519,
+     "lon": -73.78403
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B38",
+    "coordinate": {
+     "lat": 40.637069,
+     "lon": -73.781423
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B42",
+    "coordinate": {
+     "lat": 40.636461,
+     "lon": -73.780976
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B39",
+    "coordinate": {
+     "lat": 40.637465,
+     "lon": -73.780511
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B44",
+    "coordinate": {
+     "lat": 40.63622,
+     "lon": -73.780935
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B43",
+    "coordinate": {
+     "lat": 40.636477,
+     "lon": -73.780734
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B48",
+    "coordinate": {
+     "lat": 40.635669,
+     "lon": -73.780822
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B36",
+    "coordinate": {
+     "lat": 40.637664,
+     "lon": -73.7815
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B41",
+    "coordinate": {
+     "lat": 40.636851,
+     "lon": -73.780406
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B32",
+    "coordinate": {
+     "lat": 40.638869,
+     "lon": -73.781713
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B49",
+    "coordinate": {
+     "lat": 40.63552,
+     "lon": -73.780523
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B37",
+    "coordinate": {
+     "lat": 40.638064,
+     "lon": -73.780604
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B34",
+    "coordinate": {
+     "lat": 40.638264,
+     "lon": -73.781613
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B35",
+    "coordinate": {
+     "lat": 40.638783,
+     "lon": -73.780716
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B31",
+    "coordinate": {
+     "lat": 40.639835,
+     "lon": -73.780883
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B47",
+    "coordinate": {
+     "lat": 40.636005,
+     "lon": -73.780662
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B33",
+    "coordinate": {
+     "lat": 40.639259,
+     "lon": -73.780703
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B46",
+    "coordinate": {
+     "lat": 40.63599,
+     "lon": -73.780896
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A5",
+    "coordinate": {
+     "lat": 40.64364,
+     "lon": -73.77918
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A3",
+    "coordinate": {
+     "lat": 40.643878,
+     "lon": -73.779705
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A4",
+    "coordinate": {
+     "lat": 40.642927,
+     "lon": -73.779692
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A6",
+    "coordinate": {
+     "lat": 40.642604,
+     "lon": -73.77896
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "502",
+    "coordinate": {
+     "lat": 40.644707,
+     "lon": -73.776199
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "34",
+    "coordinate": {
+     "lat": 40.649498,
+     "lon": -73.794681
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "36",
+    "coordinate": {
+     "lat": 40.649735,
+     "lon": -73.794118
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "38",
+    "coordinate": {
+     "lat": 40.649952,
+     "lon": -73.793607
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "40",
+    "coordinate": {
+     "lat": 40.65022,
+     "lon": -73.792983
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "42",
+    "coordinate": {
+     "lat": 40.650435,
+     "lon": -73.792478
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "44",
+    "coordinate": {
+     "lat": 40.650675,
+     "lon": -73.791913
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "46",
+    "coordinate": {
+     "lat": 40.650903,
+     "lon": -73.791338
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "47",
+    "coordinate": {
+     "lat": 40.650844,
+     "lon": -73.790907
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "45",
+    "coordinate": {
+     "lat": 40.650544,
+     "lon": -73.791219
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "43",
+    "coordinate": {
+     "lat": 40.650325,
+     "lon": -73.791723
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "41",
+    "coordinate": {
+     "lat": 40.649845,
+     "lon": -73.792851
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "39",
+    "coordinate": {
+     "lat": 40.649605,
+     "lon": -73.793421
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "37",
+    "coordinate": {
+     "lat": 40.649391,
+     "lon": -73.793925
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "10",
+    "coordinate": {
+     "lat": 40.648031,
+     "lon": -73.792223
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "8",
+    "coordinate": {
+     "lat": 40.64799,
+     "lon": -73.792317
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "6",
+    "coordinate": {
+     "lat": 40.647723,
+     "lon": -73.792946
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "4",
+    "coordinate": {
+     "lat": 40.647426,
+     "lon": -73.793638
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "2",
+    "coordinate": {
+     "lat": 40.647055,
+     "lon": -73.794523
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "1",
+    "coordinate": {
+     "lat": 40.646969,
+     "lon": -73.79465
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "3",
+    "coordinate": {
+     "lat": 40.646842,
+     "lon": -73.793578
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "5",
+    "coordinate": {
+     "lat": 40.647108,
+     "lon": -73.792946
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "7",
+    "coordinate": {
+     "lat": 40.647295,
+     "lon": -73.792254
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "14",
+    "coordinate": {
+     "lat": 40.648949,
+     "lon": -73.790066
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "16",
+    "coordinate": {
+     "lat": 40.648983,
+     "lon": -73.789978
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "514",
+    "coordinate": {
+     "lat": 40.645684,
+     "lon": -73.772196
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "512",
+    "coordinate": {
+     "lat": 40.645688,
+     "lon": -73.772617
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "511",
+    "coordinate": {
+     "lat": 40.645693,
+     "lon": -73.773157
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "510",
+    "coordinate": {
+     "lat": 40.645696,
+     "lon": -73.773634
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "508",
+    "coordinate": {
+     "lat": 40.645705,
+     "lon": -73.774661
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "509",
+    "coordinate": {
+     "lat": 40.645701,
+     "lon": -73.77413
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "507",
+    "coordinate": {
+     "lat": 40.645236,
+     "lon": -73.775286
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "506",
+    "coordinate": {
+     "lat": 40.644854,
+     "lon": -73.775689
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "505",
+    "coordinate": {
+     "lat": 40.6447,
+     "lon": -73.775851
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "504",
+    "coordinate": {
+     "lat": 40.644592,
+     "lon": -73.775965
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "503",
+    "coordinate": {
+     "lat": 40.644591,
+     "lon": -73.776011
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "501",
+    "coordinate": {
+     "lat": 40.644748,
+     "lon": -73.776271
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "515",
+    "coordinate": {
+     "lat": 40.645896,
+     "lon": -73.772164
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "516",
+    "coordinate": {
+     "lat": 40.645922,
+     "lon": -73.772163
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "517",
+    "coordinate": {
+     "lat": 40.645949,
+     "lon": -73.772801
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "518",
+    "coordinate": {
+     "lat": 40.645953,
+     "lon": -73.773288
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "519",
+    "coordinate": {
+     "lat": 40.645956,
+     "lon": -73.773782
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "520",
+    "coordinate": {
+     "lat": 40.64596,
+     "lon": -73.77427
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "521",
+    "coordinate": {
+     "lat": 40.646074,
+     "lon": -73.774951
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "522",
+    "coordinate": {
+     "lat": 40.646436,
+     "lon": -73.775543
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "523",
+    "coordinate": {
+     "lat": 40.646672,
+     "lon": -73.775927
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "524",
+    "coordinate": {
+     "lat": 40.646798,
+     "lon": -73.776134
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "525",
+    "coordinate": {
+     "lat": 40.647151,
+     "lon": -73.776712
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "526",
+    "coordinate": {
+     "lat": 40.647261,
+     "lon": -73.776809
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "1B",
+    "coordinate": {
+     "lat": 40.644079,
+     "lon": -73.792101
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "3A",
+    "coordinate": {
+     "lat": 40.643148,
+     "lon": -73.791786
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "5A",
+    "coordinate": {
+     "lat": 40.642251,
+     "lon": -73.792151
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "7A",
+    "coordinate": {
+     "lat": 40.641889,
+     "lon": -73.792613
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "9",
+    "coordinate": {
+     "lat": 40.641291,
+     "lon": -73.793193
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "8B",
+    "coordinate": {
+     "lat": 40.641232,
+     "lon": -73.792643
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "6A",
+    "coordinate": {
+     "lat": 40.641744,
+     "lon": -73.792059
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "4A",
+    "coordinate": {
+     "lat": 40.642332,
+     "lon": -73.791294
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "Air France Lounge",
+    "coordinate": {
+     "lat": 40.643971,
+     "lon": -73.791228
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "American Airlines Flagship Lounge",
+    "coordinate": {
+     "lat": 40.647974,
+     "lon": -73.790813
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "American Airlines Admirals Club",
+    "coordinate": {
+     "lat": 40.650246,
+     "lon": -73.792177
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "primeclass Lounge",
+    "coordinate": {
+     "lat": 40.643623,
+     "lon": -73.780548
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "Air India Maharaja Lounge",
+    "coordinate": {
+     "lat": 40.64326,
+     "lon": -73.779107
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "lounge",
+    "name": "Delta Sky Club",
+    "coordinate": {
+     "lat": 40.63926,
+     "lon": -73.781428
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "A7",
+    "coordinate": {
+     "lat": 40.643284,
+     "lon": -73.778367
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "1A",
+    "coordinate": {
+     "lat": 40.644123,
+     "lon": -73.792128
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "2A",
+    "coordinate": {
+     "lat": 40.643875,
+     "lon": -73.791873
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "5B",
+    "coordinate": {
+     "lat": 40.642322,
+     "lon": -73.79209
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "7B",
+    "coordinate": {
+     "lat": 40.641931,
+     "lon": -73.792587
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "11",
+    "coordinate": {
+     "lat": 40.641314,
+     "lon": -73.793225
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "8A",
+    "coordinate": {
+     "lat": 40.641155,
+     "lon": -73.792752
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B18A",
+    "coordinate": {
+     "lat": 40.642719,
+     "lon": -73.784404
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B18B",
+    "coordinate": {
+     "lat": 40.642546,
+     "lon": -73.784291
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "527",
+    "coordinate": {
+     "lat": 40.647481,
+     "lon": -73.777293
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "528",
+    "coordinate": {
+     "lat": 40.647639,
+     "lon": -73.777652
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "529",
+    "coordinate": {
+     "lat": 40.647861,
+     "lon": -73.778138
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "530",
+    "coordinate": {
+     "lat": 40.648509,
+     "lon": -73.778429
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "20",
+    "coordinate": {
+     "lat": 40.648237,
+     "lon": -73.789518
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A16",
+    "coordinate": {
+     "lat": 40.641701,
+     "lon": -73.777817
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A17",
+    "coordinate": {
+     "lat": 40.641599,
+     "lon": -73.778021
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A19",
+    "coordinate": {
+     "lat": 40.641522,
+     "lon": -73.778201
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A21",
+    "coordinate": {
+     "lat": 40.641485,
+     "lon": -73.778393
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A15",
+    "coordinate": {
+     "lat": 40.641974,
+     "lon": -73.777276
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A14",
+    "coordinate": {
+     "lat": 40.641983,
+     "lon": -73.777252
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A12",
+    "coordinate": {
+     "lat": 40.64202,
+     "lon": -73.777233
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A11",
+    "coordinate": {
+     "lat": 40.642066,
+     "lon": -73.777225
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A9",
+    "coordinate": {
+     "lat": 40.642635,
+     "lon": -73.777594
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B55",
+    "coordinate": {
+     "lat": 40.63508,
+     "lon": -73.780381
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "18",
+    "coordinate": {
+     "lat": 40.648624,
+     "lon": -73.78973
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B53",
+    "coordinate": {
+     "lat": 40.635399,
+     "lon": -73.780414
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "The Emirates Lounge",
+    "coordinate": {
+     "lat": 40.643241,
+     "lon": -73.77906
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "lounge",
+    "name": "Virgin Atlantic Clubhouse",
+    "coordinate": {
+     "lat": 40.643307,
+     "lon": -73.779197
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "A8",
+    "coordinate": {
+     "lat": 40.642169,
+     "lon": -73.778382
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A10",
+    "coordinate": {
+     "lat": 40.642599,
+     "lon": -73.777496
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B25",
+    "coordinate": {
+     "lat": 40.641706,
+     "lon": -73.782246
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Korean Lounge",
+    "coordinate": {
+     "lat": 40.643405,
+     "lon": -73.790975
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Primeclass Lounge",
+    "coordinate": {
+     "lat": 40.641504,
+     "lon": -73.792682
+    },
+    "source": "OpenStreetMap"
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -925,6 +3397,756 @@
    "lat": 40.774,
    "lon": -73.872
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "69",
+    "coordinate": {
+     "lat": 40.772882,
+     "lon": -73.864987
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "61",
+    "coordinate": {
+     "lat": 40.771879,
+     "lon": -73.866221
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "65",
+    "coordinate": {
+     "lat": 40.772468,
+     "lon": -73.865543
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "67",
+    "coordinate": {
+     "lat": 40.772839,
+     "lon": -73.865099
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "1",
+    "coordinate": {
+     "lat": 40.77362,
+     "lon": -73.884822
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "2",
+    "coordinate": {
+     "lat": 40.773654,
+     "lon": -73.88418
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "3",
+    "coordinate": {
+     "lat": 40.773691,
+     "lon": -73.883838
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "4",
+    "coordinate": {
+     "lat": 40.773703,
+     "lon": -73.883726
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "5",
+    "coordinate": {
+     "lat": 40.773762,
+     "lon": -73.883704
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "6",
+    "coordinate": {
+     "lat": 40.773825,
+     "lon": -73.883715
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "46",
+    "coordinate": {
+     "lat": 40.774594,
+     "lon": -73.868821
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "47",
+    "coordinate": {
+     "lat": 40.774242,
+     "lon": -73.869038
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "48",
+    "coordinate": {
+     "lat": 40.773558,
+     "lon": -73.868685
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52",
+    "coordinate": {
+     "lat": 40.773147,
+     "lon": -73.868096
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "53",
+    "coordinate": {
+     "lat": 40.77302,
+     "lon": -73.868045
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "54",
+    "coordinate": {
+     "lat": 40.772915,
+     "lon": -73.868134
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "55",
+    "coordinate": {
+     "lat": 40.772887,
+     "lon": -73.868157
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "56",
+    "coordinate": {
+     "lat": 40.77299,
+     "lon": -73.868533
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "58",
+    "coordinate": {
+     "lat": 40.773561,
+     "lon": -73.869358
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "59",
+    "coordinate": {
+     "lat": 40.773718,
+     "lon": -73.86958
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "51",
+    "coordinate": {
+     "lat": 40.773174,
+     "lon": -73.868132
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "45",
+    "coordinate": {
+     "lat": 40.774608,
+     "lon": -73.868848
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "44",
+    "coordinate": {
+     "lat": 40.774707,
+     "lon": -73.869056
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "42",
+    "coordinate": {
+     "lat": 40.774424,
+     "lon": -73.869398
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "43",
+    "coordinate": {
+     "lat": 40.774662,
+     "lon": -73.869198
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "40",
+    "coordinate": {
+     "lat": 40.773985,
+     "lon": -73.869773
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "57",
+    "coordinate": {
+     "lat": 40.773152,
+     "lon": -73.868766
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "92",
+    "coordinate": {
+     "lat": 40.76782,
+     "lon": -73.859499
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "93",
+    "coordinate": {
+     "lat": 40.768059,
+     "lon": -73.85921
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "94",
+    "coordinate": {
+     "lat": 40.768374,
+     "lon": -73.858832
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "95",
+    "coordinate": {
+     "lat": 40.768552,
+     "lon": -73.858618
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "98",
+    "coordinate": {
+     "lat": 40.769195,
+     "lon": -73.857848
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "30",
+    "coordinate": {
+     "lat": 40.775241,
+     "lon": -73.871942
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "24",
+    "coordinate": {
+     "lat": 40.775751,
+     "lon": -73.872045
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "26",
+    "coordinate": {
+     "lat": 40.775856,
+     "lon": -73.871544
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "27",
+    "coordinate": {
+     "lat": 40.77584,
+     "lon": -73.871511
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "28",
+    "coordinate": {
+     "lat": 40.775608,
+     "lon": -73.871633
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "29",
+    "coordinate": {
+     "lat": 40.775508,
+     "lon": -73.871717
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "41",
+    "coordinate": {
+     "lat": 40.774043,
+     "lon": -73.869718
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "62",
+    "coordinate": {
+     "lat": 40.771932,
+     "lon": -73.865534
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "64",
+    "coordinate": {
+     "lat": 40.772154,
+     "lon": -73.865306
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "68",
+    "coordinate": {
+     "lat": 40.772629,
+     "lon": -73.864791
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "96",
+    "coordinate": {
+     "lat": 40.768744,
+     "lon": -73.858464
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "97",
+    "coordinate": {
+     "lat": 40.768944,
+     "lon": -73.858146
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "14",
+    "coordinate": {
+     "lat": 40.775377,
+     "lon": -73.873394
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "18",
+    "coordinate": {
+     "lat": 40.775745,
+     "lon": -73.873784
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "17",
+    "coordinate": {
+     "lat": 40.775582,
+     "lon": -73.873923
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "16",
+    "coordinate": {
+     "lat": 40.775555,
+     "lon": -73.873945
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "22",
+    "coordinate": {
+     "lat": 40.775666,
+     "lon": -73.872983
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "15",
+    "coordinate": {
+     "lat": 40.775481,
+     "lon": -73.873933
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "12",
+    "coordinate": {
+     "lat": 40.775256,
+     "lon": -73.872761
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "19",
+    "coordinate": {
+     "lat": 40.775795,
+     "lon": -73.873598
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "20",
+    "coordinate": {
+     "lat": 40.775787,
+     "lon": -73.873568
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "11",
+    "coordinate": {
+     "lat": 40.775202,
+     "lon": -73.872484
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "50",
+    "coordinate": {
+     "lat": 40.77326,
+     "lon": -73.868256
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "89B",
+    "coordinate": {
+     "lat": 40.769863,
+     "lon": -73.860367
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "88B",
+    "coordinate": {
+     "lat": 40.769714,
+     "lon": -73.860435
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "88A",
+    "coordinate": {
+     "lat": 40.769472,
+     "lon": -73.860724
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "86",
+    "coordinate": {
+     "lat": 40.769197,
+     "lon": -73.86106
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "72",
+    "coordinate": {
+     "lat": 40.770574,
+     "lon": -73.863603
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "76",
+    "coordinate": {
+     "lat": 40.771201,
+     "lon": -73.862849
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "78",
+    "coordinate": {
+     "lat": 40.771458,
+     "lon": -73.862588
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "79",
+    "coordinate": {
+     "lat": 40.771556,
+     "lon": -73.862734
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "77",
+    "coordinate": {
+     "lat": 40.771603,
+     "lon": -73.862804
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "75",
+    "coordinate": {
+     "lat": 40.771391,
+     "lon": -73.863106
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "73",
+    "coordinate": {
+     "lat": 40.771074,
+     "lon": -73.863488
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "74",
+    "coordinate": {
+     "lat": 40.770854,
+     "lon": -73.86326
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "Delta Sky Club",
+    "coordinate": {
+     "lat": 40.768316,
+     "lon": -73.863464
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "71",
+    "coordinate": {
+     "lat": 40.770748,
+     "lon": -73.863873
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "66",
+    "coordinate": {
+     "lat": 40.772461,
+     "lon": -73.865016
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "89A",
+    "coordinate": {
+     "lat": 40.769937,
+     "lon": -73.86048
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "Centurion Lounge",
+    "coordinate": {
+     "lat": 40.772858,
+     "lon": -73.870889
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "Sapphire Lounge",
+    "coordinate": {
+     "lat": 40.772835,
+     "lon": -73.870703
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "85",
+    "coordinate": {
+     "lat": 40.769548,
+     "lon": -73.861134
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "87",
+    "coordinate": {
+     "lat": 40.769847,
+     "lon": -73.860775
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "83",
+    "coordinate": {
+     "lat": 40.769169,
+     "lon": -73.861581
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "81",
+    "coordinate": {
+     "lat": 40.76881,
+     "lon": -73.862013
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "80",
+    "coordinate": {
+     "lat": 40.768239,
+     "lon": -73.862046
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "82",
+    "coordinate": {
+     "lat": 40.76861,
+     "lon": -73.861771
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "84",
+    "coordinate": {
+     "lat": 40.768947,
+     "lon": -73.861363
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "70",
+    "coordinate": {
+     "lat": 40.770171,
+     "lon": -73.863937
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "63",
+    "coordinate": {
+     "lat": 40.772215,
+     "lon": -73.865789
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "31",
+    "coordinate": {
+     "lat": 40.775218,
+     "lon": -73.871962
+    },
+    "source": "OpenStreetMap"
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1171,6 +4393,1040 @@
    "lat": 40.6895,
    "lon": -74.1745
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "C80",
+    "coordinate": {
+     "lat": 40.694797,
+     "lon": -74.173142
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C81",
+    "coordinate": {
+     "lat": 40.694376,
+     "lon": -74.172745
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C83",
+    "coordinate": {
+     "lat": 40.69413,
+     "lon": -74.172396
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C85",
+    "coordinate": {
+     "lat": 40.693925,
+     "lon": -74.172154
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C87",
+    "coordinate": {
+     "lat": 40.693829,
+     "lon": -74.172142
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C88",
+    "coordinate": {
+     "lat": 40.693769,
+     "lon": -74.172201
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C86",
+    "coordinate": {
+     "lat": 40.693758,
+     "lon": -74.172355
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C84",
+    "coordinate": {
+     "lat": 40.693842,
+     "lon": -74.172536
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C82",
+    "coordinate": {
+     "lat": 40.694086,
+     "lon": -74.172887
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C75",
+    "coordinate": {
+     "lat": 40.694444,
+     "lon": -74.17362
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C74",
+    "coordinate": {
+     "lat": 40.69455,
+     "lon": -74.174245
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C73",
+    "coordinate": {
+     "lat": 40.694656,
+     "lon": -74.174856
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C71",
+    "coordinate": {
+     "lat": 40.694766,
+     "lon": -74.175497
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C70",
+    "coordinate": {
+     "lat": 40.695094,
+     "lon": -74.175563
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C72",
+    "coordinate": {
+     "lat": 40.695001,
+     "lon": -74.175084
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C90",
+    "coordinate": {
+     "lat": 40.695101,
+     "lon": -74.174108
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C92",
+    "coordinate": {
+     "lat": 40.69563,
+     "lon": -74.173461
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C94",
+    "coordinate": {
+     "lat": 40.695898,
+     "lon": -74.173142
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C96",
+    "coordinate": {
+     "lat": 40.696087,
+     "lon": -74.17285
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C98",
+    "coordinate": {
+     "lat": 40.696076,
+     "lon": -74.1727
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C99",
+    "coordinate": {
+     "lat": 40.696021,
+     "lon": -74.17264
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C97",
+    "coordinate": {
+     "lat": 40.695943,
+     "lon": -74.172639
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C95",
+    "coordinate": {
+     "lat": 40.695788,
+     "lon": -74.172753
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B53",
+    "coordinate": {
+     "lat": 40.689669,
+     "lon": -74.175352
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B46B",
+    "coordinate": {
+     "lat": 40.688021,
+     "lon": -74.176563
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B60",
+    "coordinate": {
+     "lat": 40.691757,
+     "lon": -74.174752
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C137",
+    "coordinate": {
+     "lat": 40.698879,
+     "lon": -74.179752
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C134",
+    "coordinate": {
+     "lat": 40.698671,
+     "lon": -74.179936
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C135",
+    "coordinate": {
+     "lat": 40.698808,
+     "lon": -74.180021
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B47",
+    "coordinate": {
+     "lat": 40.688159,
+     "lon": -74.176751
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B68",
+    "coordinate": {
+     "lat": 40.692224,
+     "lon": -74.174777
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C125",
+    "coordinate": {
+     "lat": 40.698706,
+     "lon": -74.178389
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B55",
+    "coordinate": {
+     "lat": 40.68997,
+     "lon": -74.175152
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B52",
+    "coordinate": {
+     "lat": 40.689649,
+     "lon": -74.175647
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B45",
+    "coordinate": {
+     "lat": 40.687759,
+     "lon": -74.176582
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B63",
+    "coordinate": {
+     "lat": 40.691825,
+     "lon": -74.173788
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C126",
+    "coordinate": {
+     "lat": 40.698791,
+     "lon": -74.178376
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B61",
+    "coordinate": {
+     "lat": 40.691575,
+     "lon": -74.174296
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B42",
+    "coordinate": {
+     "lat": 40.687706,
+     "lon": -74.177179
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C115",
+    "coordinate": {
+     "lat": 40.697745,
+     "lon": -74.174715
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C103",
+    "coordinate": {
+     "lat": 40.696392,
+     "lon": -74.176068
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C105",
+    "coordinate": {
+     "lat": 40.696666,
+     "lon": -74.175761
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B41A",
+    "coordinate": {
+     "lat": 40.687907,
+     "lon": -74.17728
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C104",
+    "coordinate": {
+     "lat": 40.696779,
+     "lon": -74.176169
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C102",
+    "coordinate": {
+     "lat": 40.6965,
+     "lon": -74.17648
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C110",
+    "coordinate": {
+     "lat": 40.697605,
+     "lon": -74.175242
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B54",
+    "coordinate": {
+     "lat": 40.689796,
+     "lon": -74.175191
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B51",
+    "coordinate": {
+     "lat": 40.689811,
+     "lon": -74.175867
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C101",
+    "coordinate": {
+     "lat": 40.696118,
+     "lon": -74.176376
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B65",
+    "coordinate": {
+     "lat": 40.692248,
+     "lon": -74.173848
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C121",
+    "coordinate": {
+     "lat": 40.697119,
+     "lon": -74.178354
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C114",
+    "coordinate": {
+     "lat": 40.6978,
+     "lon": -74.174834
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C112",
+    "coordinate": {
+     "lat": 40.697792,
+     "lon": -74.174947
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C120",
+    "coordinate": {
+     "lat": 40.696989,
+     "lon": -74.178278
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C108",
+    "coordinate": {
+     "lat": 40.697329,
+     "lon": -74.175554
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B41B",
+    "coordinate": {
+     "lat": 40.68783,
+     "lon": -74.177272
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B62",
+    "coordinate": {
+     "lat": 40.69161,
+     "lon": -74.174082
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B67",
+    "coordinate": {
+     "lat": 40.692405,
+     "lon": -74.174473
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B44",
+    "coordinate": {
+     "lat": 40.687638,
+     "lon": -74.176753
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B40",
+    "coordinate": {
+     "lat": 40.68806,
+     "lon": -74.177211
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B46A",
+    "coordinate": {
+     "lat": 40.687955,
+     "lon": -74.176537
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C113",
+    "coordinate": {
+     "lat": 40.697648,
+     "lon": -74.174707
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C107",
+    "coordinate": {
+     "lat": 40.696943,
+     "lon": -74.17545
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C109",
+    "coordinate": {
+     "lat": 40.69722,
+     "lon": -74.175141
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C111",
+    "coordinate": {
+     "lat": 40.697494,
+     "lon": -74.17483
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C130",
+    "coordinate": {
+     "lat": 40.697559,
+     "lon": -74.179243
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C131",
+    "coordinate": {
+     "lat": 40.697689,
+     "lon": -74.179325
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C133",
+    "coordinate": {
+     "lat": 40.698282,
+     "lon": -74.179699
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C128",
+    "coordinate": {
+     "lat": 40.698807,
+     "lon": -74.178638
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C136",
+    "coordinate": {
+     "lat": 40.698894,
+     "lon": -74.179943
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C138",
+    "coordinate": {
+     "lat": 40.698853,
+     "lon": -74.179332
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C132",
+    "coordinate": {
+     "lat": 40.698151,
+     "lon": -74.179616
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C127",
+    "coordinate": {
+     "lat": 40.698802,
+     "lon": -74.17851
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B66",
+    "coordinate": {
+     "lat": 40.692418,
+     "lon": -74.174177
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B57",
+    "coordinate": {
+     "lat": 40.690195,
+     "lon": -74.175624
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B56",
+    "coordinate": {
+     "lat": 40.690163,
+     "lon": -74.175324
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club",
+    "coordinate": {
+     "lat": 40.695659,
+     "lon": -74.172995
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "United Polaris Lounge",
+    "coordinate": {
+     "lat": 40.696256,
+     "lon": -74.17763
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A1",
+    "coordinate": {
+     "lat": 40.681067,
+     "lon": -74.188378
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A2",
+    "coordinate": {
+     "lat": 40.681067,
+     "lon": -74.188378
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A33",
+    "coordinate": {
+     "lat": 40.686833,
+     "lon": -74.187566
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A34",
+    "coordinate": {
+     "lat": 40.686833,
+     "lon": -74.187566
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A31",
+    "coordinate": {
+     "lat": 40.686057,
+     "lon": -74.187518
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A32",
+    "coordinate": {
+     "lat": 40.686057,
+     "lon": -74.187518
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A29",
+    "coordinate": {
+     "lat": 40.685512,
+     "lon": -74.187484
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A30",
+    "coordinate": {
+     "lat": 40.685512,
+     "lon": -74.187484
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A27",
+    "coordinate": {
+     "lat": 40.684322,
+     "lon": -74.186696
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A28",
+    "coordinate": {
+     "lat": 40.684322,
+     "lon": -74.186696
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A26",
+    "coordinate": {
+     "lat": 40.683931,
+     "lon": -74.185135
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A25",
+    "coordinate": {
+     "lat": 40.6839,
+     "lon": -74.184677
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A24",
+    "coordinate": {
+     "lat": 40.683867,
+     "lon": -74.184193
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A23",
+    "coordinate": {
+     "lat": 40.683844,
+     "lon": -74.183844
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A22",
+    "coordinate": {
+     "lat": 40.683922,
+     "lon": -74.183155
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A21",
+    "coordinate": {
+     "lat": 40.683898,
+     "lon": -74.182799
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A20",
+    "coordinate": {
+     "lat": 40.683866,
+     "lon": -74.182569
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A19",
+    "coordinate": {
+     "lat": 40.683769,
+     "lon": -74.18253
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A18",
+    "coordinate": {
+     "lat": 40.683488,
+     "lon": -74.182556
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A17",
+    "coordinate": {
+     "lat": 40.68339,
+     "lon": -74.18262
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A16",
+    "coordinate": {
+     "lat": 40.683377,
+     "lon": -74.182858
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A15",
+    "coordinate": {
+     "lat": 40.6834,
+     "lon": -74.18321
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A14",
+    "coordinate": {
+     "lat": 40.68356,
+     "lon": -74.183804
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A12",
+    "coordinate": {
+     "lat": 40.683598,
+     "lon": -74.184373
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A11",
+    "coordinate": {
+     "lat": 40.683632,
+     "lon": -74.184872
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A10",
+    "coordinate": {
+     "lat": 40.683665,
+     "lon": -74.185356
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A9",
+    "coordinate": {
+     "lat": 40.683697,
+     "lon": -74.18584
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A7",
+    "coordinate": {
+     "lat": 40.683453,
+     "lon": -74.18685
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A8",
+    "coordinate": {
+     "lat": 40.683453,
+     "lon": -74.18685
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A5",
+    "coordinate": {
+     "lat": 40.682329,
+     "lon": -74.187868
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A6",
+    "coordinate": {
+     "lat": 40.682329,
+     "lon": -74.187868
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A3",
+    "coordinate": {
+     "lat": 40.68154,
+     "lon": -74.188091
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A4",
+    "coordinate": {
+     "lat": 40.68154,
+     "lon": -74.188091
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1545,6 +5801,2327 @@
    "lat": 41.9786,
    "lon": -87.9048
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "M9",
+    "coordinate": {
+     "lat": 41.976012,
+     "lon": -87.891803
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 41.981946,
+     "lon": -87.903896
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B21",
+    "coordinate": {
+     "lat": 41.981824,
+     "lon": -87.904547
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B20",
+    "coordinate": {
+     "lat": 41.981778,
+     "lon": -87.904966
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B19",
+    "coordinate": {
+     "lat": 41.981572,
+     "lon": -87.905495
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B18",
+    "coordinate": {
+     "lat": 41.981477,
+     "lon": -87.906058
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B17",
+    "coordinate": {
+     "lat": 41.981559,
+     "lon": -87.906282
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B16",
+    "coordinate": {
+     "lat": 41.981489,
+     "lon": -87.906396
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B15",
+    "coordinate": {
+     "lat": 41.981194,
+     "lon": -87.906468
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B14",
+    "coordinate": {
+     "lat": 41.980978,
+     "lon": -87.906517
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B12",
+    "coordinate": {
+     "lat": 41.980434,
+     "lon": -87.906641
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B11",
+    "coordinate": {
+     "lat": 41.980165,
+     "lon": -87.906702
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B10",
+    "coordinate": {
+     "lat": 41.9799,
+     "lon": -87.906762
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B9",
+    "coordinate": {
+     "lat": 41.979435,
+     "lon": -87.906867
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B1",
+    "coordinate": {
+     "lat": 41.977027,
+     "lon": -87.907044
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B2",
+    "coordinate": {
+     "lat": 41.976925,
+     "lon": -87.907313
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B3",
+    "coordinate": {
+     "lat": 41.977081,
+     "lon": -87.907399
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B4",
+    "coordinate": {
+     "lat": 41.977298,
+     "lon": -87.90735
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B5",
+    "coordinate": {
+     "lat": 41.977563,
+     "lon": -87.90729
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B6",
+    "coordinate": {
+     "lat": 41.977918,
+     "lon": -87.90721
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B7",
+    "coordinate": {
+     "lat": 41.978436,
+     "lon": -87.907094
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B8",
+    "coordinate": {
+     "lat": 41.978868,
+     "lon": -87.906995
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C1",
+    "coordinate": {
+     "lat": 41.976659,
+     "lon": -87.910687
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C3",
+    "coordinate": {
+     "lat": 41.976686,
+     "lon": -87.910557
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C7",
+    "coordinate": {
+     "lat": 41.976853,
+     "lon": -87.910459
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C6",
+    "coordinate": {
+     "lat": 41.977229,
+     "lon": -87.910781
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C9",
+    "coordinate": {
+     "lat": 41.977103,
+     "lon": -87.910403
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C10",
+    "coordinate": {
+     "lat": 41.977661,
+     "lon": -87.91068
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C11",
+    "coordinate": {
+     "lat": 41.977596,
+     "lon": -87.910292
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C15",
+    "coordinate": {
+     "lat": 41.978097,
+     "lon": -87.910179
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C17",
+    "coordinate": {
+     "lat": 41.978466,
+     "lon": -87.910093
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C16",
+    "coordinate": {
+     "lat": 41.978352,
+     "lon": -87.910762
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C16A",
+    "coordinate": {
+     "lat": 41.97838,
+     "lon": -87.910755
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C18A",
+    "coordinate": {
+     "lat": 41.979149,
+     "lon": -87.910585
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C18",
+    "coordinate": {
+     "lat": 41.978988,
+     "lon": -87.91062
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C20",
+    "coordinate": {
+     "lat": 41.97953,
+     "lon": -87.910502
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C19",
+    "coordinate": {
+     "lat": 41.979153,
+     "lon": -87.90994
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C21",
+    "coordinate": {
+     "lat": 41.979619,
+     "lon": -87.90983
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C23",
+    "coordinate": {
+     "lat": 41.980104,
+     "lon": -87.909721
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C25",
+    "coordinate": {
+     "lat": 41.980529,
+     "lon": -87.909626
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C27",
+    "coordinate": {
+     "lat": 41.980773,
+     "lon": -87.909573
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C22",
+    "coordinate": {
+     "lat": 41.979931,
+     "lon": -87.910164
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C24",
+    "coordinate": {
+     "lat": 41.980228,
+     "lon": -87.910099
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C26",
+    "coordinate": {
+     "lat": 41.980579,
+     "lon": -87.910021
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C28",
+    "coordinate": {
+     "lat": 41.980822,
+     "lon": -87.909968
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C30",
+    "coordinate": {
+     "lat": 41.98094,
+     "lon": -87.909931
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C32",
+    "coordinate": {
+     "lat": 41.98102,
+     "lon": -87.909725
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C29",
+    "coordinate": {
+     "lat": 41.980981,
+     "lon": -87.909611
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E7",
+    "coordinate": {
+     "lat": 41.974899,
+     "lon": -87.907667
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E9",
+    "coordinate": {
+     "lat": 41.974784,
+     "lon": -87.908079
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E13",
+    "coordinate": {
+     "lat": 41.974641,
+     "lon": -87.908596
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E15",
+    "coordinate": {
+     "lat": 41.974583,
+     "lon": -87.908805
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E16",
+    "coordinate": {
+     "lat": 41.974655,
+     "lon": -87.909084
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E14",
+    "coordinate": {
+     "lat": 41.974744,
+     "lon": -87.908858
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E12",
+    "coordinate": {
+     "lat": 41.974819,
+     "lon": -87.908587
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E10",
+    "coordinate": {
+     "lat": 41.974947,
+     "lon": -87.90812
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E8",
+    "coordinate": {
+     "lat": 41.975121,
+     "lon": -87.907501
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E6",
+    "coordinate": {
+     "lat": 41.97524,
+     "lon": -87.907066
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E5",
+    "coordinate": {
+     "lat": 41.975372,
+     "lon": -87.906599
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E4",
+    "coordinate": {
+     "lat": 41.975502,
+     "lon": -87.90617
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E3",
+    "coordinate": {
+     "lat": 41.97585,
+     "lon": -87.905849
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E2",
+    "coordinate": {
+     "lat": 41.976154,
+     "lon": -87.90557
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F4",
+    "coordinate": {
+     "lat": 41.975988,
+     "lon": -87.905409
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F6",
+    "coordinate": {
+     "lat": 41.975464,
+     "lon": -87.905871
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F7",
+    "coordinate": {
+     "lat": 41.975209,
+     "lon": -87.905955
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F11",
+    "coordinate": {
+     "lat": 41.97449,
+     "lon": -87.905961
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F15",
+    "coordinate": {
+     "lat": 41.973893,
+     "lon": -87.905953
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F17",
+    "coordinate": {
+     "lat": 41.973779,
+     "lon": -87.905952
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F19",
+    "coordinate": {
+     "lat": 41.973629,
+     "lon": -87.90595
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "F18",
+    "coordinate": {
+     "lat": 41.973412,
+     "lon": -87.906189
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F16",
+    "coordinate": {
+     "lat": 41.973783,
+     "lon": -87.906192
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F14",
+    "coordinate": {
+     "lat": 41.974013,
+     "lon": -87.906194
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F12",
+    "coordinate": {
+     "lat": 41.974258,
+     "lon": -87.906196
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G1A",
+    "coordinate": {
+     "lat": 41.975003,
+     "lon": -87.903129
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G2",
+    "coordinate": {
+     "lat": 41.975111,
+     "lon": -87.903395
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G3",
+    "coordinate": {
+     "lat": 41.97462,
+     "lon": -87.903129
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G4",
+    "coordinate": {
+     "lat": 41.974835,
+     "lon": -87.903391
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G5",
+    "coordinate": {
+     "lat": 41.974539,
+     "lon": -87.903129
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G6B",
+    "coordinate": {
+     "lat": 41.974527,
+     "lon": -87.903391
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G7",
+    "coordinate": {
+     "lat": 41.973948,
+     "lon": -87.903126
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G8",
+    "coordinate": {
+     "lat": 41.974306,
+     "lon": -87.903391
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G9",
+    "coordinate": {
+     "lat": 41.973894,
+     "lon": -87.903126
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G10",
+    "coordinate": {
+     "lat": 41.974014,
+     "lon": -87.903387
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G11",
+    "coordinate": {
+     "lat": 41.9737,
+     "lon": -87.903125
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G19",
+    "coordinate": {
+     "lat": 41.973115,
+     "lon": -87.903139
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G21",
+    "coordinate": {
+     "lat": 41.973115,
+     "lon": -87.903195
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G20",
+    "coordinate": {
+     "lat": 41.973115,
+     "lon": -87.903322
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G19A",
+    "coordinate": {
+     "lat": 41.973135,
+     "lon": -87.903124
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H1B",
+    "coordinate": {
+     "lat": 41.975635,
+     "lon": -87.90222
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H2",
+    "coordinate": {
+     "lat": 41.975911,
+     "lon": -87.901923
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H3A",
+    "coordinate": {
+     "lat": 41.975837,
+     "lon": -87.901091
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H4",
+    "coordinate": {
+     "lat": 41.975267,
+     "lon": -87.900588
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H5",
+    "coordinate": {
+     "lat": 41.974893,
+     "lon": -87.900586
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H6",
+    "coordinate": {
+     "lat": 41.974636,
+     "lon": -87.900585
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H12",
+    "coordinate": {
+     "lat": 41.973504,
+     "lon": -87.900586
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H9",
+    "coordinate": {
+     "lat": 41.974139,
+     "lon": -87.900282
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H16",
+    "coordinate": {
+     "lat": 41.972943,
+     "lon": -87.900583
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H14",
+    "coordinate": {
+     "lat": 41.973197,
+     "lon": -87.900586
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H13",
+    "coordinate": {
+     "lat": 41.973132,
+     "lon": -87.900006
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H18",
+    "coordinate": {
+     "lat": 41.972902,
+     "lon": -87.900257
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H15",
+    "coordinate": {
+     "lat": 41.972977,
+     "lon": -87.900008
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H17",
+    "coordinate": {
+     "lat": 41.972957,
+     "lon": -87.900049
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H10",
+    "coordinate": {
+     "lat": 41.973897,
+     "lon": -87.900584
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H8",
+    "coordinate": {
+     "lat": 41.974253,
+     "lon": -87.900586
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H11B",
+    "coordinate": {
+     "lat": 41.973534,
+     "lon": -87.900275
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K1",
+    "coordinate": {
+     "lat": 41.976694,
+     "lon": -87.900412
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K2",
+    "coordinate": {
+     "lat": 41.976067,
+     "lon": -87.900826
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K3",
+    "coordinate": {
+     "lat": 41.97564,
+     "lon": -87.900429
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K4",
+    "coordinate": {
+     "lat": 41.975389,
+     "lon": -87.899841
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K5",
+    "coordinate": {
+     "lat": 41.975294,
+     "lon": -87.899497
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K6",
+    "coordinate": {
+     "lat": 41.975045,
+     "lon": -87.899438
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K9",
+    "coordinate": {
+     "lat": 41.974956,
+     "lon": -87.898269
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K13",
+    "coordinate": {
+     "lat": 41.974743,
+     "lon": -87.897487
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K15",
+    "coordinate": {
+     "lat": 41.974603,
+     "lon": -87.896977
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K8",
+    "coordinate": {
+     "lat": 41.974855,
+     "lon": -87.898753
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K10",
+    "coordinate": {
+     "lat": 41.974717,
+     "lon": -87.898249
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K16",
+    "coordinate": {
+     "lat": 41.973953,
+     "lon": -87.897248
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K18",
+    "coordinate": {
+     "lat": 41.974043,
+     "lon": -87.897085
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K20",
+    "coordinate": {
+     "lat": 41.974273,
+     "lon": -87.896652
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K12",
+    "coordinate": {
+     "lat": 41.974487,
+     "lon": -87.897463
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "K19",
+    "coordinate": {
+     "lat": 41.974329,
+     "lon": -87.896493
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L2C",
+    "coordinate": {
+     "lat": 41.97723,
+     "lon": -87.899018
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L4",
+    "coordinate": {
+     "lat": 41.977121,
+     "lon": -87.898624
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L6A",
+    "coordinate": {
+     "lat": 41.976957,
+     "lon": -87.89802
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L8",
+    "coordinate": {
+     "lat": 41.976812,
+     "lon": -87.8975
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L10A",
+    "coordinate": {
+     "lat": 41.976779,
+     "lon": -87.896977
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L1A",
+    "coordinate": {
+     "lat": 41.977341,
+     "lon": -87.898496
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L3",
+    "coordinate": {
+     "lat": 41.977206,
+     "lon": -87.898004
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L5",
+    "coordinate": {
+     "lat": 41.977052,
+     "lon": -87.897446
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L7",
+    "coordinate": {
+     "lat": 41.977013,
+     "lon": -87.896869
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L9",
+    "coordinate": {
+     "lat": 41.977017,
+     "lon": -87.89658
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M2",
+    "coordinate": {
+     "lat": 41.977854,
+     "lon": -87.892824
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M4",
+    "coordinate": {
+     "lat": 41.97724,
+     "lon": -87.892609
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M8",
+    "coordinate": {
+     "lat": 41.97631,
+     "lon": -87.891981
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M14",
+    "coordinate": {
+     "lat": 41.974338,
+     "lon": -87.891476
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M15",
+    "coordinate": {
+     "lat": 41.974338,
+     "lon": -87.891476
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M16",
+    "coordinate": {
+     "lat": 41.97407,
+     "lon": -87.891124
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M17",
+    "coordinate": {
+     "lat": 41.97407,
+     "lon": -87.891124
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M19",
+    "coordinate": {
+     "lat": 41.973881,
+     "lon": -87.889297
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M20",
+    "coordinate": {
+     "lat": 41.973878,
+     "lon": -87.888244
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M21",
+    "coordinate": {
+     "lat": 41.973879,
+     "lon": -87.887472
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M24",
+    "coordinate": {
+     "lat": 41.97388,
+     "lon": -87.8867
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M25",
+    "coordinate": {
+     "lat": 41.973881,
+     "lon": -87.885928
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Admirals Club and Executive Center",
+    "coordinate": {
+     "lat": 41.974881,
+     "lon": -87.900177
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Flagship Lounge",
+    "coordinate": {
+     "lat": 41.974382,
+     "lon": -87.896781
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G13",
+    "coordinate": {
+     "lat": 41.973386,
+     "lon": -87.903161
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "H11A",
+    "coordinate": {
+     "lat": 41.973717,
+     "lon": -87.900302
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G1B",
+    "coordinate": {
+     "lat": 41.975173,
+     "lon": -87.90313
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H1A",
+    "coordinate": {
+     "lat": 41.97556,
+     "lon": -87.902332
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H3B",
+    "coordinate": {
+     "lat": 41.975635,
+     "lon": -87.900913
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Admirals Club",
+    "coordinate": {
+     "lat": 41.974258,
+     "lon": -87.90318
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G17",
+    "coordinate": {
+     "lat": 41.973158,
+     "lon": -87.903161
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "F10",
+    "coordinate": {
+     "lat": 41.974358,
+     "lon": -87.906161
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F24",
+    "coordinate": {
+     "lat": 41.973126,
+     "lon": -87.906191
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "F26",
+    "coordinate": {
+     "lat": 41.973104,
+     "lon": -87.906143
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F28",
+    "coordinate": {
+     "lat": 41.973105,
+     "lon": -87.906092
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F27",
+    "coordinate": {
+     "lat": 41.973107,
+     "lon": -87.905979
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F25",
+    "coordinate": {
+     "lat": 41.973107,
+     "lon": -87.905975
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "F21",
+    "coordinate": {
+     "lat": 41.973421,
+     "lon": -87.905947
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F23",
+    "coordinate": {
+     "lat": 41.973356,
+     "lon": -87.905946
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F5",
+    "coordinate": {
+     "lat": 41.97554,
+     "lon": -87.905802
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F9",
+    "coordinate": {
+     "lat": 41.974626,
+     "lon": -87.905959
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L20",
+    "coordinate": {
+     "lat": 41.978467,
+     "lon": -87.897915
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L21",
+    "coordinate": {
+     "lat": 41.978469,
+     "lon": -87.897592
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L22",
+    "coordinate": {
+     "lat": 41.978471,
+     "lon": -87.897219
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L23",
+    "coordinate": {
+     "lat": 41.978474,
+     "lon": -87.89684
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L24",
+    "coordinate": {
+     "lat": 41.978496,
+     "lon": -87.896494
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B23",
+    "coordinate": {
+     "lat": 41.981992,
+     "lon": -87.903563
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 41.982089,
+     "lon": -87.903213
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "G14",
+    "coordinate": {
+     "lat": 41.973124,
+     "lon": -87.903387
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E11",
+    "coordinate": {
+     "lat": 41.974693,
+     "lon": -87.908407
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club (B6)",
+    "coordinate": {
+     "lat": 41.978022,
+     "lon": -87.906882
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club (Upper Level)",
+    "coordinate": {
+     "lat": 41.978074,
+     "lon": -87.906771
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club (Lower Level)",
+    "coordinate": {
+     "lat": 41.981294,
+     "lon": -87.906032
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "C10A",
+    "coordinate": {
+     "lat": 41.977743,
+     "lon": -87.91066
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club - C16",
+    "coordinate": {
+     "lat": 41.978165,
+     "lon": -87.91052
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club - Polaris Lounge",
+    "coordinate": {
+     "lat": 41.97889,
+     "lon": -87.910466
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H3A",
+    "coordinate": {
+     "lat": 41.975765,
+     "lon": -87.900953
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H3B",
+    "coordinate": {
+     "lat": 41.975765,
+     "lon": -87.900953
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L6B",
+    "coordinate": {
+     "lat": 41.976894,
+     "lon": -87.897801
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L10B",
+    "coordinate": {
+     "lat": 41.97678,
+     "lon": -87.896847
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L10C",
+    "coordinate": {
+     "lat": 41.976781,
+     "lon": -87.896752
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L12",
+    "coordinate": {
+     "lat": 41.976781,
+     "lon": -87.896645
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "F2",
+    "coordinate": {
+     "lat": 41.97581,
+     "lon": -87.904217
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "American Flagship Lounge",
+    "coordinate": {
+     "lat": 41.974958,
+     "lon": -87.900005
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M29",
+    "coordinate": {
+     "lat": 41.973881,
+     "lon": -87.88386
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M30",
+    "coordinate": {
+     "lat": 41.973883,
+     "lon": -87.88301
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M32",
+    "coordinate": {
+     "lat": 41.973947,
+     "lon": -87.882383
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M33",
+    "coordinate": {
+     "lat": 41.973948,
+     "lon": -87.882299
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L1B",
+    "coordinate": {
+     "lat": 41.977298,
+     "lon": -87.898339
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H1A",
+    "coordinate": {
+     "lat": 41.975833,
+     "lon": -87.902068
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "H1B",
+    "coordinate": {
+     "lat": 41.975833,
+     "lon": -87.902068
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M10",
+    "coordinate": {
+     "lat": 41.975311,
+     "lon": -87.891721
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B16A",
+    "coordinate": {
+     "lat": 41.981512,
+     "lon": -87.906372
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B17A",
+    "coordinate": {
+     "lat": 41.981564,
+     "lon": -87.906248
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F20",
+    "coordinate": {
+     "lat": 41.973302,
+     "lon": -87.906188
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F22",
+    "coordinate": {
+     "lat": 41.973302,
+     "lon": -87.906188
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M34",
+    "coordinate": {
+     "lat": 41.974058,
+     "lon": -87.882175
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M38",
+    "coordinate": {
+     "lat": 41.975259,
+     "lon": -87.882458
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M39",
+    "coordinate": {
+     "lat": 41.975311,
+     "lon": -87.882475
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M40",
+    "coordinate": {
+     "lat": 41.975435,
+     "lon": -87.882598
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M35",
+    "coordinate": {
+     "lat": 41.974118,
+     "lon": -87.88219
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M36",
+    "coordinate": {
+     "lat": 41.974486,
+     "lon": -87.882225
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M27",
+    "coordinate": {
+     "lat": 41.973868,
+     "lon": -87.884967
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M37",
+    "coordinate": {
+     "lat": 41.97451,
+     "lon": -87.882232
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M11",
+    "coordinate": {
+     "lat": 41.975283,
+     "lon": -87.891714
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M5",
+    "coordinate": {
+     "lat": 41.977097,
+     "lon": -87.892451
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M3",
+    "coordinate": {
+     "lat": 41.977492,
+     "lon": -87.892664
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M28",
+    "coordinate": {
+     "lat": 41.973879,
+     "lon": -87.884073
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 41.98179,
+     "lon": -87.904535
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B23",
+    "coordinate": {
+     "lat": 41.98179,
+     "lon": -87.904535
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 41.98179,
+     "lon": -87.904535
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "M7",
+    "coordinate": {
+     "lat": 41.976791,
+     "lon": -87.89234
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M6",
+    "coordinate": {
+     "lat": 41.977061,
+     "lon": -87.89243
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M18",
+    "coordinate": {
+     "lat": 41.973883,
+     "lon": -87.890075
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "M26",
+    "coordinate": {
+     "lat": 41.973851,
+     "lon": -87.88503
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C20A",
+    "coordinate": {
+     "lat": 41.979488,
+     "lon": -87.910511
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E17",
+    "coordinate": {
+     "lat": 41.974546,
+     "lon": -87.909038
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F1",
+    "coordinate": {
+     "lat": 41.975758,
+     "lon": -87.904079
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "F3",
+    "coordinate": {
+     "lat": 41.975883,
+     "lon": -87.904317
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "E1",
+    "coordinate": {
+     "lat": 41.976946,
+     "lon": -87.906377
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L25",
+    "coordinate": {
+     "lat": 41.978664,
+     "lon": -87.896861
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L27",
+    "coordinate": {
+     "lat": 41.97863,
+     "lon": -87.89608
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C4",
+    "coordinate": {
+     "lat": 41.97717,
+     "lon": -87.910795
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C8",
+    "coordinate": {
+     "lat": 41.977285,
+     "lon": -87.910768
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Delta Sky Club",
+    "coordinate": {
+     "lat": 41.974933,
+     "lon": -87.891464
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "M1",
+    "coordinate": {
+     "lat": 41.977842,
+     "lon": -87.892848
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "C18B",
+    "coordinate": {
+     "lat": 41.978873,
+     "lon": -87.91
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L26",
+    "coordinate": {
+     "lat": 41.978663,
+     "lon": -87.896362
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "L28",
+    "coordinate": {
+     "lat": 41.978542,
+     "lon": -87.89608
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "L11",
+    "coordinate": {
+     "lat": 41.976915,
+     "lon": -87.896559
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "lounge",
+    "name": "LOT Polish Airlines Business Lounge",
+    "coordinate": {
+     "lat": 41.974025,
+     "lon": -87.890152
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "G12",
+    "coordinate": {
+     "lat": 41.973492,
+     "lon": -87.903388
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1836,6 +8413,1823 @@
    "lat": 39.8493,
    "lon": -104.6738
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "B49",
+    "coordinate": {
+     "lat": 39.85887,
+     "lon": -104.670208
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B16",
+    "coordinate": {
+     "lat": 39.858576,
+     "lon": -104.679352
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A39",
+    "coordinate": {
+     "lat": 39.85418,
+     "lon": -104.674475
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B41",
+    "coordinate": {
+     "lat": 39.858875,
+     "lon": -104.672223
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B53",
+    "coordinate": {
+     "lat": 39.858868,
+     "lon": -104.669209
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C35",
+    "coordinate": {
+     "lat": 39.863247,
+     "lon": -104.675065
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C46",
+    "coordinate": {
+     "lat": 39.862883,
+     "lon": -104.671853
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B38",
+    "coordinate": {
+     "lat": 39.858509,
+     "lon": -104.673012
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B47",
+    "coordinate": {
+     "lat": 39.858871,
+     "lon": -104.670551
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B18",
+    "coordinate": {
+     "lat": 39.858572,
+     "lon": -104.678979
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C37",
+    "coordinate": {
+     "lat": 39.863244,
+     "lon": -104.674648
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A29",
+    "coordinate": {
+     "lat": 39.854015,
+     "lon": -104.677123
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B46",
+    "coordinate": {
+     "lat": 39.858505,
+     "lon": -104.670812
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B31",
+    "coordinate": {
+     "lat": 39.858901,
+     "lon": -104.675519
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B39",
+    "coordinate": {
+     "lat": 39.858875,
+     "lon": -104.672562
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A40",
+    "coordinate": {
+     "lat": 39.853633,
+     "lon": -104.673088
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C42",
+    "coordinate": {
+     "lat": 39.862886,
+     "lon": -104.67273
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B54",
+    "coordinate": {
+     "lat": 39.858501,
+     "lon": -104.669216
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B42",
+    "coordinate": {
+     "lat": 39.858507,
+     "lon": -104.672154
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B45",
+    "coordinate": {
+     "lat": 39.858872,
+     "lon": -104.67112
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A48",
+    "coordinate": {
+     "lat": 39.853628,
+     "lon": -104.671157
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B20",
+    "coordinate": {
+     "lat": 39.85857,
+     "lon": -104.678725
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C36",
+    "coordinate": {
+     "lat": 39.862895,
+     "lon": -104.674971
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B27",
+    "coordinate": {
+     "lat": 39.858908,
+     "lon": -104.676615
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B32",
+    "coordinate": {
+     "lat": 39.858548,
+     "lon": -104.675694
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A27A",
+    "coordinate": {
+     "lat": 39.854012,
+     "lon": -104.677487
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A37",
+    "coordinate": {
+     "lat": 39.854144,
+     "lon": -104.674638
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B48",
+    "coordinate": {
+     "lat": 39.858504,
+     "lon": -104.670445
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A34",
+    "coordinate": {
+     "lat": 39.853665,
+     "lon": -104.675742
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A42",
+    "coordinate": {
+     "lat": 39.853633,
+     "lon": -104.672719
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C40",
+    "coordinate": {
+     "lat": 39.862887,
+     "lon": -104.67296
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B56",
+    "coordinate": {
+     "lat": 39.8585,
+     "lon": -104.668882
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A30",
+    "coordinate": {
+     "lat": 39.853673,
+     "lon": -104.676733
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A50",
+    "coordinate": {
+     "lat": 39.853626,
+     "lon": -104.670835
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A41A",
+    "coordinate": {
+     "lat": 39.854101,
+     "lon": -104.672718
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A41B",
+    "coordinate": {
+     "lat": 39.854101,
+     "lon": -104.672718
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C34",
+    "coordinate": {
+     "lat": 39.862896,
+     "lon": -104.675416
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A53",
+    "coordinate": {
+     "lat": 39.853963,
+     "lon": -104.670596
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B25",
+    "coordinate": {
+     "lat": 39.858912,
+     "lon": -104.677079
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B36",
+    "coordinate": {
+     "lat": 39.858544,
+     "lon": -104.674911
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B50",
+    "coordinate": {
+     "lat": 39.858503,
+     "lon": -104.670014
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A36",
+    "coordinate": {
+     "lat": 39.853664,
+     "lon": -104.67543
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A44",
+    "coordinate": {
+     "lat": 39.853632,
+     "lon": -104.672282
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A47",
+    "coordinate": {
+     "lat": 39.854164,
+     "lon": -104.671796
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B19",
+    "coordinate": {
+     "lat": 39.858922,
+     "lon": -104.678496
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B58",
+    "coordinate": {
+     "lat": 39.858498,
+     "lon": -104.668419
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A52",
+    "coordinate": {
+     "lat": 39.853626,
+     "lon": -104.670588
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 39.85856,
+     "lon": -104.677309
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C38",
+    "coordinate": {
+     "lat": 39.862894,
+     "lon": -104.67453
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B23",
+    "coordinate": {
+     "lat": 39.858916,
+     "lon": -104.677615
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C45",
+    "coordinate": {
+     "lat": 39.863225,
+     "lon": -104.672151
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A38",
+    "coordinate": {
+     "lat": 39.853663,
+     "lon": -104.674965
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B29",
+    "coordinate": {
+     "lat": 39.858929,
+     "lon": -104.676274
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C43",
+    "coordinate": {
+     "lat": 39.863227,
+     "lon": -104.672398
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B17",
+    "coordinate": {
+     "lat": 39.858925,
+     "lon": -104.678941
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B60",
+    "coordinate": {
+     "lat": 39.858497,
+     "lon": -104.667985
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B26",
+    "coordinate": {
+     "lat": 39.858556,
+     "lon": -104.676937
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C39",
+    "coordinate": {
+     "lat": 39.863243,
+     "lon": -104.674492
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A49",
+    "coordinate": {
+     "lat": 39.853965,
+     "lon": -104.670943
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C41",
+    "coordinate": {
+     "lat": 39.863229,
+     "lon": -104.672954
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B15",
+    "coordinate": {
+     "lat": 39.858928,
+     "lon": -104.679287
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B28",
+    "coordinate": {
+     "lat": 39.858522,
+     "lon": -104.676277
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A31",
+    "coordinate": {
+     "lat": 39.854003,
+     "lon": -104.676642
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A32",
+    "coordinate": {
+     "lat": 39.853672,
+     "lon": -104.67642
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B35",
+    "coordinate": {
+     "lat": 39.858895,
+     "lon": -104.674706
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B55",
+    "coordinate": {
+     "lat": 39.858867,
+     "lon": -104.66898
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C44",
+    "coordinate": {
+     "lat": 39.862884,
+     "lon": -104.672304
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C47",
+    "coordinate": {
+     "lat": 39.863224,
+     "lon": -104.671724
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B94",
+    "coordinate": {
+     "lat": 39.857744,
+     "lon": -104.665644
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B95",
+    "coordinate": {
+     "lat": 39.857827,
+     "lon": -104.665695
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B82",
+    "coordinate": {
+     "lat": 39.857757,
+     "lon": -104.667367
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A56",
+    "coordinate": {
+     "lat": 39.853626,
+     "lon": -104.669027
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B86",
+    "coordinate": {
+     "lat": 39.857754,
+     "lon": -104.666699
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B84",
+    "coordinate": {
+     "lat": 39.857757,
+     "lon": -104.667007
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B88",
+    "coordinate": {
+     "lat": 39.857753,
+     "lon": -104.666343
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B90",
+    "coordinate": {
+     "lat": 39.857752,
+     "lon": -104.66601
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C33",
+    "coordinate": {
+     "lat": 39.86325,
+     "lon": -104.67552
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C32",
+    "coordinate": {
+     "lat": 39.862896,
+     "lon": -104.675637
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C31",
+    "coordinate": {
+     "lat": 39.863251,
+     "lon": -104.676274
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C48",
+    "coordinate": {
+     "lat": 39.862878,
+     "lon": -104.671098
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C30",
+    "coordinate": {
+     "lat": 39.862922,
+     "lon": -104.67631
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C29",
+    "coordinate": {
+     "lat": 39.863222,
+     "lon": -104.676676
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C24",
+    "coordinate": {
+     "lat": 39.862955,
+     "lon": -104.677716
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C27",
+    "coordinate": {
+     "lat": 39.863225,
+     "lon": -104.677244
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C23",
+    "coordinate": {
+     "lat": 39.863189,
+     "lon": -104.677772
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C25",
+    "coordinate": {
+     "lat": 39.863228,
+     "lon": -104.677721
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C28",
+    "coordinate": {
+     "lat": 39.86295,
+     "lon": -104.676675
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C26",
+    "coordinate": {
+     "lat": 39.862954,
+     "lon": -104.67748
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A77",
+    "coordinate": {
+     "lat": 39.854369,
+     "lon": -104.667923
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A75",
+    "coordinate": {
+     "lat": 39.85437,
+     "lon": -104.668417
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A73",
+    "coordinate": {
+     "lat": 39.85437,
+     "lon": -104.669028
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A71",
+    "coordinate": {
+     "lat": 39.85437,
+     "lon": -104.669427
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club West",
+    "coordinate": {
+     "lat": 39.858728,
+     "lon": -104.675772
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club East",
+    "coordinate": {
+     "lat": 39.85868,
+     "lon": -104.671687
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "B11",
+    "coordinate": {
+     "lat": 39.858933,
+     "lon": -104.679992
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B7",
+    "coordinate": {
+     "lat": 39.858937,
+     "lon": -104.680711
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B8",
+    "coordinate": {
+     "lat": 39.858584,
+     "lon": -104.680713
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B10",
+    "coordinate": {
+     "lat": 39.858582,
+     "lon": -104.680486
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B12",
+    "coordinate": {
+     "lat": 39.858581,
+     "lon": -104.680002
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B9",
+    "coordinate": {
+     "lat": 39.858934,
+     "lon": -104.680254
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A83",
+    "coordinate": {
+     "lat": 39.854371,
+     "lon": -104.666807
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A82",
+    "coordinate": {
+     "lat": 39.854094,
+     "lon": -104.666978
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A84",
+    "coordinate": {
+     "lat": 39.854093,
+     "lon": -104.666773
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C53",
+    "coordinate": {
+     "lat": 39.86323,
+     "lon": -104.669911
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C55",
+    "coordinate": {
+     "lat": 39.863231,
+     "lon": -104.669254
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C57",
+    "coordinate": {
+     "lat": 39.863228,
+     "lon": -104.668733
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C59",
+    "coordinate": {
+     "lat": 39.863226,
+     "lon": -104.668224
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C67",
+    "coordinate": {
+     "lat": 39.863213,
+     "lon": -104.66652
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C65",
+    "coordinate": {
+     "lat": 39.863214,
+     "lon": -104.666795
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C63",
+    "coordinate": {
+     "lat": 39.863216,
+     "lon": -104.667295
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C60",
+    "coordinate": {
+     "lat": 39.862837,
+     "lon": -104.668248
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C54",
+    "coordinate": {
+     "lat": 39.862855,
+     "lon": -104.669987
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C52",
+    "coordinate": {
+     "lat": 39.862857,
+     "lon": -104.670288
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C56",
+    "coordinate": {
+     "lat": 39.862844,
+     "lon": -104.669109
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C58",
+    "coordinate": {
+     "lat": 39.862841,
+     "lon": -104.668765
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C62",
+    "coordinate": {
+     "lat": 39.862836,
+     "lon": -104.668023
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C64",
+    "coordinate": {
+     "lat": 39.862835,
+     "lon": -104.667053
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C66",
+    "coordinate": {
+     "lat": 39.862832,
+     "lon": -104.666721
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C69",
+    "coordinate": {
+     "lat": 39.863184,
+     "lon": -104.66651
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "C71",
+    "coordinate": {
+     "lat": 39.863087,
+     "lon": -104.666423
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "A54",
+    "coordinate": {
+     "lat": 39.853687,
+     "lon": -104.670516
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A14",
+    "coordinate": {
+     "lat": 39.853684,
+     "lon": -104.680954
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A16",
+    "coordinate": {
+     "lat": 39.853683,
+     "lon": -104.680531
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A18",
+    "coordinate": {
+     "lat": 39.853682,
+     "lon": -104.680243
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A20",
+    "coordinate": {
+     "lat": 39.85368,
+     "lon": -104.679477
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A22",
+    "coordinate": {
+     "lat": 39.853679,
+     "lon": -104.679022
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A24",
+    "coordinate": {
+     "lat": 39.853677,
+     "lon": -104.678449
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A15",
+    "coordinate": {
+     "lat": 39.854052,
+     "lon": -104.680809
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A17A",
+    "coordinate": {
+     "lat": 39.854035,
+     "lon": -104.680381
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A17B",
+    "coordinate": {
+     "lat": 39.854034,
+     "lon": -104.680325
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A19",
+    "coordinate": {
+     "lat": 39.854048,
+     "lon": -104.679611
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A21A",
+    "coordinate": {
+     "lat": 39.854018,
+     "lon": -104.679272
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A21B",
+    "coordinate": {
+     "lat": 39.854018,
+     "lon": -104.679217
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A23",
+    "coordinate": {
+     "lat": 39.854014,
+     "lon": -104.678704
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A46",
+    "coordinate": {
+     "lat": 39.85363,
+     "lon": -104.671837
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C49",
+    "coordinate": {
+     "lat": 39.863235,
+     "lon": -104.670797
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C61",
+    "coordinate": {
+     "lat": 39.863242,
+     "lon": -104.667845
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B52",
+    "coordinate": {
+     "lat": 39.858466,
+     "lon": -104.669784
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B21",
+    "coordinate": {
+     "lat": 39.858951,
+     "lon": -104.678179
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B37",
+    "coordinate": {
+     "lat": 39.858893,
+     "lon": -104.67437
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B51",
+    "coordinate": {
+     "lat": 39.8589,
+     "lon": -104.669788
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "C51",
+    "coordinate": {
+     "lat": 39.863232,
+     "lon": -104.670311
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C53",
+    "coordinate": {
+     "lat": 39.863232,
+     "lon": -104.670311
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C50",
+    "coordinate": {
+     "lat": 39.86286,
+     "lon": -104.670745
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "C68",
+    "coordinate": {
+     "lat": 39.862841,
+     "lon": -104.666525
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "C70",
+    "coordinate": {
+     "lat": 39.862912,
+     "lon": -104.666426
+    },
+    "source": "OpenStreetMap",
+    "level": 0
+   },
+   {
+    "kind": "gate",
+    "name": "B44",
+    "coordinate": {
+     "lat": 39.85848,
+     "lon": -104.671696
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B43",
+    "coordinate": {
+     "lat": 39.858916,
+     "lon": -104.67169
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B57",
+    "coordinate": {
+     "lat": 39.859111,
+     "lon": -104.668695
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B59",
+    "coordinate": {
+     "lat": 39.859108,
+     "lon": -104.668368
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B61",
+    "coordinate": {
+     "lat": 39.859105,
+     "lon": -104.668037
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B63",
+    "coordinate": {
+     "lat": 39.85916,
+     "lon": -104.667329
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B62",
+    "coordinate": {
+     "lat": 39.858937,
+     "lon": -104.667262
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B65",
+    "coordinate": {
+     "lat": 39.859157,
+     "lon": -104.66681
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B64",
+    "coordinate": {
+     "lat": 39.858937,
+     "lon": -104.666879
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B67",
+    "coordinate": {
+     "lat": 39.859155,
+     "lon": -104.666389
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B69",
+    "coordinate": {
+     "lat": 39.859152,
+     "lon": -104.665848
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B71",
+    "coordinate": {
+     "lat": 39.859149,
+     "lon": -104.665367
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B70",
+    "coordinate": {
+     "lat": 39.858936,
+     "lon": -104.665792
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B68",
+    "coordinate": {
+     "lat": 39.858936,
+     "lon": -104.666179
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B66",
+    "coordinate": {
+     "lat": 39.858936,
+     "lon": -104.666451
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B80",
+    "coordinate": {
+     "lat": 39.857757,
+     "lon": -104.667565
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B92",
+    "coordinate": {
+     "lat": 39.857736,
+     "lon": -104.66574
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A33",
+    "coordinate": {
+     "lat": 39.854162,
+     "lon": -104.675414
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A35",
+    "coordinate": {
+     "lat": 39.854162,
+     "lon": -104.675276
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A25A",
+    "coordinate": {
+     "lat": 39.854034,
+     "lon": -104.678357
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A25B",
+    "coordinate": {
+     "lat": 39.854034,
+     "lon": -104.678305
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A51",
+    "coordinate": {
+     "lat": 39.853964,
+     "lon": -104.670745
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A45",
+    "coordinate": {
+     "lat": 39.854134,
+     "lon": -104.671952
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A43",
+    "coordinate": {
+     "lat": 39.854148,
+     "lon": -104.6726
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A58",
+    "coordinate": {
+     "lat": 39.853735,
+     "lon": -104.669343
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 39.858516,
+     "lon": -104.678189
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "Centurion Lounge",
+    "coordinate": {
+     "lat": 39.863009,
+     "lon": -104.671506
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club",
+    "coordinate": {
+     "lat": 39.853875,
+     "lon": -104.677913
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "B33",
+    "coordinate": {
+     "lat": 39.858898,
+     "lon": -104.675141
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A80",
+    "coordinate": {
+     "lat": 39.854097,
+     "lon": -104.667282
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A78",
+    "coordinate": {
+     "lat": 39.854132,
+     "lon": -104.667705
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A76",
+    "coordinate": {
+     "lat": 39.854149,
+     "lon": -104.668166
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A79",
+    "coordinate": {
+     "lat": 39.85437,
+     "lon": -104.667306
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A81",
+    "coordinate": {
+     "lat": 39.85437,
+     "lon": -104.666934
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "A26",
+    "coordinate": {
+     "lat": 39.853675,
+     "lon": -104.677692
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   },
+   {
+    "kind": "gate",
+    "name": "A28",
+    "coordinate": {
+     "lat": 39.853674,
+     "lon": -104.677271
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -2005,6 +10399,888 @@
    "lat": 40.7884,
    "lon": -111.9778
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "A22",
+    "coordinate": {
+     "lat": 40.785368,
+     "lon": -111.987305
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A20",
+    "coordinate": {
+     "lat": 40.785312,
+     "lon": -111.988052
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A18",
+    "coordinate": {
+     "lat": 40.78528,
+     "lon": -111.988551
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A16",
+    "coordinate": {
+     "lat": 40.785267,
+     "lon": -111.989119
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A14",
+    "coordinate": {
+     "lat": 40.785239,
+     "lon": -111.989586
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A12",
+    "coordinate": {
+     "lat": 40.785185,
+     "lon": -111.990334
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A10",
+    "coordinate": {
+     "lat": 40.785156,
+     "lon": -111.990806
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A8",
+    "coordinate": {
+     "lat": 40.785132,
+     "lon": -111.991189
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A6",
+    "coordinate": {
+     "lat": 40.785108,
+     "lon": -111.991693
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A4",
+    "coordinate": {
+     "lat": 40.785055,
+     "lon": -111.992084
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A2",
+    "coordinate": {
+     "lat": 40.785212,
+     "lon": -111.9922
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A1",
+    "coordinate": {
+     "lat": 40.785375,
+     "lon": -111.99197
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A3",
+    "coordinate": {
+     "lat": 40.785367,
+     "lon": -111.991704
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A5",
+    "coordinate": {
+     "lat": 40.785401,
+     "lon": -111.991197
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A7",
+    "coordinate": {
+     "lat": 40.785424,
+     "lon": -111.990868
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A9",
+    "coordinate": {
+     "lat": 40.785456,
+     "lon": -111.99036
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A11",
+    "coordinate": {
+     "lat": 40.785491,
+     "lon": -111.989816
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A13",
+    "coordinate": {
+     "lat": 40.78552,
+     "lon": -111.989351
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A15",
+    "coordinate": {
+     "lat": 40.785666,
+     "lon": -111.988333
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A17",
+    "coordinate": {
+     "lat": 40.785693,
+     "lon": -111.987927
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A19",
+    "coordinate": {
+     "lat": 40.785719,
+     "lon": -111.987526
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A21",
+    "coordinate": {
+     "lat": 40.785776,
+     "lon": -111.986661
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A23",
+    "coordinate": {
+     "lat": 40.785799,
+     "lon": -111.986317
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A25",
+    "coordinate": {
+     "lat": 40.785829,
+     "lon": -111.985877
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B1",
+    "coordinate": {
+     "lat": 40.788808,
+     "lon": -111.991427
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B3",
+    "coordinate": {
+     "lat": 40.788808,
+     "lon": -111.991045
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B5",
+    "coordinate": {
+     "lat": 40.788858,
+     "lon": -111.99029
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B7",
+    "coordinate": {
+     "lat": 40.78889,
+     "lon": -111.989785
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B9",
+    "coordinate": {
+     "lat": 40.78894,
+     "lon": -111.989038
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B11",
+    "coordinate": {
+     "lat": 40.788964,
+     "lon": -111.988659
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B13",
+    "coordinate": {
+     "lat": 40.789062,
+     "lon": -111.987809
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B15",
+    "coordinate": {
+     "lat": 40.789088,
+     "lon": -111.987396
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B17",
+    "coordinate": {
+     "lat": 40.789103,
+     "lon": -111.987156
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B19",
+    "coordinate": {
+     "lat": 40.789152,
+     "lon": -111.986397
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B22",
+    "coordinate": {
+     "lat": 40.788821,
+     "lon": -111.986361
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B20",
+    "coordinate": {
+     "lat": 40.788774,
+     "lon": -111.987075
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B18",
+    "coordinate": {
+     "lat": 40.788753,
+     "lon": -111.987411
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B16",
+    "coordinate": {
+     "lat": 40.788732,
+     "lon": -111.987742
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B14",
+    "coordinate": {
+     "lat": 40.788707,
+     "lon": -111.988504
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B12",
+    "coordinate": {
+     "lat": 40.788675,
+     "lon": -111.989005
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B10",
+    "coordinate": {
+     "lat": 40.788632,
+     "lon": -111.989638
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B8",
+    "coordinate": {
+     "lat": 40.788592,
+     "lon": -111.99027
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B6",
+    "coordinate": {
+     "lat": 40.788545,
+     "lon": -111.990984
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B4",
+    "coordinate": {
+     "lat": 40.788501,
+     "lon": -111.991414
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B2",
+    "coordinate": {
+     "lat": 40.788527,
+     "lon": -111.991604
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A24",
+    "coordinate": {
+     "lat": 40.785401,
+     "lon": -111.986802
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A35",
+    "coordinate": {
+     "lat": 40.786104,
+     "lon": -111.981687
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A33",
+    "coordinate": {
+     "lat": 40.786018,
+     "lon": -111.982354
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A31",
+    "coordinate": {
+     "lat": 40.785978,
+     "lon": -111.982975
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A29",
+    "coordinate": {
+     "lat": 40.785946,
+     "lon": -111.983475
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A27",
+    "coordinate": {
+     "lat": 40.785909,
+     "lon": -111.984069
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A32",
+    "coordinate": {
+     "lat": 40.785712,
+     "lon": -111.981878
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A30",
+    "coordinate": {
+     "lat": 40.785673,
+     "lon": -111.982466
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A28",
+    "coordinate": {
+     "lat": 40.785632,
+     "lon": -111.983084
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A26",
+    "coordinate": {
+     "lat": 40.785601,
+     "lon": -111.98356
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A34",
+    "coordinate": {
+     "lat": 40.785808,
+     "lon": -111.981289
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A36",
+    "coordinate": {
+     "lat": 40.78584,
+     "lon": -111.980805
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A39",
+    "coordinate": {
+     "lat": 40.786113,
+     "lon": -111.98075
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A37",
+    "coordinate": {
+     "lat": 40.786085,
+     "lon": -111.981182
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A47",
+    "coordinate": {
+     "lat": 40.786273,
+     "lon": -111.978934
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A45",
+    "coordinate": {
+     "lat": 40.786252,
+     "lon": -111.97925
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A44",
+    "coordinate": {
+     "lat": 40.785927,
+     "lon": -111.979016
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A42",
+    "coordinate": {
+     "lat": 40.785907,
+     "lon": -111.979332
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A43",
+    "coordinate": {
+     "lat": 40.786182,
+     "lon": -111.979698
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A40",
+    "coordinate": {
+     "lat": 40.785906,
+     "lon": -111.979759
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A41",
+    "coordinate": {
+     "lat": 40.786152,
+     "lon": -111.98016
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A38",
+    "coordinate": {
+     "lat": 40.785885,
+     "lon": -111.98008
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B32",
+    "coordinate": {
+     "lat": 40.789005,
+     "lon": -111.983556
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B30",
+    "coordinate": {
+     "lat": 40.788984,
+     "lon": -111.983895
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B28",
+    "coordinate": {
+     "lat": 40.788943,
+     "lon": -111.984563
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B26",
+    "coordinate": {
+     "lat": 40.788927,
+     "lon": -111.984814
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B24",
+    "coordinate": {
+     "lat": 40.788839,
+     "lon": -111.986091
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "A49",
+    "coordinate": {
+     "lat": 40.786127,
+     "lon": -111.978882
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B27",
+    "coordinate": {
+     "lat": 40.789321,
+     "lon": -111.983845
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B25",
+    "coordinate": {
+     "lat": 40.789275,
+     "lon": -111.984515
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B29",
+    "coordinate": {
+     "lat": 40.789337,
+     "lon": -111.983595
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B34",
+    "coordinate": {
+     "lat": 40.789032,
+     "lon": -111.983137
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B36",
+    "coordinate": {
+     "lat": 40.789115,
+     "lon": -111.982314
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B38",
+    "coordinate": {
+     "lat": 40.789138,
+     "lon": -111.981948
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B33",
+    "coordinate": {
+     "lat": 40.789402,
+     "lon": -111.981958
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B31",
+    "coordinate": {
+     "lat": 40.789362,
+     "lon": -111.982584
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B23",
+    "coordinate": {
+     "lat": 40.789254,
+     "lon": -111.984853
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B21",
+    "coordinate": {
+     "lat": 40.789168,
+     "lon": -111.986153
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B37",
+    "coordinate": {
+     "lat": 40.78948,
+     "lon": -111.980779
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B35",
+    "coordinate": {
+     "lat": 40.789446,
+     "lon": -111.981302
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B42",
+    "coordinate": {
+     "lat": 40.789213,
+     "lon": -111.980755
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "gate",
+    "name": "B40",
+    "coordinate": {
+     "lat": 40.789184,
+     "lon": -111.981223
+    },
+    "source": "OpenStreetMap",
+    "level": 1
+   },
+   {
+    "kind": "lounge",
+    "name": "Delta Sky Club",
+    "coordinate": {
+     "lat": 40.785785,
+     "lon": -111.984697
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -2361,6 +11637,1513 @@
    "lat": 33.9425,
    "lon": -118.4081
   },
+  "features": [
+   {
+    "kind": "gate",
+    "name": "48A",
+    "coordinate": {
+     "lat": 33.93979,
+     "lon": -118.406386
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "48C",
+    "coordinate": {
+     "lat": 33.939907,
+     "lon": -118.406832
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "21B",
+    "coordinate": {
+     "lat": 33.9459,
+     "lon": -118.403715
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "22",
+    "coordinate": {
+     "lat": 33.946319,
+     "lon": -118.404345
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "28",
+    "coordinate": {
+     "lat": 33.946934,
+     "lon": -118.40417
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "25A",
+    "coordinate": {
+     "lat": 33.946962,
+     "lon": -118.403892
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "25B",
+    "coordinate": {
+     "lat": 33.946881,
+     "lon": -118.403859
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "23B",
+    "coordinate": {
+     "lat": 33.946755,
+     "lon": -118.40384
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "23A",
+    "coordinate": {
+     "lat": 33.946455,
+     "lon": -118.403796
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "26A",
+    "coordinate": {
+     "lat": 33.946921,
+     "lon": -118.404302
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "26B",
+    "coordinate": {
+     "lat": 33.946909,
+     "lon": -118.404421
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "24",
+    "coordinate": {
+     "lat": 33.946692,
+     "lon": -118.404399
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "20",
+    "coordinate": {
+     "lat": 33.945984,
+     "lon": -118.404297
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "41",
+    "coordinate": {
+     "lat": 33.941821,
+     "lon": -118.407243
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "46B",
+    "coordinate": {
+     "lat": 33.940155,
+     "lon": -118.40639
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "42A",
+    "coordinate": {
+     "lat": 33.941163,
+     "lon": -118.4066
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "40",
+    "coordinate": {
+     "lat": 33.941679,
+     "lon": -118.406695
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "63B",
+    "coordinate": {
+     "lat": 33.94162,
+     "lon": -118.402409
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "65B",
+    "coordinate": {
+     "lat": 33.940921,
+     "lon": -118.402214
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "67",
+    "coordinate": {
+     "lat": 33.94064,
+     "lon": -118.402283
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "69A",
+    "coordinate": {
+     "lat": 33.940314,
+     "lon": -118.402243
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "69B",
+    "coordinate": {
+     "lat": 33.94019,
+     "lon": -118.402092
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "68B",
+    "coordinate": {
+     "lat": 33.940249,
+     "lon": -118.401735
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "68A",
+    "coordinate": {
+     "lat": 33.940357,
+     "lon": -118.401548
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "66",
+    "coordinate": {
+     "lat": 33.940777,
+     "lon": -118.401604
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "64A",
+    "coordinate": {
+     "lat": 33.941284,
+     "lon": -118.401716
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "60",
+    "coordinate": {
+     "lat": 33.942139,
+     "lon": -118.401988
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "62",
+    "coordinate": {
+     "lat": 33.941825,
+     "lon": -118.401942
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "86",
+    "coordinate": {
+     "lat": 33.940956,
+     "lon": -118.397238
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "85",
+    "coordinate": {
+     "lat": 33.941214,
+     "lon": -118.397358
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "84",
+    "coordinate": {
+     "lat": 33.941546,
+     "lon": -118.397406
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "83",
+    "coordinate": {
+     "lat": 33.941871,
+     "lon": -118.397453
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "82",
+    "coordinate": {
+     "lat": 33.942178,
+     "lon": -118.397498
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "80",
+    "coordinate": {
+     "lat": 33.94302,
+     "lon": -118.397735
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "81",
+    "coordinate": {
+     "lat": 33.942811,
+     "lon": -118.397683
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "70A",
+    "coordinate": {
+     "lat": 33.942403,
+     "lon": -118.399542
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "70B",
+    "coordinate": {
+     "lat": 33.942016,
+     "lon": -118.399481
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "72B",
+    "coordinate": {
+     "lat": 33.941517,
+     "lon": -118.3994
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "74",
+    "coordinate": {
+     "lat": 33.941012,
+     "lon": -118.399343
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "76A",
+    "coordinate": {
+     "lat": 33.940639,
+     "lon": -118.399445
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "76B",
+    "coordinate": {
+     "lat": 33.940539,
+     "lon": -118.399369
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "77",
+    "coordinate": {
+     "lat": 33.940711,
+     "lon": -118.3997
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "75B",
+    "coordinate": {
+     "lat": 33.94093,
+     "lon": -118.399822
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "75A",
+    "coordinate": {
+     "lat": 33.941298,
+     "lon": -118.399971
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "73",
+    "coordinate": {
+     "lat": 33.94174,
+     "lon": -118.399908
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "71B",
+    "coordinate": {
+     "lat": 33.942356,
+     "lon": -118.399992
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "71A",
+    "coordinate": {
+     "lat": 33.942566,
+     "lon": -118.400211
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "52F",
+    "coordinate": {
+     "lat": 33.941763,
+     "lon": -118.393942
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52E",
+    "coordinate": {
+     "lat": 33.941889,
+     "lon": -118.39396
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52D",
+    "coordinate": {
+     "lat": 33.942113,
+     "lon": -118.393937
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52C",
+    "coordinate": {
+     "lat": 33.942159,
+     "lon": -118.393966
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52B",
+    "coordinate": {
+     "lat": 33.942327,
+     "lon": -118.393985
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "131",
+    "coordinate": {
+     "lat": 33.944469,
+     "lon": -118.41019
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "133",
+    "coordinate": {
+     "lat": 33.945171,
+     "lon": -118.410295
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "134",
+    "coordinate": {
+     "lat": 33.945535,
+     "lon": -118.411183
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "132",
+    "coordinate": {
+     "lat": 33.944862,
+     "lon": -118.411147
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "130",
+    "coordinate": {
+     "lat": 33.944378,
+     "lon": -118.411017
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "148",
+    "coordinate": {
+     "lat": 33.94293,
+     "lon": -118.41085
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "150",
+    "coordinate": {
+     "lat": 33.942138,
+     "lon": -118.41059
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "151",
+    "coordinate": {
+     "lat": 33.941946,
+     "lon": -118.410085
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "152",
+    "coordinate": {
+     "lat": 33.941449,
+     "lon": -118.410456
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "155",
+    "coordinate": {
+     "lat": 33.940598,
+     "lon": -118.409825
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "154",
+    "coordinate": {
+     "lat": 33.940622,
+     "lon": -118.410368
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "157",
+    "coordinate": {
+     "lat": 33.939907,
+     "lon": -118.409731
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "156",
+    "coordinate": {
+     "lat": 33.939873,
+     "lon": -118.410295
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "159",
+    "coordinate": {
+     "lat": 33.939364,
+     "lon": -118.40978
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "52G",
+    "coordinate": {
+     "lat": 33.941534,
+     "lon": -118.393946
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52A",
+    "coordinate": {
+     "lat": 33.94238,
+     "lon": -118.393985
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "137",
+    "coordinate": {
+     "lat": 33.94636,
+     "lon": -118.410182
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "408",
+    "coordinate": {
+     "lat": 33.944375,
+     "lon": -118.434795
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "21A",
+    "coordinate": {
+     "lat": 33.945668,
+     "lon": -118.403586
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "52I",
+    "coordinate": {
+     "lat": 33.941456,
+     "lon": -118.394158
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "52H",
+    "coordinate": {
+     "lat": 33.941493,
+     "lon": -118.39398
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "United Club",
+    "coordinate": {
+     "lat": 33.942841,
+     "lon": -118.40013
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "407",
+    "coordinate": {
+     "lat": 33.944541,
+     "lon": -118.432279
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "406",
+    "coordinate": {
+     "lat": 33.944319,
+     "lon": -118.434151
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "KAL Lounge",
+    "coordinate": {
+     "lat": 33.94279,
+     "lon": -118.410339
+    },
+    "source": "OpenStreetMap",
+    "level": 5
+   },
+   {
+    "kind": "gate",
+    "name": "12A",
+    "coordinate": {
+     "lat": 33.946198,
+     "lon": -118.401313
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "27",
+    "coordinate": {
+     "lat": 33.946952,
+     "lon": -118.403988
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "13",
+    "coordinate": {
+     "lat": 33.947076,
+     "lon": -118.400944
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "15",
+    "coordinate": {
+     "lat": 33.947409,
+     "lon": -118.400994
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "17A",
+    "coordinate": {
+     "lat": 33.947609,
+     "lon": -118.401048
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "17B",
+    "coordinate": {
+     "lat": 33.94759,
+     "lon": -118.401228
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "11B",
+    "coordinate": {
+     "lat": 33.946627,
+     "lon": -118.400966
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "11A",
+    "coordinate": {
+     "lat": 33.94638,
+     "lon": -118.400927
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "9",
+    "coordinate": {
+     "lat": 33.945957,
+     "lon": -118.399881
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "18B",
+    "coordinate": {
+     "lat": 33.947573,
+     "lon": -118.401398
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "18A",
+    "coordinate": {
+     "lat": 33.947556,
+     "lon": -118.401563
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "16",
+    "coordinate": {
+     "lat": 33.947365,
+     "lon": -118.401578
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "14",
+    "coordinate": {
+     "lat": 33.94702,
+     "lon": -118.401527
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "12B",
+    "coordinate": {
+     "lat": 33.946591,
+     "lon": -118.401375
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "65A",
+    "coordinate": {
+     "lat": 33.941315,
+     "lon": -118.402273
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "63A",
+    "coordinate": {
+     "lat": 33.942009,
+     "lon": -118.402465
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "72A",
+    "coordinate": {
+     "lat": 33.941716,
+     "lon": -118.399468
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "141",
+    "coordinate": {
+     "lat": 33.946427,
+     "lon": -118.410328
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "139",
+    "coordinate": {
+     "lat": 33.946372,
+     "lon": -118.410262
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "135",
+    "coordinate": {
+     "lat": 33.946183,
+     "lon": -118.410177
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "207",
+    "coordinate": {
+     "lat": 33.944761,
+     "lon": -118.414984
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "209A",
+    "coordinate": {
+     "lat": 33.945253,
+     "lon": -118.415065
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "205",
+    "coordinate": {
+     "lat": 33.944103,
+     "lon": -118.414898
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "203",
+    "coordinate": {
+     "lat": 33.943415,
+     "lon": -118.414853
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "gate",
+    "name": "201B",
+    "coordinate": {
+     "lat": 33.943153,
+     "lon": -118.414833
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "201A",
+    "coordinate": {
+     "lat": 33.942755,
+     "lon": -118.414606
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "209B",
+    "coordinate": {
+     "lat": 33.945444,
+     "lon": -118.41509
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "221",
+    "coordinate": {
+     "lat": 33.941571,
+     "lon": -118.414526
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "225",
+    "coordinate": {
+     "lat": 33.941324,
+     "lon": -118.414628
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "202",
+    "coordinate": {
+     "lat": 33.943169,
+     "lon": -118.415339
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "204",
+    "coordinate": {
+     "lat": 33.943827,
+     "lon": -118.415435
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "206",
+    "coordinate": {
+     "lat": 33.944481,
+     "lon": -118.415534
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "208",
+    "coordinate": {
+     "lat": 33.945022,
+     "lon": -118.415614
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "210A",
+    "coordinate": {
+     "lat": 33.94572,
+     "lon": -118.415643
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "210B",
+    "coordinate": {
+     "lat": 33.945749,
+     "lon": -118.415647
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "37B",
+    "coordinate": {
+     "lat": 33.94673,
+     "lon": -118.407029
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "37A",
+    "coordinate": {
+     "lat": 33.946716,
+     "lon": -118.406873
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "35",
+    "coordinate": {
+     "lat": 33.946481,
+     "lon": -118.406839
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "34A",
+    "coordinate": {
+     "lat": 33.946652,
+     "lon": -118.407786
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "34B",
+    "coordinate": {
+     "lat": 33.946606,
+     "lon": -118.407932
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "33",
+    "coordinate": {
+     "lat": 33.946213,
+     "lon": -118.406992
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "31A",
+    "coordinate": {
+     "lat": 33.9457,
+     "lon": -118.406918
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "31B",
+    "coordinate": {
+     "lat": 33.945641,
+     "lon": -118.406866
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "36",
+    "coordinate": {
+     "lat": 33.946676,
+     "lon": -118.407567
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "38",
+    "coordinate": {
+     "lat": 33.946707,
+     "lon": -118.407262
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "32B",
+    "coordinate": {
+     "lat": 33.946366,
+     "lon": -118.4079
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "32A",
+    "coordinate": {
+     "lat": 33.946266,
+     "lon": -118.407757
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "409",
+    "coordinate": {
+     "lat": 33.944467,
+     "lon": -118.432814
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "418",
+    "coordinate": {
+     "lat": 33.945295,
+     "lon": -118.429875
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "416",
+    "coordinate": {
+     "lat": 33.944645,
+     "lon": -118.429746
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "414",
+    "coordinate": {
+     "lat": 33.944013,
+     "lon": -118.429628
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "412",
+    "coordinate": {
+     "lat": 33.943417,
+     "lon": -118.429574
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "410",
+    "coordinate": {
+     "lat": 33.942803,
+     "lon": -118.429435
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "402",
+    "coordinate": {
+     "lat": 33.942455,
+     "lon": -118.432954
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "64B",
+    "coordinate": {
+     "lat": 33.940965,
+     "lon": -118.401749
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "64C",
+    "coordinate": {
+     "lat": 33.940839,
+     "lon": -118.401754
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "61",
+    "coordinate": {
+     "lat": 33.94244,
+     "lon": -118.40256
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "lounge",
+    "name": "oneWorld Alliance Lounge",
+    "coordinate": {
+     "lat": 33.94298,
+     "lon": -118.409851
+    },
+    "source": "OpenStreetMap",
+    "level": 5
+   },
+   {
+    "kind": "lounge",
+    "name": "Star Alliance Lounge",
+    "coordinate": {
+     "lat": 33.942962,
+     "lon": -118.409842
+    },
+    "source": "OpenStreetMap",
+    "level": 6
+   },
+   {
+    "kind": "lounge",
+    "name": "Virgin Atlantic Clubhouse",
+    "coordinate": {
+     "lat": 33.94287,
+     "lon": -118.409834
+    },
+    "source": "OpenStreetMap",
+    "level": 6
+   },
+   {
+    "kind": "lounge",
+    "name": "AA Admiral's Lounge",
+    "coordinate": {
+     "lat": 33.941677,
+     "lon": -118.410131
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "lounge",
+    "name": "Emirates Lounge",
+    "coordinate": {
+     "lat": 33.942914,
+     "lon": -118.409835
+    },
+    "source": "OpenStreetMap",
+    "level": 6
+   },
+   {
+    "kind": "gate",
+    "name": "153",
+    "coordinate": {
+     "lat": 33.941213,
+     "lon": -118.409902
+    },
+    "source": "OpenStreetMap",
+    "level": 4
+   },
+   {
+    "kind": "lounge",
+    "name": "Quantas First Lounge",
+    "coordinate": {
+     "lat": 33.94373,
+     "lon": -118.40993
+    },
+    "source": "OpenStreetMap",
+    "level": 5
+   },
+   {
+    "kind": "gate",
+    "name": "227",
+    "coordinate": {
+     "lat": 33.940279,
+     "lon": -118.414122
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "229",
+    "coordinate": {
+     "lat": 33.939946,
+     "lon": -118.414078
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "231",
+    "coordinate": {
+     "lat": 33.939598,
+     "lon": -118.413996
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "233",
+    "coordinate": {
+     "lat": 33.939261,
+     "lon": -118.413996
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "235",
+    "coordinate": {
+     "lat": 33.9389,
+     "lon": -118.413907
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "230",
+    "coordinate": {
+     "lat": 33.939564,
+     "lon": -118.414301
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "232",
+    "coordinate": {
+     "lat": 33.93922,
+     "lon": -118.414248
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "49B",
+    "coordinate": {
+     "lat": 33.939971,
+     "lon": -118.407017
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "46C",
+    "coordinate": {
+     "lat": 33.939807,
+     "lon": -118.406338
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "48B",
+    "coordinate": {
+     "lat": 33.939819,
+     "lon": -118.406584
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "49A",
+    "coordinate": {
+     "lat": 33.94001,
+     "lon": -118.407047
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "lounge",
+    "name": "United Polaris Lounge",
+    "coordinate": {
+     "lat": 33.941353,
+     "lon": -118.399869
+    },
+    "source": "OpenStreetMap"
+   },
+   {
+    "kind": "gate",
+    "name": "30A",
+    "coordinate": {
+     "lat": 33.945631,
+     "lon": -118.407493
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "gate",
+    "name": "30B",
+    "coordinate": {
+     "lat": 33.945837,
+     "lon": -118.407524
+    },
+    "source": "OpenStreetMap",
+    "level": 3
+   },
+   {
+    "kind": "lounge",
+    "name": "Centurion Lounge",
+    "coordinate": {
+     "lat": 33.942865,
+     "lon": -118.409276
+    },
+    "source": "OpenStreetMap",
+    "level": 2
+   }
+  ],
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  }

@@ -294,3 +294,19 @@ final class IndoorMatcherTests: XCTestCase {
         XCTAssertGreaterThanOrEqual(IndoorMatcher.nameScore("The Centurion Lounge (temporary)", "Centurion Lounge"), 0.6)
     }
 }
+
+final class BundledPlacementTests: XCTestCase {
+    func testBundledOSMPlacesMostGateAreasAndKeyLounges() throws {
+        let data = try LoungeData.bundled()
+        for (code, a) in data.airports {
+            let gateNodes = a.nodes.filter { $0.gates != nil }
+            let placed = gateNodes.filter { $0.coordinate != nil }.count
+            XCTAssertGreaterThanOrEqual(Double(placed), Double(gateNodes.count) * 0.6, "\(code): too few gate areas placed")
+        }
+        let sfo = try XCTUnwrap(data.airports["SFO"])
+        let cent = try XCTUnwrap(sfo.nodes.first { $0.id == "sfo_l_centurion" }?.coordinate)
+        // OSM puts the (temporary) Centurion in Terminal 2 by the D gates.
+        XCTAssertEqual(cent.lat, 37.6174, accuracy: 0.001)
+        XCTAssertEqual(cent.lon, -122.3828, accuracy: 0.001)
+    }
+}
