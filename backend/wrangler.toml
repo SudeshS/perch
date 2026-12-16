@@ -1,0 +1,17 @@
+name = "perch-import"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# The domain whose mail Cloudflare Email Routing sends to this Worker (catch-all rule).
+IMPORT_DOMAIN = "import.example.com"
+ALLOW_REGISTRATION = "true"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "perch"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Optional secret for the Claude fallback parser:
+#   npx wrangler secret put ANTHROPIC_API_KEY
