@@ -1,6 +1,6 @@
 /**
  * Decides whether a booking is the user's own. Airline emails write names many ways:
- * "SUDESH K DOE", "DOE/SUDESHK", "Doe/Sudesh Kumar Mr", "Mr. Sudesh Doe".
+ * "JORDAN A RIVERA", "RIVERA/JORDANA", "Rivera/Jordan Alex Mr", "Mr. Jordan Rivera".
  * A match needs the user's last name plus their first name (or a run-together first+middle).
  */
 const TITLES = new Set(["MR", "MRS", "MS", "MISS", "MSTR", "DR", "PROF", "MX"]);

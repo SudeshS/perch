@@ -5,7 +5,7 @@ public struct PlannerSettings: Codable, Hashable, Sendable {
     public var bufferMinutes: Int = 5
     /// Centurion is pinned first only when it gives at least this many minutes.
     public var minimumPreferredMinutes: Int = 20
-    /// Networks pinned to the top, in order, when usable. Sudesh prefers Centurion.
+    /// Networks pinned to the top, in order, when usable. The default pins Centurion first.
     public var preferredNetworks: [String] = ["centurion"]
     /// Used when the flight has no boarding time: departure minus this.
     public var boardingLeadMinutes: Int = 40
