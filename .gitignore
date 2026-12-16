@@ -9,3 +9,6 @@ node_modules/
 *.env
 .env*
 .perch-bundle*
+# Secrets: Mapbox token lives here, never in git (the repo is public)
+ios/Config/Secrets.xcconfig
+ios/Perch/Info.plist

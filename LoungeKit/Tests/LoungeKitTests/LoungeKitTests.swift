@@ -217,3 +217,45 @@ final class LoungeKitTests: XCTestCase {
         XCTAssertNotNil(HoursMath.firstSlot(in: iv, from: from, to: from.addingTimeInterval(3600)))
     }
 }
+
+final class RouteTrackerTests: XCTestCase {
+    func node(_ id: String, _ lat: Double?, _ lon: Double?) -> AirportNode {
+        AirportNode(id: id, name: id, kind: .hall, terminal: "1", gates: nil,
+                    coordinate: lat.map { Coordinate(lat: $0, lon: lon!) }, level: nil)
+    }
+
+    func testSnapsToRouteAndCountsDown() throws {
+        // Two 111 m legs going north then east.
+        let a = node("a", 37.6000, -122.3800), b = node("b", 37.6010, -122.3800), c = node("c", 37.6010, -122.3787)
+        let route = Route(steps: [RouteStep(from: a, to: b, minutes: 2, kind: .walk, note: nil),
+                                  RouteStep(from: b, to: c, minutes: 2, kind: .walk, note: nil)])
+        let t = try XCTUnwrap(RouteTracker(route: route))
+        let start = t.progress(at: Coordinate(lat: 37.6000, lon: -122.3800))
+        XCTAssertEqual(start.metersDone, 0, accuracy: 1)
+        XCTAssertEqual(t.minutesLeft(start), 4, accuracy: 0.05)
+        // A fix 10 m west of the first leg's midpoint snaps onto it.
+        let mid = t.progress(at: Coordinate(lat: 37.6005, lon: -122.38011))
+        XCTAssertEqual(mid.stepIndex, 0)
+        XCTAssertEqual(mid.offRouteMeters, 10, accuracy: 2)
+        XCTAssertEqual(mid.fraction, 0.25, accuracy: 0.03)
+        XCTAssertFalse(mid.isOffRoute)
+        let second = t.progress(at: Coordinate(lat: 37.6010, lon: -122.3793))
+        XCTAssertEqual(second.stepIndex, 1)
+        XCTAssertTrue(t.progress(at: Coordinate(lat: 37.6030, lon: -122.3800)).isOffRoute)
+        // Dead reckoning: 150 m along is 39 m into the second leg.
+        let walked = t.progress(alongMeters: 150)
+        XCTAssertEqual(walked.stepIndex, 1)
+        XCTAssertEqual(walked.snapped.lat, 37.6010, accuracy: 0.00001)
+        XCTAssertEqual(t.progress(alongMeters: 9999).fraction, 1)
+    }
+
+    func testNoTrackerWithoutEndCoordinates() {
+        let a = node("a", 37.6, -122.38), b = node("b", nil, nil)
+        XCTAssertNil(RouteTracker(route: Route(steps: [RouteStep(from: a, to: b, minutes: 2, kind: .walk, note: nil)])))
+    }
+
+    func testEveryAirportHasACenter() throws {
+        let data = try LoungeData.bundled()
+        for a in data.airports.values { XCTAssertNotNil(a.center, a.code) }
+    }
+}

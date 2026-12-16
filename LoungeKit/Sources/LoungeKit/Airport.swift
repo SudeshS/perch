@@ -38,6 +38,10 @@ public struct AirportNode: Codable, Identifiable, Hashable, Sendable {
     public var kind: NodeKind
     public var terminal: String
     public var gates: [GateRange]?
+    /// Where the node is on the map. Optional: only set once checked against a real map.
+    public var coordinate: Coordinate?
+    /// Floor number as Apple's CLFloor counts it (0 = ground), when known.
+    public var level: Int?
 }
 
 public enum EdgeKind: String, Codable, Sendable {
@@ -65,6 +69,8 @@ public struct Airport: Codable, Identifiable, Hashable, Sendable {
     public var edges: [AirportEdge]
     public var walkingConfidence: Confidence
     public var notes: String?
+    /// Roughly the middle of the terminals, used to point the map before node pins exist.
+    public var center: Coordinate?
 
     public var id: String { code }
 

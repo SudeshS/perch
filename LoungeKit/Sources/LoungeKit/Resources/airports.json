@@ -403,6 +403,10 @@
     "note": "Between gates G6 and G9"
    }
   ],
+  "center": {
+   "lat": 37.6155,
+   "lon": -122.39
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -734,6 +738,10 @@
     "note": "Concourse C, level 3, across from gate 42"
    }
   ],
+  "center": {
+   "lat": 40.6413,
+   "lon": -73.7781
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -913,6 +921,10 @@
     "note": "On the Sky Way, to the left as you leave security"
    }
   ],
+  "center": {
+   "lat": 40.774,
+   "lon": -73.872
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1155,6 +1167,10 @@
     "note": "Near gate C123"
    }
   ],
+  "center": {
+   "lat": 40.6895,
+   "lon": -74.1745
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1525,6 +1541,10 @@
     "note": "Before gate L1"
    }
   ],
+  "center": {
+   "lat": 41.9786,
+   "lon": -87.9048
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1812,6 +1832,10 @@
     "note": "Mezzanine near gate C32"
    }
   ],
+  "center": {
+   "lat": 39.8493,
+   "lon": -104.6738
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -1977,6 +2001,10 @@
     "note": "Near gate A33"
    }
   ],
+  "center": {
+   "lat": 40.7884,
+   "lon": -111.9778
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  },
@@ -2329,6 +2357,10 @@
     "kind": "walk"
    }
   ],
+  "center": {
+   "lat": 33.9425,
+   "lon": -118.4081
+  },
   "walkingConfidence": "low",
   "notes": "Walking times are hand estimates from public terminal maps; not yet timed on real trips."
  }

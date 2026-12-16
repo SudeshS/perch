@@ -19,6 +19,14 @@ enum Fmt {
         return f.string(from: date)
     }
 
+    /// "in 40m", "in 1h 5m", or "now".
+    static func relative(_ date: Date, from now: Date = .now) -> String {
+        let m = Int((date.timeIntervalSince(now) / 60).rounded(.down))
+        if m <= 0 { return "now" }
+        if m < 60 { return "in \(m)m" }
+        return m % 60 == 0 ? "in \(m / 60)h" : "in \(m / 60)h \(m % 60)m"
+    }
+
     static func minutes(_ m: Int) -> String {
         if m < 60 { return "\(m) min" }
         let h = m / 60, r = m % 60

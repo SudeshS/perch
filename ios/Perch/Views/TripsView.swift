@@ -20,7 +20,7 @@ struct TripsView: View {
             }
             Section("Upcoming") {
                 ForEach(upcoming) { f in
-                    NavigationLink { AirportView(flight: f) } label: { FlightRow(flight: f, connecting: flights.inbound(to: f) != nil) }
+                    NavigationLink { WayfinderView(flight: f) } label: { FlightRow(flight: f, connecting: flights.inbound(to: f) != nil) }
                 }
                 .onDelete { delete(upcoming, $0) }
             }

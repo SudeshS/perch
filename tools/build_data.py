@@ -157,8 +157,18 @@ rule("plaza_premium_platinum", "plaza_premium", ["amex_platinum", "amex_business
 # ---------------------------------------------------------------- airports and lounges
 AIRPORTS, LOUNGES = [], []
 
+# Rough terminal-area centers (airport reference points), used to aim the map. Node pins come later,
+# checked against the Mapbox indoor map, so nodes carry no coordinates yet.
+CENTERS = {
+    "SFO": (37.6155, -122.3900), "ORD": (41.9786, -87.9048), "EWR": (40.6895, -74.1745),
+    "JFK": (40.6413, -73.7781), "LGA": (40.7740, -73.8720), "SLC": (40.7884, -111.9778),
+    "DEN": (39.8493, -104.6738), "LAX": (33.9425, -118.4081),
+}
+
 def airport(code, name, tz, nodes, edges, notes=None):
+    lat, lon = CENTERS[code]
     AIRPORTS.append({"code": code, "name": name, "timeZone": tz, "nodes": nodes, "edges": edges,
+                     "center": {"lat": lat, "lon": lon},
                      "walkingConfidence": "low", "notes": notes or
                      "Walking times are hand estimates from public terminal maps; not yet timed on real trips."})
 

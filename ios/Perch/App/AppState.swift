@@ -5,7 +5,13 @@ import LoungeKit
 @MainActor
 @Observable
 final class AppState {
-    var data: LoungeData
+    /// Bundled or downloaded data, before hand-placed map pins are applied.
+    private var baseData: LoungeData
+    /// What the app uses: `baseData` with map pins applied.
+    private(set) var data: LoungeData
+    var pins: PinStore {
+        didSet { pins.save(); rebuild() }
+    }
     var profile: UserProfile {
         didSet { profile.save() }
     }
@@ -13,9 +19,19 @@ final class AppState {
 
     init() {
         // The bundled data ships with the app, so this only fails if the build is broken.
-        data = (try? LoungeData.bundled()) ?? LoungeData(dataVersion: "missing", airports: [], lounges: [], rules: [], programs: [], carriers: [])
+        var base = (try? LoungeData.bundled()) ?? LoungeData(dataVersion: "missing", airports: [], lounges: [], rules: [], programs: [], carriers: [])
+        if let cached = DataPackCache.load() { base = cached }
+        baseData = base
+        data = base
         profile = UserProfile.load()
-        if let cached = DataPackCache.load() { data = cached }
+        pins = PinStore.load()
+        rebuild()
+    }
+
+    private func rebuild() {
+        var d = baseData
+        pins.apply(to: &d)
+        data = d
     }
 
     var planner: Planner {
@@ -27,8 +43,8 @@ final class AppState {
         guard let client = BackendClient(profile: profile) else { return }
         do {
             if let pack = try await client.fetchDataPack(currentVersion: data.dataVersion) {
-                let fresh = try LoungeData.from(pack: pack)
-                data = fresh
+                baseData = try LoungeData.from(pack: pack)
+                rebuild()
                 DataPackCache.save(pack)
             }
         } catch {

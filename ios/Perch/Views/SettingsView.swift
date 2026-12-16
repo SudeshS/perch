@@ -28,6 +28,13 @@ struct SettingsView: View {
             Section("Flights from email") {
                 NavigationLink("Set up Gmail forwarding") { EmailSetupView() }
             }
+            Section {
+                LabeledContent("Pins placed", value: "\(state.pins.pins.count)")
+                ShareLink("Share pins", item: state.pins.exportJSON)
+                LabeledContent("Map", value: MapProvider.current == .mapbox ? "Mapbox indoor" : "Apple Maps (no Mapbox token)")
+            } header: { Text("Map pins") } footer: {
+                Text("Pins you place on the airport map (Map → ••• → Place map pins) make the route line and live progress work. Share them to add them to Perch's built-in data.")
+            }
             Section("About the data") {
                 LabeledContent("Data version", value: state.data.dataVersion)
                 LabeledContent("Airports mapped", value: state.data.airports.keys.sorted().joined(separator: ", "))
@@ -35,7 +42,7 @@ struct SettingsView: View {
                     .font(.caption).foregroundStyle(.secondary)
             }
         }
-        .navigationTitle("Settings")
+        .navigationTitle("Programs & settings")
     }
 }
 

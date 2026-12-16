@@ -13,6 +13,9 @@ settings:
 packages:
   LoungeKit:
     path: ../LoungeKit
+  MapboxMaps:
+    url: https://github.com/mapbox/mapbox-maps-ios.git
+    from: "11.26.0"
 targets:
   Perch:
     type: application
@@ -21,6 +24,16 @@ targets:
       - path: Perch
     dependencies:
       - package: LoungeKit
+      - package: MapboxMaps
+    # Config/Secrets.xcconfig is git-ignored and holds MAPBOX_ACCESS_TOKEN. setup.sh creates it.
+    configFiles:
+      Debug: Config/Secrets.xcconfig
+      Release: Config/Secrets.xcconfig
+    info:
+      path: Perch/Info.plist
+      properties:
+        MBXAccessToken: $(MAPBOX_ACCESS_TOKEN)
+        UILaunchScreen: {}
     settings:
       base:
         PRODUCT_NAME: Perch
@@ -31,6 +44,7 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: Perch
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
-        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Perch uses your location to tell which airport and terminal you're in."
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Perch shows your blue dot on the airport map and counts down your walk to the lounge."
+        INFOPLIST_KEY_NSMotionUsageDescription: "Perch counts your steps to keep your blue dot moving indoors when GPS is weak."
         TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
