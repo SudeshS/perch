@@ -35,6 +35,10 @@ struct SettingsView: View {
             } header: { Text("Map pins") } footer: {
                 Text("Pins you place on the airport map (Map → ••• → Place map pins) make the route line and live progress work. Share them to add them to Perch's built-in data.")
             }
+            Section {
+                Button("Show the setup screens again") { state.profile.hasOnboarded = false }
+                    .tint(Theme.accent)
+            }
             Section("About the data") {
                 LabeledContent("Data version", value: state.data.dataVersion)
                 LabeledContent("Airports mapped", value: state.data.airports.keys.sorted().joined(separator: ", "))
