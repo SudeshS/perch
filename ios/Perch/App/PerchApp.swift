@@ -28,9 +28,8 @@ struct RootView: View {
                 .tabItem { Label("Programs", systemImage: "creditcard") }
         }
         .tint(Theme.accent)
-        .sheet(isPresented: Binding(get: { !state.profile.hasOnboarded }, set: { _ in })) {
+        .fullScreenCover(isPresented: Binding(get: { !state.profile.hasOnboarded }, set: { _ in })) {
             OnboardingView()
-                .interactiveDismissDisabled()
         }
     }
 }
